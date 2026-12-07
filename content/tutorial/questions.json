@@ -4,7 +4,7 @@
   "name": "TUTORIAL",
   "reviewedBy": null,
   "reviewedAt": null,
-  "_note": "Options are NEVER shuffled in tutorial mode, and the deck is never reshuffled. The step scripts below address answers by their position in this file, so reordering an options array silently breaks the tour. The correct answer is deliberately in a different slot in each question so nobody learns that the answer is always A. The scenario fields are left over from the removed IN REAL LIFE card and are not shown.",
+  "_note": "Options are NEVER shuffled in tutorial mode, and the deck is never reshuffled. The step scripts below address answers by their position in this file, so reordering an options array silently breaks the tour. The correct answer is deliberately in a different slot in each question so nobody learns that the answer is always A. Step phases: playing, feedback, card1, card2, end. The scenario fields are left over from the removed IN REAL LIFE card and are not shown.",
   "questions": [
     {
       "id": "tutorial.01.001",
@@ -88,7 +88,7 @@
           "phase": "playing",
           "target": "answer-0",
           "title": "TAP THIS ONE",
-          "body": "Go ahead. Nothing happens until you lock it in.",
+          "body": "Nothing happens until you lock it in.",
           "action": "tap"
         },
         {
@@ -100,51 +100,59 @@
           "action": "tap"
         },
         {
-          "id": "s1.verdict",
-          "phase": "verdict",
-          "target": "verdict",
+          "id": "s1.result",
+          "phase": "feedback",
+          "target": "feedback-title",
           "title": "RIGHT OR WRONG",
-          "body": "You find out straight away, and you always see the correct answer.",
+          "body": "You find out straight away, and you always see the right answer.",
           "action": "next"
         },
         {
-          "id": "s1.continue",
-          "phase": "verdict",
-          "target": "continue",
-          "title": "KEEP GOING",
+          "id": "s1.money",
+          "phase": "feedback",
+          "target": "money",
+          "title": "THE MONEY CLIMBS",
+          "body": "Every right answer moves you up the ladder: $100, $1,000, $10,000, $100,000, then $1 million.",
+          "action": "next"
+        },
+        {
+          "id": "s1.why",
+          "phase": "feedback",
+          "target": "see-why",
+          "title": "SEE WHY",
           "body": "Now the part that actually teaches you something.",
           "action": "tap"
         },
         {
           "id": "s1.card",
-          "phase": "cards",
+          "phase": "card1",
           "target": "card",
           "title": "TWO CARDS",
-          "body": "The law behind it, and a phrase to remember. These come up after every single answer.",
+          "body": "First, the law behind the answer. Cards come after every question, right or wrong.",
           "action": "next"
         },
         {
-          "id": "s1.ack",
-          "phase": "cards",
-          "target": "ack",
-          "title": "I UNDERSTAND",
-          "body": "Tap this when you have read the card.",
+          "id": "s1.next",
+          "phase": "card1",
+          "target": "next-card",
+          "title": "NEXT CARD",
+          "body": "",
           "action": "tap"
         },
         {
-          "id": "s1.points",
-          "phase": "cards",
-          "target": "points",
-          "title": "THAT'S A POINT",
-          "body": "You just earned one. Each card is worth a point when you got the question RIGHT, two per question. Points are the only way to buy help.",
+          "id": "s1.card2",
+          "phase": "card2",
+          "target": "card",
+          "title": "REMEMBER THIS",
+          "body": "Then one line to take with you.",
           "action": "next"
         },
         {
-          "id": "s1.nextcard",
-          "phase": "cards",
-          "target": "next-card",
-          "title": "NEXT CARD",
-          "body": "Read both. Then you move on.",
+          "id": "s1.done",
+          "phase": "card2",
+          "target": "next-question",
+          "title": "ON TO THE NEXT",
+          "body": "",
           "action": "tap"
         }
       ]
@@ -208,51 +216,19 @@
       },
       "tour": [
         {
-          "id": "s2.points",
+          "id": "s2.progress",
           "phase": "playing",
-          "target": "shop",
-          "title": "YOU HAVE POINTS",
-          "body": "Those two cards you just read earned you two points. This is where you spend them.",
+          "target": "progress",
+          "title": "FIVE QUESTIONS A ROUND",
+          "body": "This shows which question you are on, and a mark for each one you have answered.",
           "action": "next"
-        },
-        {
-          "id": "s2.open",
-          "phase": "playing",
-          "target": "shop",
-          "title": "OPEN THE SHOP",
-          "body": "Tap it.",
-          "action": "tap"
-        },
-        {
-          "id": "s2.list",
-          "phase": "shop",
-          "target": "shop-list",
-          "title": "FOUR LIFELINES",
-          "body": "50/50 crosses off two wrong answers. JURY shows how other students voted. COUNSEL gives you a hint. SKIP trades the question for a different one.",
-          "action": "next"
-        },
-        {
-          "id": "s2.free",
-          "phase": "shop",
-          "target": "shop-item-fifty",
-          "title": "FIRST THREE ARE FREE",
-          "body": "One free use each of 50/50, JURY and COUNSEL. After that you buy them back with points. SKIP always costs. Tap 50/50.",
-          "action": "tap"
-        },
-        {
-          "id": "s2.confirm",
-          "phase": "modal",
-          "target": "modal-primary",
-          "title": "CONFIRM IT",
-          "body": "It always asks first, so you never spend one by accident.",
-          "action": "tap"
         },
         {
           "id": "s2.pick",
           "phase": "playing",
           "target": "answer-2",
-          "title": "TWO LEFT",
-          "body": "50/50 crossed off two wrong ones. Tap this one.",
+          "title": "TAP THIS ONE",
+          "body": "",
           "action": "tap"
         },
         {
@@ -260,6 +236,22 @@
           "phase": "playing",
           "target": "lock",
           "title": "LOCK IT IN",
+          "body": "",
+          "action": "tap"
+        },
+        {
+          "id": "s2.streak",
+          "phase": "feedback",
+          "target": "feedback-title",
+          "title": "KEEP IT GOING",
+          "body": "Get 3 or more right in a row and the game calls out your streak.",
+          "action": "next"
+        },
+        {
+          "id": "s2.why",
+          "phase": "feedback",
+          "target": "see-why",
+          "title": "SEE WHY",
           "body": "",
           "action": "tap"
         }
@@ -329,11 +321,11 @@
       },
       "tour": [
         {
-          "id": "s3.lives",
+          "id": "s3.hearts",
           "phase": "playing",
-          "target": "lives",
-          "title": "THREE LIVES",
-          "body": "You have had three all along. Here is what one costs.",
+          "target": "hearts",
+          "title": "TWO HEARTS",
+          "body": "Every round gives you two. Here is what one costs.",
           "action": "next"
         },
         {
@@ -341,7 +333,7 @@
           "phase": "playing",
           "target": "answer-0",
           "title": "TAP THIS ONE",
-          "body": "This one is wrong, and we want you to pick it. Easier to show you what happens than to explain it.",
+          "body": "This one is wrong, and we want you to pick it. Easier to show you than to explain it.",
           "action": "tap"
         },
         {
@@ -354,27 +346,29 @@
         },
         {
           "id": "s3.cost",
-          "phase": "verdict",
-          "target": "verdict-hearts",
-          "title": "THAT COST A LIFE",
-          "body": "Two left. Lose all three and the round ends, but one wrong answer never does.",
+          "phase": "feedback",
+          "target": "hearts",
+          "title": "THAT COST A HEART",
+          "body": "One left. Miss again and the round ends. You need 4 of 5 right to clear a round.",
           "action": "next"
         },
         {
-          "id": "s3.still",
-          "phase": "verdict",
-          "target": "continue",
+          "id": "s3.whynot",
+          "phase": "feedback",
+          "target": [
+            "answers-feedback"
+          ],
+          "title": "WHY NOT",
+          "body": "Your pick shows why it is wrong, and the right answer is marked.",
+          "action": "next"
+        },
+        {
+          "id": "s3.why",
+          "phase": "feedback",
+          "target": "see-why",
           "title": "THE CARDS STILL COME",
-          "body": "Getting it wrong is exactly when you need the explanation, so you always get it.",
+          "body": "Getting it wrong is exactly when you need the explanation.",
           "action": "tap"
-        },
-        {
-          "id": "s3.nopoints",
-          "phase": "cards",
-          "target": "card",
-          "title": "NO POINTS THIS TIME",
-          "body": "Same two cards, same everything. You just do not earn from them when the answer was wrong.",
-          "action": "next"
         }
       ]
     },
@@ -442,46 +436,14 @@
       },
       "tour": [
         {
-          "id": "s4.stuck",
-          "phase": "playing",
-          "target": "shop",
-          "title": "STUCK? BUY A HINT",
-          "body": "Open the shop again and take COUNSEL.",
-          "action": "tap"
-        },
-        {
-          "id": "s4.counsel",
-          "phase": "shop",
-          "target": "shop-item-hint",
-          "title": "COUNSEL",
-          "body": "A lawyer points you in the right direction without giving it away. Tap it.",
-          "action": "tap"
-        },
-        {
-          "id": "s4.confirm",
-          "phase": "modal",
-          "target": "modal-primary",
-          "title": "USE IT",
-          "body": "",
-          "action": "tap"
-        },
-        {
-          "id": "s4.hint",
-          "phase": "playing",
-          "target": "hint",
-          "title": "THERE'S YOUR HINT",
-          "body": "It narrows it down. It does not answer it for you.",
-          "action": "next"
-        },
-        {
-          "id": "s4.pick",
+          "id": "s4.free",
           "phase": "playing",
           "target": [
             "question",
             "answers"
           ],
           "title": "YOUR CALL",
-          "body": "The hint narrowed it down. Pick whichever you think is right, and if it is wrong you just go again.",
+          "body": "No script this time. Pick the one you think is right. If it is wrong, you just go again.",
           "action": "tap"
         },
         {
@@ -555,22 +517,14 @@
       },
       "tour": [
         {
-          "id": "s5.progress",
-          "phase": "playing",
-          "target": "progress",
-          "title": "WHERE YOU ARE",
-          "body": "Green is right, red is wrong, and the bar shows the whole round at a glance.",
-          "action": "next"
-        },
-        {
           "id": "s5.free",
           "phase": "playing",
           "target": [
             "question",
             "answers"
           ],
-          "title": "YOUR TURN, FOR REAL",
-          "body": "No script this time. Pick the one you think is right.",
+          "title": "LAST ONE",
+          "body": "Pick the one you think is right.",
           "action": "tap"
         },
         {
@@ -582,19 +536,14 @@
           "action": "tap"
         },
         {
-          "id": "s5.continue",
-          "phase": "verdict",
-          "target": "continue",
-          "title": "ONE LAST TIME",
-          "body": "Cards after every answer. That never changes.",
-          "action": "tap"
-        },
-        {
-          "id": "s5.done",
-          "phase": "cards",
-          "target": "card",
-          "title": "THAT'S THE WHOLE GAME",
-          "body": "Read these two, then you are out on the map playing for real.",
+          "id": "s5.end",
+          "phase": "end",
+          "target": [
+            "end-title",
+            "end-results"
+          ],
+          "title": "THAT'S A ROUND",
+          "body": "4 of 5 right clears a round and 5 of 5 earns all 3 stars. Inside each topic, rounds go in order.",
           "action": "next"
         }
       ],
