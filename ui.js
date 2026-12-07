@@ -124,6 +124,29 @@ export const Icons = {
 };
 
 // ---------------------------------------------------------------------------
+// SoundToggle : the sound switch, drawn like a little chalk-outlined tag.
+// ---------------------------------------------------------------------------
+// It says what it does in words as well as with the icon, because a lone
+// speaker icon is easy to miss and does not say which state it is in. While
+// sound is on, the sound waves pulse gently (not with reduced motion). `compact`
+// drops the words, for the narrow top bar during a round.
+export function SoundToggle({ on, onToggle, labelOn = "Sound on", labelOff = "Sound off", compact }) {
+  return c.jsxs("button", {
+    type: "button", className: "kyr-btn kyr-sound" + (on ? " is-on" : ""),
+    onClick: onToggle, "aria-pressed": on, "aria-label": on ? labelOn : labelOff, title: on ? labelOn : labelOff,
+    children: [
+      c.jsxs("svg", { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, children: [
+        c.jsx("path", { d: "M4 9v6h4l5 4V5L8 9H4z", fill: on ? "currentColor" : "none" }),
+        on
+          ? c.jsxs("g", { className: "kyr-sound-waves", children: [c.jsx("path", { d: "M16.5 8.5a5 5 0 0 1 0 7" }), c.jsx("path", { d: "M19 6a8.5 8.5 0 0 1 0 12" })] })
+          : c.jsx("path", { d: "M16.5 9.5l5 5M21.5 9.5l-5 5" })
+      ] }),
+      !compact && c.jsx("span", { className: "kyr-sound-label", children: on ? labelOn : labelOff })
+    ]
+  });
+}
+
+// ---------------------------------------------------------------------------
 // Hearts
 // ---------------------------------------------------------------------------
 const HEART = "M12 21s-7.5-4.6-9.5-9.4C1 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.4 0 6 3.4 4.5 7.1C19.5 16.4 12 21 12 21z";

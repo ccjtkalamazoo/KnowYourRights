@@ -184,6 +184,20 @@ export const CSS_TEXT = `
 
   .kyr-tour-card { font-weight: 800; }
 
+  /* The sound switch: a chalk-outlined tag with an icon and a word. */
+  .kyr-sound {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 11px;
+    border: 2px solid ${u.chalkGhost}; border-radius: 22px; background: rgba(244,241,232,0.04);
+    color: ${u.chalkFaint}; font-family: ${C.body}; font-size: 14px; font-weight: 800; letter-spacing: 0.3px;
+    cursor: pointer; transition: border-color 0.15s, color 0.15s, background 0.15s;
+  }
+  .kyr-sound.is-on { border-color: rgba(247,227,154,0.55); color: ${u.chalkYellow}; background: rgba(247,227,154,0.08); }
+  .kyr-sound:hover { border-color: ${u.chalkDim}; color: ${u.chalk}; }
+  .kyr-sound.is-on:hover { border-color: ${u.chalkYellow}; color: ${u.chalkYellow}; }
+  .kyr-sound-waves { animation: kyr-waves 1.8s ease-in-out infinite; transform-origin: 13px 12px; }
+  @keyframes kyr-waves { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+  .kyr-sound-label { white-space: nowrap; }
+
   /* Layout helpers. Phones get one column; laptops and desktops (900px and
      up) get a wider board so the screen is not mostly empty:
        .kyr-narrow     screens that read best narrow (cards, ratings, results)

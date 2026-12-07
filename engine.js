@@ -73,7 +73,7 @@ import {
   prizeFor, playingFor, starsFor, musicStageFor, fmtMoney,
   buildRoundDeck, buildDeck, buildTutorialDeck, shareText
 } from "./rules.js";
-import { Board, Chalk, Btn, IconBtn, Icons, Hearts, IndexCard, Stars, ResultSquares, Modal, ChalkDust, stripBg } from "./ui.js";
+import { Board, Chalk, Btn, IconBtn, Icons, SoundToggle, Hearts, IndexCard, Stars, ResultSquares, Modal, ChalkDust, stripBg } from "./ui.js";
 import * as EV from "./events.js";
 import { SfxEngine, MusicEngine } from "./audio.js";
 import { TopicsScreen, PartnerHomeCard, PartnerLogo, Folder, SoonFolder, topicColor, papersFor, titleCase } from "./map.js";
@@ -754,11 +754,9 @@ export function App() {
   // -------------------------------------------------------------------------
   // Screens
   // -------------------------------------------------------------------------
-  const soundBtn = c.jsx(IconBtn, {
-    label: muted ? R.soundOff : R.soundOn,
-    onClick: () => { initAudio(); setMuted((m) => !m); },
-    children: Icons.sound(!muted)
-  });
+  const toggleSound = () => { initAudio(); setMuted((m) => !m); };
+  const soundBtn = c.jsx(SoundToggle, { on: !muted, onToggle: toggleSound, labelOn: R.soundOn, labelOff: R.soundOff });
+  const soundBtnSmall = c.jsx(SoundToggle, { on: !muted, onToggle: toggleSound, labelOn: R.soundOn, labelOff: R.soundOff, compact: true });
 
   // Wide screens (title, topics, chapters, questions) use the whole board on a
   // laptop. Everything else stays in a narrow, readable column.
@@ -886,7 +884,7 @@ export function App() {
       ? c.jsx(Chalk, { size: 23, color: u.chalkDim, "data-tour": "progress", children: `${level + 1} of ${deck.length}` })
       : isQuiet ? c.jsx("span", {})
       : c.jsx(MoneyLabel, { phase, correct: correctCount, lastRight }),
-    isSpecial ? soundBtn : c.jsx(Hearts, { count: hearts, max: HEARTS_PER_ROUND, crackIndex: showCrack ? hearts : -1, "data-tour": "hearts" })
+    isSpecial ? soundBtnSmall : c.jsx(Hearts, { count: hearts, max: HEARTS_PER_ROUND, crackIndex: showCrack ? hearts : -1, "data-tour": "hearts" })
   ] });
 
   if (phase === "card")
