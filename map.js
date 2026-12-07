@@ -241,6 +241,7 @@ export function TopicsScreen({ session, onOpenDistrict, onPlaySpecial, onPlayTut
   return c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 20, animation: "kyr-fade-in 0.3s ease-out" }, children: [
     header,
 
+    (showCont || partners.length > 0) && c.jsxs("div", { className: "kyr-pair", children: [
     showCont && c.jsxs("button", {
       type: "button", className: "kyr-btn", "data-tour": "continue",
       onClick: () => onContinue(last, cont.chapter, cont.round),
@@ -254,9 +255,11 @@ export function TopicsScreen({ session, onOpenDistrict, onPlaySpecial, onPlayTut
       ]
     }),
 
-    ...partners.map((d) => c.jsx(PartnerCard, { district: d, onOpen: () => onOpenDistrict(d) }, "partner-" + d.id)),
+    partners[0] && c.jsx(PartnerCard, { district: partners[0], onOpen: () => onOpenDistrict(partners[0]) }, "partner-" + partners[0].id)
+    ] }),
+    ...partners.slice(1).map((d) => c.jsx(PartnerCard, { district: d, onOpen: () => onOpenDistrict(d) }, "partner-" + d.id)),
 
-    c.jsx("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "22px 14px", paddingTop: 8 }, children:
+    c.jsx("div", { className: "kyr-folders", style: { paddingTop: 8 }, children:
       ordered.map((d, i) => {
         const name = titleCase(d.name);
         if (!d.live) return c.jsx(SoonFolder, { title: name }, d.id);
@@ -282,7 +285,7 @@ export function TopicsScreen({ session, onOpenDistrict, onPlaySpecial, onPlayTut
     }),
 
     c.jsx(Chalk, { as: "h2", size: 28, color: u.chalkDim, style: { marginTop: 8, marginBottom: -6 }, children: T.specialTitle }),
-    c.jsx("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 14 }, children: [
+    c.jsx("div", { className: "kyr-folders", children: [
       c.jsxs("button", {
         key: "ro", type: "button", className: "kyr-answer", onClick: onPlaySpecial,
         style: { minHeight: 112, padding: "10px 12px 12px", display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 6, background: "transparent", border: `2.5px dashed ${u.chalkYellow}`, color: u.chalk, textAlign: "left", cursor: "pointer", fontFamily: C.body, boxSizing: "border-box" },

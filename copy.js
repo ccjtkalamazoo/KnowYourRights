@@ -16,7 +16,9 @@ export const R = {
   // ---------------------------------------------------------------------------
   start: {
     tagline: "Real situations. What the law actually says.",
-    playLabel: "PLAY"
+    playLabel: "PLAY",
+    topicsLabel: "Pick a topic",
+    allTopics: "See all topics"
   },
 
   // ---------------------------------------------------------------------------

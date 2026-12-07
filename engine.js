@@ -76,9 +76,9 @@ import {
 import { Board, Chalk, Btn, IconBtn, Icons, Hearts, IndexCard, Stars, ResultSquares, Modal, ChalkDust, stripBg } from "./ui.js";
 import * as EV from "./events.js";
 import { SfxEngine, MusicEngine } from "./audio.js";
-import { TopicsScreen, PartnerHomeCard, PartnerLogo, titleCase } from "./map.js";
+import { TopicsScreen, PartnerHomeCard, PartnerLogo, Folder, SoonFolder, topicColor, papersFor, titleCase } from "./map.js";
 import { TopicPathScreen } from "./district.js";
-import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, nextRound } from "./state.js";
+import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, nextRound, topicProgress } from "./state.js";
 import { loadChapter, loadTutorial, loadSpecial, loadDistricts } from "./content.js";
 import { TourOverlay, TourBail, TourBailConfirm, injectTourStyles, activeStep } from "./tutorial.js";
 
@@ -760,10 +760,12 @@ export function App() {
     children: Icons.sound(!muted)
   });
 
+  // Wide screens (title, topics, chapters, questions) use the whole board on a
+  // laptop. Everything else stays in a narrow, readable column.
   const page = (children, opts = {}) => c.jsxs(Board, {
     onLogoClick: askLogo, shake: opts.shake,
     children: [
-      children,
+      c.jsx("div", { className: opts.wide ? "kyr-wide" : "kyr-narrow", children }, "screen"),
       logoConfirm && c.jsx(Modal, { title: R.logoConfirm.title, body: R.logoConfirm.body, primaryLabel: R.logoConfirm.goLabel, secondaryLabel: R.logoConfirm.stayLabel, onPrimary: confirmLogo, onSecondary: cancelLogo }),
       homeConfirm && c.jsx(Modal, { title: R.homeConfirm.title, body: R.homeConfirm.body, primaryLabel: R.homeConfirm.leaveLabel, secondaryLabel: R.homeConfirm.stayLabel, danger: true, onPrimary: confirmHome, onSecondary: cancelHome }),
       ...(opts.tour ? tutorialLayer : [])
@@ -783,15 +785,16 @@ export function App() {
 
   if (phase === "start")
     return page(c.jsx(StartScreen, {
-      soundBtn,
+      soundBtn, session, districts,
       partner: districts.find((d) => d.live && d.partner),
       onPartner: openFromHome,
+      onTopic: openFromHome,
       onPlay: () => {
         initAudio(); sfx.current.click();
         if (safetySeen) return goTopics();
         setAfterSafety("topics"); EV.trackNav("safety"); setPhase("safety");
       }
-    }));
+    }), { wide: true });
 
   if (phase === "safety")
     return page(c.jsx(SafetyScreen, {
@@ -826,12 +829,12 @@ export function App() {
         onContinue: (d, ch, round) => startRound(d, ch, round), onStartOver: startOver,
         onDistricts: setDistricts
       })
-    ] }));
+    ] }), { wide: true });
 
   if (phase === "path")
     return page(district
       ? c.jsx(TopicPathScreen, { district, session, onBack: goTopics, onPlayRound: (ch, round) => startRound(district, ch, round) })
-      : c.jsx(TopicsScreen, { session, onOpenDistrict: openDistrict, onPlaySpecial: openSpecial, onPlayTutorial: startTutorial, onContinue: (d, ch, round) => startRound(d, ch, round), onStartOver: startOver, onDistricts: setDistricts }));
+      : c.jsx(TopicsScreen, { session, onOpenDistrict: openDistrict, onPlaySpecial: openSpecial, onPlayTutorial: startTutorial, onContinue: (d, ch, round) => startRound(d, ch, round), onStartOver: startOver, onDistricts: setDistricts }), { wide: true });
 
   if (phase === "rointro")
     return page(c.jsx(RoIntroScreen, {
@@ -897,14 +900,14 @@ export function App() {
     return page(c.jsx(FeedbackScreen, {
       question: currentQ, selected, right: lastRight, streak, hearts, isSpecial, quiet: isQuiet,
       topBar: topBar(!lastRight), onSeeWhy: seeWhy
-    }), { tour: true, shake });
+    }), { tour: true, shake, wide: true });
 
   // playing or locking
   return page(c.jsx(QuestionScreen, {
     question: currentQ, level, size: deck.length, results, selected, phase, isSpecial,
     removedAnswers, retryNotice, topBar: topBar(false),
     onSelect, onLockIn
-  }), { tour: true, shake });
+  }), { tour: true, shake, wide: true });
 }
 
 // ===========================================================================
@@ -962,19 +965,45 @@ const answerBase = {
 // ===========================================================================
 // Title and safety
 // ===========================================================================
-// Just the name, one line, and PLAY. A featured partner topic, if there is
-// one, sits under the button: that spot is part of what a partner pays for.
-function StartScreen({ onPlay, soundBtn, partner, onPartner }) {
+// The title, one line, a big PLAY, and a row of topics so people can see
+// what is inside. A featured partner topic, if there is one, sits under PLAY:
+// that spot is part of what a partner pays for. On phones the topics row
+// swipes sideways; on a laptop it sits along the bottom of the board.
+function StartScreen({ onPlay, soundBtn, partner, onPartner, districts = [], session, onTopic }) {
   const S = R.start;
-  return c.jsxs("div", { style: { flex: 1, display: "flex", flexDirection: "column", gap: 18, animation: "kyr-fade-in 0.35s ease-out" }, children: [
+  const regular = districts.filter((d) => !d.partner);
+  const shelf = [...regular.filter((d) => d.live), ...regular.filter((d) => !d.live)].slice(0, 5);
+  return c.jsxs("div", { className: "kyr-home", style: { animation: "kyr-fade-in 0.35s ease-out" }, children: [
     c.jsx("div", { style: { display: "flex", justifyContent: "flex-end" }, children: soundBtn }),
-    c.jsxs("div", { style: { flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 16, minHeight: "48vh" }, children: [
-      c.jsx(Chalk, { as: "h1", size: 66, style: { lineHeight: 0.98 }, children: "Know Your Rights" }),
-      c.jsx("div", { "aria-hidden": true, style: { height: 4, width: "70%", borderRadius: 2, background: u.chalkYellow, transform: "rotate(-1deg)" } }),
-      c.jsx("p", { style: { margin: 0, fontSize: 20, lineHeight: 1.4, fontWeight: 700, color: u.chalkDim }, children: S.tagline })
+    c.jsxs("div", { className: "kyr-home-top", children: [
+      c.jsxs("div", { className: "kyr-home-title", children: [
+        c.jsx(Chalk, { as: "h1", size: 68, style: { lineHeight: 0.98 }, children: "Know Your Rights" }),
+        c.jsx("div", { "aria-hidden": true, style: { height: 4, width: "80%", borderRadius: 2, background: u.chalkYellow, transform: "rotate(-1deg)" } }),
+        c.jsx("p", { style: { margin: 0, fontSize: 20, lineHeight: 1.4, fontWeight: 700, color: u.chalkDim }, children: S.tagline })
+      ] }),
+      c.jsxs("div", { className: "kyr-home-play", children: [
+        c.jsx(Btn, { className: "kyr-btn kyr-big", onClick: onPlay, style: { minHeight: 64, fontSize: 22 }, children: S.playLabel }),
+        partner && c.jsx(PartnerHomeCard, { district: partner, onOpen: () => onPartner(partner) })
+      ] })
     ] }),
-    c.jsx(Btn, { onClick: onPlay, children: S.playLabel }),
-    partner && c.jsx(PartnerHomeCard, { district: partner, onOpen: () => onPartner(partner) })
+    shelf.length > 0 && c.jsxs("section", { "aria-label": S.topicsLabel, className: "kyr-home-shelf", style: { display: "flex", flexDirection: "column", gap: 4 }, children: [
+      c.jsxs("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12 }, children: [
+        c.jsx(Chalk, { as: "h2", size: 30, color: u.chalkDim, children: S.topicsLabel }),
+        c.jsx("button", { type: "button", className: "kyr-btn kyr-link", onClick: onPlay, style: { background: "transparent", border: "none", color: u.chalkDim, fontFamily: C.body, fontSize: 15, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3, cursor: "pointer", minHeight: 44, padding: "0 4px" }, children: S.allTopics })
+      ] }),
+      c.jsx("div", { className: "kyr-shelf", children: shelf.map((d, i) => {
+        const name = titleCase(d.name);
+        if (!d.live) return c.jsx(SoonFolder, { title: name }, d.id);
+        const p = topicProgress(session, d);
+        return c.jsx(Folder, {
+          key: d.id, color: topicColor(d, i), title: name,
+          papers: papersFor(p.roundsCleared, p.roundsTotal),
+          onClick: () => onTopic(d),
+          ariaLabel: `${name}. ${R.topics.chaptersDone(p.chaptersDone, p.chapters)}`,
+          footer: c.jsx("span", { style: { fontSize: 12, fontWeight: 800, color: u.inkDim }, children: R.topics.chaptersDone(p.chaptersDone, p.chapters) })
+        });
+      }) })
+    ] })
   ] });
 }
 
@@ -1002,11 +1031,11 @@ function QuestionScreen({ question, level, size, results, selected, phase, isSpe
     topBar,
     c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 8 }, children: [
       !isSpecial && c.jsx(Progress, { level, size, results }),
-      c.jsx("h1", { "data-tour": "question", style: { margin: 0, fontSize: 23, lineHeight: 1.35, fontWeight: 800 }, children: question.q })
+      c.jsx("h1", { "data-tour": "question", className: "kyr-question", style: { margin: 0, fontSize: 23, lineHeight: 1.35, fontWeight: 800 }, children: question.q })
     ] }),
     c.jsx("div", {
       "data-tour": "answers", role: "radiogroup", "aria-label": "Answers",
-      style: { display: "flex", flexDirection: "column", gap: 12 },
+      className: "kyr-answers",
       children: question.options.map((opt, i) => {
         const removed = removedAnswers.includes(i);
         const picked = selected === i;
@@ -1036,7 +1065,7 @@ function QuestionScreen({ question, level, size, results, selected, phase, isSpe
       c.jsx("strong", { children: R.tutorial.retryTitle + " " }),
       R.tutorial.retryBody
     ] }),
-    c.jsx("div", { style: { marginTop: "auto" }, children:
+    c.jsx("div", { className: "kyr-cta", style: { marginTop: "auto" }, children:
       c.jsx(Btn, {
         "data-tour": "lock", onClick: onLockIn, disabled: selected === null || locking,
         "aria-label": selected === null ? R.question.pickFirst : R.question.lockLabel,
@@ -1060,9 +1089,9 @@ function FeedbackScreen({ question, selected, right, streak, hearts, isSpecial, 
         right && !quiet && streak >= 3 && c.jsx(Chalk, { size: 23, color: u.chalkYellow, style: { transform: "rotate(-3deg)", animation: "kyr-pop 0.45s ease-out 0.15s both" }, children: F.streak(streak) })
       ] }),
       !right && !isSpecial && c.jsx("span", { style: { fontSize: 16, color: u.chalkDim, fontWeight: 700 }, children: F.heartLost(hearts) }),
-      c.jsx("p", { style: { margin: 0, fontSize: 19, lineHeight: 1.35, fontWeight: 800, color: u.chalkDim }, children: question.q })
+      c.jsx("p", { className: "kyr-question", style: { margin: 0, fontSize: 19, lineHeight: 1.35, fontWeight: 800, color: u.chalkDim }, children: question.q })
     ] }),
-    c.jsx("div", { "data-tour": "answers-feedback", style: { display: "flex", flexDirection: "column", gap: 12 }, children: question.options.map((opt, i) => {
+    c.jsx("div", { "data-tour": "answers-feedback", className: "kyr-answers", children: question.options.map((opt, i) => {
       const isRight = i === question.correct;
       const isPick = i === selected;
       if (isRight) {
@@ -1087,7 +1116,7 @@ function FeedbackScreen({ question, selected, right, streak, hearts, isSpecial, 
         c.jsx("span", { children: opt })
       ] });
     }) }),
-    c.jsx("div", { style: { marginTop: "auto" }, children: c.jsx(Btn, { "data-tour": "see-why", onClick: onSeeWhy, children: F.seeWhy }) })
+    c.jsx("div", { className: "kyr-cta", style: { marginTop: "auto" }, children: c.jsx(Btn, { "data-tour": "see-why", onClick: onSeeWhy, children: F.seeWhy }) })
   ] });
 }
 

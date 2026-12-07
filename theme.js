@@ -184,6 +184,47 @@ export const CSS_TEXT = `
 
   .kyr-tour-card { font-weight: 800; }
 
+  /* Layout helpers. Phones get one column; laptops and desktops (900px and
+     up) get a wider board so the screen is not mostly empty:
+       .kyr-narrow     screens that read best narrow (cards, ratings, results)
+       .kyr-folders    folder grids: 2 across on phones, 4 on wide screens
+       .kyr-answers    answers: stacked on phones, 2 columns on wide screens
+       .kyr-pair       two things side by side on wide screens (Continue + partner)
+       .kyr-cta        the main button: full width on phones, centered on wide
+       .kyr-shelf      the home screen's row of topics: swipe sideways on phones */
+  .kyr-narrow { width: 100%; max-width: 600px; margin: 0 auto; flex: 1 0 auto; display: flex; flex-direction: column; }
+  .kyr-wide { width: 100%; flex: 1 0 auto; display: flex; flex-direction: column; }
+  .kyr-folders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; }
+  .kyr-answers { display: flex; flex-direction: column; gap: 12px; }
+  .kyr-pair { display: flex; flex-direction: column; gap: 18px; }
+  .kyr-pair > * { flex: 1 1 0; }
+  .kyr-cta { width: 100%; }
+  .kyr-home { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+  .kyr-home-top { display: flex; flex-direction: column; gap: 18px; flex: 1 0 auto; }
+  .kyr-home-title { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 16px; min-height: 40vh; }
+  .kyr-home-play { display: flex; flex-direction: column; gap: 14px; }
+  .kyr-shelf { display: grid; grid-auto-flow: column; grid-auto-columns: 46%; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 16px 2px 8px; margin: 0 -2px; }
+  .kyr-shelf > * { scroll-snap-align: start; }
+
+  @media (min-width: 900px) {
+    .kyr-col { max-width: 1120px; padding-left: 40px; padding-right: 40px; }
+    .kyr-folders { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 18px; }
+    .kyr-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .kyr-answers > * { min-height: 84px; }
+    .kyr-pair { flex-direction: row; align-items: stretch; }
+    .kyr-pair > :first-child { flex: 2 1 0; }
+    .kyr-pair > :last-child { flex: 3 1 0; }
+    .kyr-cta { max-width: 380px; margin-left: auto; margin-right: auto; }
+    .kyr-home-top { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: end; margin-top: 40px; flex: none; }
+    .kyr-home-title { min-height: 0; }
+    .kyr-home-title h1 { font-size: 80px !important; }
+    .kyr-home-shelf { margin-top: auto; }
+    .kyr-home-play .kyr-btn.kyr-big { min-height: 96px !important; font-size: 30px !important; letter-spacing: 2px !important; border-bottom-width: 8px !important; border-radius: 16px !important; }
+    .kyr-shelf { grid-auto-flow: row; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; margin-top: auto; }
+    .kyr-home { gap: 28px; }
+    .kyr-question { font-size: 30px !important; max-width: 900px; }
+  }
+
   @keyframes kyr-fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   @keyframes kyr-pop { 0% { transform: scale(0.4); opacity: 0; } 60% { transform: scale(1.15); opacity: 1; } 100% { transform: scale(1); } }
   @keyframes kyr-shake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-8px); } 40% { transform: translateX(8px); } 60% { transform: translateX(-5px); } 80% { transform: translateX(5px); } }

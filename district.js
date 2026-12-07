@@ -107,10 +107,10 @@ export function TopicPathScreen({ district, session, onBack, onPlayRound }) {
       ] })
     ] }),
 
-    c.jsx("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "22px 14px", paddingTop: 8 }, children: folders }),
+    c.jsx("div", { className: "kyr-folders", style: { paddingTop: 8 }, children: folders }),
 
     nxt
-      ? c.jsx("div", { style: { position: "sticky", bottom: 12, zIndex: 20, marginTop: 4 }, children:
+      ? c.jsx("div", { className: "kyr-cta", style: { position: "sticky", bottom: 12, zIndex: 20, marginTop: 4 }, children:
           c.jsx(Btn, { "data-tour": "play-next", onClick: () => onPlayRound(nxt.chapter, nxt.round), style: { boxShadow: "0 6px 16px rgba(0,0,0,0.35)" }, children: P.playChapterRound(district.chapters.findIndex((x) => x.id === nxt.chapter.id) + 1, nxt.round) })
         })
       : live.length > 0 && c.jsx(Chalk, { size: 23, color: u.chalkGreen, style: { textAlign: "center" }, children: P.topicDone }),
