@@ -56,6 +56,19 @@ export async function loadDistricts() {
     // here" is a summary somebody writes, not a list a machine can assemble.
     // Optional: a district without one simply does not show the section.
     covers: Array.isArray(m.covers) ? m.covers : [],
+    // Optional topic settings (see the top of map.js): the folder color,
+    // whether chapters can be played in any order, quiet mode for painful
+    // subjects, and the partner block for a sponsored topic.
+    color: typeof m.color === "string" ? m.color : null,
+    order: m.order === "any" ? "any" : "in-order",
+    quiet: !!m.quiet,
+    partner: m.partner && m.partner.name ? {
+      name: String(m.partner.name),
+      logo: m.partner.logo || null,
+      blurb: m.partner.blurb || null,
+      helpUrl: m.partner.helpUrl || null,
+      helpText: m.partner.helpText || null
+    } : null,
     // A district is playable only if it says so AND has at least one live
     // chapter. Two gates because a district can be held back deliberately even
     // once its first chapter passes review.
@@ -69,7 +82,9 @@ export async function loadDistricts() {
       // Optional, and the screen simply omits the line when it is missing.
       summary: c.summary || null,
       file: c.file,
-      live: !!c.live
+      live: !!c.live,
+      // Quiet mode for just this chapter (engine.js).
+      quiet: !!c.quiet
     }))
   }));
 }

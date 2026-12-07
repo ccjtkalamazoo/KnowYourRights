@@ -2,81 +2,71 @@
 // rules.js : the game's rules, with no UI attached.
 //
 // Everything here is a pure function or a constant. Nothing renders, nothing
-// holds state. That means you can reason about (and later test) the game's logic
-// without touching React.
-
-// ---------------------------------------------------------------------------
-// Lives
-// ---------------------------------------------------------------------------
-// Replaces the old one-wrong-and-out rule, and replaces the SHIELD lifeline,
-// which was the same idea sold at a price nobody paid.
+// holds state, so the rules can be read (and tested) without touching React.
 //
-// The change came out of watching kids at the first event: 25 of 85 runs ended
-// on question one, and the complaint was consistently about losing the whole
-// round to a single miss. A miss should cost something. It should not end the
-// conversation, because the review cards after a miss are the part that teaches.
-export const LIVES_PER_ROUND = 3;
+// ---------------------------------------------------------------------------
+// THE ROUND RULES (December 2026)
+// ---------------------------------------------------------------------------
+// Players said the 15-question ladder was too long, especially with the review
+// cards after every answer. So a chapter is now three short rounds:
+//
+//   * A round is 5 questions.
+//   * You get 2 hearts. A miss costs one. Losing both ends the round.
+//   * 4 of 5 right clears the round. 5 of 5 earns all 3 stars.
+//   * The money ladder climbs with right answers: $100 up to $1 million.
+//   * Rounds in a chapter, and chapters in a topic, go in order.
+//
+// Hints, the shop, points and the bonus round are gone. Nobody used them.
 
-// How many questions a run deals. The demo is short on purpose: it exists to
-// show somebody how the game works at a table with a line behind them, not to
-// measure what they know. Fifteen was a five-minute commitment from a stranger.
-export const DEMO_DECK_SIZE = 5;
-export const CHAPTER_DECK_SIZE = 15;
+// ---------------------------------------------------------------------------
+// Round shape
+// ---------------------------------------------------------------------------
+export const ROUND_SIZE = 5;
+export const HEARTS_PER_ROUND = 2;
+export const PASS_MARK = 4;
+export const ROUNDS_PER_CHAPTER = 3;
 
 // ---------------------------------------------------------------------------
 // The ladder
 // ---------------------------------------------------------------------------
-// 15 rungs, doubling-ish, $100 to $1M. The money is symbolic (nobody is paid),
-// but the climb is what makes a wrong answer late in a run hurt.
-//
-// With lives, the rung follows RIGHT ANSWERS rather than questions seen. A miss
-// costs a life and moves you along; it does not move you up. That keeps the
-// number on screen honest: it is what you have earned, not where you are
-// standing.
+// Five rungs, one per question. The money is symbolic (nobody is paid). The
+// rung follows RIGHT answers, not questions seen, so the number on screen is
+// always what the player has earned.
 export const LADDER = [
-  { level: 1, prize: 100 }, { level: 2, prize: 200 }, { level: 3, prize: 300 },
-  { level: 4, prize: 500 }, { level: 5, prize: 1e3 }, { level: 6, prize: 2e3 },
-  { level: 7, prize: 4e3 }, { level: 8, prize: 8e3 }, { level: 9, prize: 16e3 },
-  { level: 10, prize: 32e3 }, { level: 11, prize: 64e3 }, { level: 12, prize: 125e3 },
-  { level: 13, prize: 25e4 }, { level: 14, prize: 5e5 }, { level: 15, prize: 1e6 }
+  { level: 1, prize: 100 },
+  { level: 2, prize: 1000 },
+  { level: 3, prize: 10000 },
+  { level: 4, prize: 100000 },
+  { level: 5, prize: 1000000 }
 ];
 
-// Music stage by level: 1 for Q1-5, 2 for Q6-10, 3 for Q11-15.
-// The backing track gets faster and denser as the stakes rise.
-export const musicStageFor = (e) => e < 5 ? 1 : e < 10 ? 2 : 3;
+export const prizeFor = (rightAnswers) =>
+  rightAnswers <= 0 ? 0 : LADDER[Math.min(rightAnswers, LADDER.length) - 1].prize;
 
-// ---------------------------------------------------------------------------
-// Lifelines
-// ---------------------------------------------------------------------------
-// Four, priced in points earned from reading review cards. SHIELD is gone: it
-// was "survive one wrong answer", which is now the default rule three times
-// over. Selling somebody something they already have is the fastest way to make
-// a shop feel like a trick.
-//
-// FIFTY, POLL and HINT start free once each. SKIP never does, so it is the one
-// thing points alone can buy, and it is priced cheapest because it is the least
-// powerful: it trades a question you do not know for one you might not either.
-//
-// PRICES CUT ON 2026-09-17. The third review card was removed, so a right answer
-// now earns 2 points instead of 3. Every price dropped by about a third (from
-// skip 4, hint 6, poll 10, fifty 16) so help is reachable at the same pace.
-export const LIFELINE_PRICES = { skip: 3, hint: 4, poll: 7, fifty: 11 };
-export const LIFELINE_KEYS = ["fifty", "poll", "hint", "skip"];
-// Which ones you get one free use of at the start of a run.
-export const FREE_LIFELINES = { fifty: true, poll: true, hint: true, skip: false };
+// The prize the NEXT right answer would earn, which is what "playing for" shows.
+export const playingFor = (rightAnswers) =>
+  LADDER[Math.min(rightAnswers, LADDER.length - 1)].prize;
+
+// Stars for a finished round. A round that was not cleared earns none.
+export const starsFor = (right, passed) => (!passed ? 0 : right >= ROUND_SIZE ? 3 : 2);
+export const MAX_STARS_PER_ROUND = 3;
+
+// Music stage by question: 1 for questions 1 and 2, 2 for 3 and 4, 3 for the last.
+export const musicStageFor = (level) => (level < 2 ? 1 : level < 4 ? 2 : 3);
 
 // ---------------------------------------------------------------------------
 // Formatting
 // ---------------------------------------------------------------------------
-export const fmtMoney = (e) => "$" + e.toLocaleString("en-US");
-export const fmtMoneyShort = (e) => e >= 1e6 ? "$" + e / 1e6 + "M" : e >= 1e3 ? "$" + e / 1e3 + "K" : "$" + e;
+export const fmtMoney = (n) => "$" + n.toLocaleString("en-US");
+export const fmtMoneyShort = (n) =>
+  n >= 1e6 ? "$" + n / 1e6 + "M" : n >= 1e3 ? "$" + n / 1e3 + "K" : "$" + n;
 
 // ---------------------------------------------------------------------------
-// Shuffling and deck building
+// Shuffling and dealing
 // ---------------------------------------------------------------------------
 // Fisher-Yates. Returns a new array; never mutates the input.
-export const shuffle = (e) => {
-  const t = [...e];
+export const shuffle = (arr) => {
+  const t = [...arr];
   for (let n = t.length - 1; n > 0; n--) {
     const r = Math.floor(Math.random() * (n + 1));
     [t[n], t[r]] = [t[r], t[n]];
@@ -84,13 +74,25 @@ export const shuffle = (e) => {
   return t;
 };
 
-// Deals a run from a chapter's bank. Size is a parameter now rather than a
-// hard 15, because the demo deals 5 from the same code path.
+const qKey = (q) => q.id || q.q;
+
+// Deals one round from a chapter's bank.
 //
-// If a pool is smaller than the requested size, you get the whole pool. That is
-// deliberate: a short chapter should deal a short run rather than throw.
-export const buildDeck = (chapter, size = CHAPTER_DECK_SIZE) =>
-  shuffle(chapter.questions).slice(0, size).map(shuffleOptions);
+// Questions this player has not seen yet in this chapter come first, picked at
+// random, so three rounds work through 15 different questions out of the 30.
+// When the unseen ones run out (a retry late in a chapter), seen questions fill
+// the rest. Selection stays random either way, which keeps the data clean.
+export const buildRoundDeck = (chapter, seenIds = new Set(), size = ROUND_SIZE) => {
+  const all = chapter.questions || [];
+  const fresh = shuffle(all.filter((q) => !seenIds.has(qKey(q))));
+  const used = shuffle(all.filter((q) => seenIds.has(qKey(q))));
+  return [...fresh, ...used].slice(0, size).map(shuffleOptions);
+};
+
+// Deals every question in a pool, shuffled. Used by the special topic, where
+// everyone answers the same set.
+export const buildDeck = (pool, size) =>
+  shuffle(pool.questions).slice(0, size ?? pool.questions.length).map(shuffleOptions);
 
 // Randomizes which slot (A/B/C/D) the correct answer lands in.
 // Source data always puts the correct answer at index 0 so authors don't have to
@@ -106,8 +108,7 @@ export const shuffleOptions = (e) => {
   // Every per-option array is permuted by the SAME order, so text, explanation,
   // permanent id, and misconception code stay attached to each other. Because
   // optionIds comes out of here ALREADY in display order, events.js indexes it
-  // with the display index directly. Converting to an authored index first was
-  // the bug that made every option-level number unusable.
+  // with the display index directly.
   return {
     ...e,
     options: pick(e.options),
@@ -119,79 +120,27 @@ export const shuffleOptions = (e) => {
   };
 };
 
-// Builds the endless/bonus deck after clearing a chapter run: every question in
-// the chapter NOT already dealt this run, shuffled. If somehow all were seen, it
-// falls back to the whole chapter so the bonus round still has something to
-// serve.
-export const buildEndlessDeck = (seen, chapter) => {
-  const dealt = new Set(seen.map((q) => q.id || q.q));
-  const fresh = [], repeats = [];
-  (chapter ? chapter.questions : []).forEach((q) => {
-    if (dealt.has(q.id || q.q)) repeats.push(q); else fresh.push(q);
-  });
-  const pool = fresh.length > 0 ? fresh : repeats;
-  return shuffle(pool.map(shuffleOptions));
-};
-
-// ---------------------------------------------------------------------------
-// The JURY lifeline
-// ---------------------------------------------------------------------------
-// Simulates a poll of other students. It is NOT real data. The correct answer
-// always keeps a plurality, so the crowd is helpful without being an oracle.
-//
-// This is a placeholder and always was. What changed is that it no longer has
-// to be: the ingest pipeline now records which specific option each player
-// picked, keyed to that option's permanent id. Once there is enough of it,
-// this function gets replaced by a real per-question distribution and JURY
-// becomes an honest "here is what other people actually believed" readout,
-// which is a considerably better teaching object than a fake one.
-export const simulateJury = (e, t = []) => {
-  // e = correct index, t = removed indices
-  const base = 58;
-  const result = [0, 0, 0, 0];
-  const wrong = [0, 1, 2, 3].filter((v) => v !== e && !t.includes(v));
-
-  if (wrong.length === 0) { result[e] = 100; t.forEach((v) => (result[v] = 0)); return result; }
-
-  let correctShare = base;
-  const remaining = 100 - correctShare;
-  const weights = wrong.map(() => 0.35 + Math.random());
-  const wsum = weights.reduce((a, b) => a + b, 0);
-  let assigned = 0;
-  wrong.forEach((idx, k) => {
-    const share = Math.round((weights[k] / wsum) * remaining);
-    result[idx] = share;
-    assigned += share;
-  });
-  correctShare = 100 - assigned;
-  result[e] = correctShare;
-
-  // guarantee the correct answer is a strict plurality
-  let guard = 0;
-  while (guard++ < 8) {
-    const maxWrong = Math.max(...wrong.map((i) => result[i]));
-    if (result[e] > maxWrong) break;
-    const bigIdx = wrong.find((i) => result[i] === maxWrong);
-    const take = (maxWrong - result[e]) + 1 + Math.floor(Math.random() * 2);
-    const shave = Math.min(take, result[bigIdx]);
-    result[bigIdx] -= shave;
-    result[e] += shave;
-  }
-  t.forEach((v) => (result[v] = 0));
-  return result;
-};
-
 // ---------------------------------------------------------------------------
 // The tutorial deck
 // ---------------------------------------------------------------------------
 // Deliberately NOT shuffled, in either sense: the five questions come in the
 // order they are authored, and each question's four options stay where they
-// were written. Both matter, because the tour scripts in
-// content/tutorial/questions.json address answers by position ("tap answer-2").
-// A shuffle would make the tour point at the wrong button, and it would do it
-// silently, which is the worst kind of wrong.
-//
-// `order` is still attached so anything downstream that expects a display->
-// authored mapping gets an identity one rather than undefined.
+// were written. The tour scripts in content/tutorial/questions.json address
+// answers by position ("tap answer-2"), so a shuffle would point at the wrong
+// button.
 export const buildTutorialDeck = (pool) =>
   (pool.questions || []).map((q) => ({ ...q, order: [0, 1, 2, 3] }));
+
+// ---------------------------------------------------------------------------
+// Sharing a result
+// ---------------------------------------------------------------------------
+// Plain text, like a Wordle grid. It says how the round went and nothing about
+// who played it: no name, no id, no answers.
+export const shareText = ({ topicName, chapterNumber, round, results, right, size }) => {
+  const grid = results.map((r) => (r ? "🟩" : "🟥")).join("");
+  return [
+    `Know Your Rights · ${topicName} ${chapterNumber}.${round}`,
+    `${grid} ${right}/${size}`,
+    "knowyourrights.ccjtkalamazoo.org"
+  ].join("\n");
+};
