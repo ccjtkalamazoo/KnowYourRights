@@ -10,7 +10,7 @@
 //   * PAPER (notebook strips, index cards, pinned notes) for anything read
 //     closely, because dark ink on paper is the most readable thing on screen.
 
-import { c, u, C, U, LOGO, useState } from "./theme.js";
+import { c, u, C, U, LOGO, useState, useEffect, useRef } from "./theme.js";
 
 // ---------------------------------------------------------------------------
 // Board : the page frame every screen sits inside.
@@ -124,26 +124,57 @@ export const Icons = {
 };
 
 // ---------------------------------------------------------------------------
-// SoundToggle : the sound switch, drawn like a little chalk-outlined tag.
+// SoundMenu : the sound switch, with music and sound effects set separately.
 // ---------------------------------------------------------------------------
-// It says what it does in words as well as with the icon, because a lone
-// speaker icon is easy to miss and does not say which state it is in. While
-// sound is on, the sound waves pulse gently (not with reduced motion). `compact`
-// drops the words, for the narrow top bar during a round.
-export function SoundToggle({ on, onToggle, labelOn = "Sound on", labelOff = "Sound off", compact }) {
-  return c.jsxs("button", {
-    type: "button", className: "kyr-btn kyr-sound" + (on ? " is-on" : ""),
-    onClick: onToggle, "aria-pressed": on, "aria-label": on ? labelOn : labelOff, title: on ? labelOn : labelOff,
+// A chalk-outlined tag that says "Sound on" or "Sound off" (the words matter:
+// a lone speaker icon is easy to miss and does not say which state it is in).
+// Tapping it opens a small card with two switches: Music, and Sound effects.
+// While anything is on, the sound waves pulse gently (not with reduced motion).
+// `compact` drops the words, for the narrow top bar during a round.
+export function SoundMenu({ musicOn, effectsOn, onMusic, onEffects, labels, compact }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef(null);
+  const any = musicOn || effectsOn;
+  const L = labels || { on: "Sound on", off: "Sound off", music: "Music", effects: "Sound effects", menu: "Sound settings" };
+
+  useEffect(() => {
+    if (!open) return;
+    const away = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("pointerdown", away);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerdown", away); document.removeEventListener("keydown", esc); };
+  }, [open]);
+
+  const row = (label, on, onChange) => c.jsxs("button", {
+    type: "button", role: "switch", "aria-checked": on, className: "kyr-sound-row", onClick: onChange,
     children: [
-      c.jsxs("svg", { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, children: [
-        c.jsx("path", { d: "M4 9v6h4l5 4V5L8 9H4z", fill: on ? "currentColor" : "none" }),
-        on
-          ? c.jsxs("g", { className: "kyr-sound-waves", children: [c.jsx("path", { d: "M16.5 8.5a5 5 0 0 1 0 7" }), c.jsx("path", { d: "M19 6a8.5 8.5 0 0 1 0 12" })] })
-          : c.jsx("path", { d: "M16.5 9.5l5 5M21.5 9.5l-5 5" })
-      ] }),
-      !compact && c.jsx("span", { className: "kyr-sound-label", children: on ? labelOn : labelOff })
+      c.jsx("span", { children: label }),
+      c.jsx("span", { className: "kyr-switch" + (on ? " is-on" : ""), "aria-hidden": true, children: c.jsx("span", {}) })
     ]
   });
+
+  return c.jsxs("div", { ref, className: "kyr-sound-wrap", children: [
+    c.jsxs("button", {
+      type: "button", className: "kyr-btn kyr-sound" + (any ? " is-on" : ""),
+      onClick: () => setOpen((o) => !o), "aria-expanded": open, "aria-haspopup": "true",
+      "aria-label": `${L.menu}: ${any ? L.on : L.off}`, title: L.menu,
+      children: [
+        c.jsxs("svg", { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, children: [
+          c.jsx("path", { d: "M4 9v6h4l5 4V5L8 9H4z", fill: any ? "currentColor" : "none" }),
+          any
+            ? c.jsxs("g", { className: "kyr-sound-waves", children: [c.jsx("path", { d: "M16.5 8.5a5 5 0 0 1 0 7" }), c.jsx("path", { d: "M19 6a8.5 8.5 0 0 1 0 12" })] })
+            : c.jsx("path", { d: "M16.5 9.5l5 5M21.5 9.5l-5 5" })
+        ] }),
+        !compact && c.jsx("span", { className: "kyr-sound-label", children: any ? L.on : L.off }),
+        c.jsx("svg", { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 3, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, style: { marginLeft: -2, transform: open ? "rotate(180deg)" : "none", transition: "transform 0.15s" }, children: c.jsx("path", { d: "M6 9l6 6 6-6" }) })
+      ]
+    }),
+    open && c.jsxs("div", { className: "kyr-sound-card", role: "group", "aria-label": L.menu, children: [
+      row(L.music, musicOn, onMusic),
+      row(L.effects, effectsOn, onEffects)
+    ] })
+  ] });
 }
 
 // ---------------------------------------------------------------------------

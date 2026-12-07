@@ -16,6 +16,7 @@
 //   * whether the 1 to 10 rating was already given for a chapter, so nobody is
 //     asked twice (the number itself is NOT saved)
 //   * whether the tutorial was finished, and the last topic played
+//   * whether music and sound effects are on (loadSoundPrefs below)
 //
 // What is NEVER saved: which answers were picked, which questions were missed,
 // or anything that could say what a person does not know. On a shared
@@ -115,6 +116,24 @@ export function saveSession(session) {
       chapters
     }));
   } catch {}
+}
+
+// Sound settings (music on or off, sound effects on or off) are saved too, so
+// a player who turned the music off is not surprised by it next visit. They
+// are kept under their own key, and "Start over" leaves them alone.
+const SOUND_KEY = "kyr-sound";
+export function loadSoundPrefs() {
+  const ls = store();
+  try {
+    const d = ls && JSON.parse(ls.getItem(SOUND_KEY) || "null");
+    if (d && typeof d === "object") return { music: d.m !== 0, effects: d.s !== 0 };
+  } catch {}
+  return { music: true, effects: true };
+}
+export function saveSoundPrefs({ music, effects }) {
+  const ls = store();
+  if (!ls) return;
+  try { ls.setItem(SOUND_KEY, JSON.stringify({ m: music ? 1 : 0, s: effects ? 1 : 0 })); } catch {}
 }
 
 // "Start over": wipes the saved copy. The caller swaps in newSession().

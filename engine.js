@@ -70,15 +70,15 @@ import { c, u, C, U, LOGO, useState, useEffect, useRef, injectStyles } from "./t
 import { R } from "./copy.js";
 import {
   ROUND_SIZE, HEARTS_PER_ROUND, PASS_MARK, ROUNDS_PER_CHAPTER,
-  prizeFor, playingFor, starsFor, musicStageFor, fmtMoney,
+  prizeFor, playingFor, starsFor, fmtMoney,
   buildRoundDeck, buildDeck, buildTutorialDeck, shareText
 } from "./rules.js";
-import { Board, Chalk, Btn, IconBtn, Icons, SoundToggle, Hearts, IndexCard, Stars, ResultSquares, Modal, ChalkDust, stripBg } from "./ui.js";
+import { Board, Chalk, Btn, IconBtn, Icons, SoundMenu, Hearts, IndexCard, Stars, ResultSquares, Modal, ChalkDust, stripBg } from "./ui.js";
 import * as EV from "./events.js";
 import { SfxEngine, MusicEngine } from "./audio.js";
 import { TopicsScreen, PartnerHomeCard, PartnerLogo, Folder, SoonFolder, topicColor, papersFor, titleCase } from "./map.js";
 import { TopicPathScreen } from "./district.js";
-import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, nextRound, topicProgress } from "./state.js";
+import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, nextRound, topicProgress, loadSoundPrefs, saveSoundPrefs } from "./state.js";
 import { loadChapter, loadTutorial, loadSpecial, loadDistricts } from "./content.js";
 import { TourOverlay, TourBail, TourBailConfirm, injectTourStyles, activeStep } from "./tutorial.js";
 
@@ -152,7 +152,8 @@ export function App() {
   const [picks, setPicks] = useState([]);
 
   // Chrome
-  const [muted, setMuted] = useState(false);
+  // Music and sound effects are switched separately, and remembered (state.js).
+  const [soundPrefs, setSoundPrefs] = useState(loadSoundPrefs);
   const [homeConfirm, setHomeConfirm] = useState(false);
   const [logoConfirm, setLogoConfirm] = useState(false);
 
@@ -167,7 +168,7 @@ export function App() {
   useEffect(() => {
     injectStyles();
     injectTourStyles();
-    EV.beginSession({ soundOn: !muted });
+    EV.beginSession({ soundOn: soundPrefs.effects || soundPrefs.music });
     return () => { if (lockTimer.current) clearTimeout(lockTimer.current); };
   }, []); // eslint-disable-line
 
@@ -187,9 +188,10 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    sfx.current.setMuted(muted);
-    music.current.setMuted(muted);
-  }, [muted]);
+    sfx.current.setMuted(!soundPrefs.effects);
+    music.current.setMuted(!soundPrefs.music);
+    saveSoundPrefs(soundPrefs);
+  }, [soundPrefs]);
 
   // Special topic screen views, recorded as nav events so the data shows how
   // many people arrive, how far into the opening screens they get, and how many
@@ -202,6 +204,11 @@ export function App() {
 
   const currentQ = deck[level];
   const isQuiet = !isTutorial && !isSpecial && !!((chapterMeta && chapterMeta.quiet) || (district && district.quiet));
+  // The music fades out while a quiet chapter is being played, and comes back after.
+  useEffect(() => {
+    const playingQuiet = isQuiet && ["loading", "playing", "locking", "feedback", "card", "roundEnd", "rateafter"].includes(phase);
+    music.current.setQuiet(playingQuiet);
+  }, [isQuiet, phase]);
   // Chapter numbers count every chapter, written or not, matching the folders.
   const chapterNumber = (d, ch) => (d && ch ? d.chapters.findIndex((x) => x.id === ch.id) + 1 : 0);
 
@@ -226,8 +233,11 @@ export function App() {
       } catch {}
     }
     if (audioCtx.current) {
+      if (audioCtx.current.state === "suspended") { try { audioCtx.current.resume(); } catch {} }
       sfx.current.init(audioCtx.current);
       music.current.init(audioCtx.current);
+      // The song plays the whole time, from the first tap on.
+      music.current.start();
     }
   };
 
@@ -257,14 +267,14 @@ export function App() {
   };
 
   const goTopics = () => {
-    initAudio(); sfx.current.click(); music.current.stop();
+    initAudio(); sfx.current.click();
     endRunIfPlaying();
     EV.trackNav("topics"); resetRound(); setPhase("topics");
   };
 
   const goPath = () => {
     if (!district) return goTopics();
-    initAudio(); sfx.current.click(); music.current.stop();
+    initAudio(); sfx.current.click();
     endRunIfPlaying();
     EV.trackNav("path"); resetRound(); setPhase("path");
   };
@@ -300,7 +310,7 @@ export function App() {
   };
 
   const goStart = () => {
-    music.current.stop();
+   
     endRunIfPlaying();
     try {
       if (typeof window !== "undefined" && window.location.search) {
@@ -345,7 +355,7 @@ export function App() {
     EV.flush();
     setSession((s) => markRated(s, chapterMeta.id, "after"));
     setPhase("roundEnd");
-    if (!isQuiet) setTimeout(() => sfx.current.win(), 250);
+    if (!isQuiet) setTimeout(() => sfx.current.chapterDone(), 250);
   };
 
   const beginRound = async (d, chMeta, round) => {
@@ -369,7 +379,6 @@ export function App() {
       });
       EV.trackNav("round_start");
       setPhase("playing");
-      if (!quiet) setTimeout(() => { music.current.start(); music.current.setStage(1); }, 200);
     } catch (err) {
       setLoadError(err.message || String(err));
       setPhase("loaderror");
@@ -381,7 +390,7 @@ export function App() {
   // -------------------------------------------------------------------------
   const startTutorial = async () => {
     initAudio(); sfx.current.click();
-    music.current.stop();
+   
     endRunIfPlaying();
     resetRound();
     setLoadError(null);
@@ -395,7 +404,6 @@ export function App() {
       setTourIdx(0);
       EV.trackModeStart("tutorial", dealt, { deckSize: dealt.length, lives: HEARTS_PER_ROUND });
       setPhase("playing");
-      setTimeout(() => { music.current.start(); music.current.setStage(1); }, 200);
     } catch (err) {
       setLoadError(err.message || String(err));
       setPhase("loaderror");
@@ -409,7 +417,7 @@ export function App() {
     EV.trackTutorialStep("skipped", { level, atStep: tourIdx });
     EV.trackRunEnd("abandoned", { level, mode: "tutorial" });
     EV.flush();
-    sfx.current.click(); music.current.stop();
+    sfx.current.click();
     resetRound();
     EV.trackNav("topics");
     setPhase("topics");
@@ -450,7 +458,6 @@ export function App() {
       EV.track("self_rating", { topicId: pool.topicId, when: "before", rating: ratingPre });
       EV.trackNav("round_start");
       setPhase("playing");
-      setTimeout(() => { music.current.start(); music.current.setStage(1); }, 200);
     } catch (err) {
       setLoadError(err.message || String(err));
       setPhase("loaderror");
@@ -533,7 +540,7 @@ export function App() {
         setCorrectCount((v) => v + 1);
         setResults((r) => { const copy = r.slice(); copy[level] = true; return copy; });
         setLastRight(true);
-        if (!isQuiet) sfx.current.correct(nextStreak >= 3 ? 2 : 1);
+        if (!isQuiet) sfx.current.correct(nextStreak);
         setPhase("feedback");
       } else if (isTutorial && currentQ.retryOnWrong) {
         // Tutorial retry: the pick is crossed off and they go again. No heart,
@@ -542,7 +549,7 @@ export function App() {
         setSelected(null);
         setRetryNotice(true);
         setShake(true); setTimeout(() => setShake(false), 460);
-        sfx.current.tone(196, 0.18, "triangle", 0.05);
+        sfx.current.wrong();
         setPhase("playing");
       } else {
         if (!isSpecial) setHearts((h) => h - 1);
@@ -551,9 +558,8 @@ export function App() {
         setLastRight(false);
         if (!isQuiet) {
           setShake(true); setTimeout(() => setShake(false), 460);
-          // A soft low tap, not a buzzer.
-          sfx.current.tone(196, 0.18, "triangle", 0.06);
-          sfx.current.tone(147, 0.26, "sine", 0.04, 0.08);
+          // A gentle "uh-oh", never a buzzer.
+          sfx.current.wrong();
         }
         setPhase("feedback");
       }
@@ -603,7 +609,7 @@ export function App() {
     const next = level + 1;
 
     if (isSpecial && next >= deck.length) {
-      music.current.stop();
+     
       EV.trackRunEnd("finished", { level, mode: "special", correct: correctCount, wrong: deck.length - correctCount });
       EV.flush();
       setPhase("ropost");
@@ -611,7 +617,7 @@ export function App() {
     }
 
     if (isTutorial && next >= deck.length) {
-      music.current.stop();
+     
       EV.trackTutorialStep("completed", { level, correct: correctCount });
       EV.trackRunEnd("tutorial_done", { level, mode: "tutorial", correct: correctCount, wrong: results.filter((r) => r === false).length });
       EV.flush();
@@ -626,13 +632,11 @@ export function App() {
 
     setLevel(next);
     setSelected(null); setCardIdx(0); setRemovedAnswers([]); setRetryNotice(false);
-    const nextStage = musicStageFor(next);
-    if (nextStage !== musicStageFor(level)) music.current.setStage(nextStage);
     setPhase("playing");
   };
 
   const finishRound = () => {
-    music.current.stop();
+   
     const wrong = results.filter((r) => r === false).length;
     const passed = correctCount >= PASS_MARK;
     const stars = starsFor(correctCount, passed);
@@ -661,7 +665,7 @@ export function App() {
       return;
     }
     setPhase("roundEnd");
-    if (passed && !isQuiet) setTimeout(() => sfx.current.win(), 250);
+    if (!isQuiet) setTimeout(() => (passed ? (chapterDoneNow ? sfx.current.chapterDone() : sfx.current.win()) : sfx.current.outOfHearts()), 250);
   };
 
   // -------------------------------------------------------------------------
@@ -754,9 +758,13 @@ export function App() {
   // -------------------------------------------------------------------------
   // Screens
   // -------------------------------------------------------------------------
-  const toggleSound = () => { initAudio(); setMuted((m) => !m); };
-  const soundBtn = c.jsx(SoundToggle, { on: !muted, onToggle: toggleSound, labelOn: R.soundOn, labelOff: R.soundOff });
-  const soundBtnSmall = c.jsx(SoundToggle, { on: !muted, onToggle: toggleSound, labelOn: R.soundOn, labelOff: R.soundOff, compact: true });
+  const soundProps = {
+    musicOn: soundPrefs.music, effectsOn: soundPrefs.effects, labels: R.sound,
+    onMusic: () => { initAudio(); setSoundPrefs((p) => ({ ...p, music: !p.music })); },
+    onEffects: () => { initAudio(); setSoundPrefs((p) => ({ ...p, effects: !p.effects })); }
+  };
+  const soundBtn = c.jsx(SoundMenu, soundProps);
+  const soundBtnSmall = c.jsx(SoundMenu, { ...soundProps, compact: true });
 
   // Wide screens (title, topics, chapters, questions) use the whole board on a
   // laptop. Everything else stays in a narrow, readable column.

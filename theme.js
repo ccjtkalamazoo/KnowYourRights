@@ -197,6 +197,23 @@ export const CSS_TEXT = `
   .kyr-sound-waves { animation: kyr-waves 1.8s ease-in-out infinite; transform-origin: 13px 12px; }
   @keyframes kyr-waves { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
   .kyr-sound-label { white-space: nowrap; }
+  .kyr-sound-wrap { position: relative; display: inline-flex; }
+  .kyr-sound-card {
+    position: absolute; top: calc(100% + 8px); right: 0; z-index: 250; min-width: 220px;
+    background: ${u.paper}; color: ${u.ink}; box-shadow: 0 6px 0 rgba(0,0,0,0.3); padding: 6px;
+    display: flex; flex-direction: column; animation: kyr-fade-in 0.15s ease-out;
+  }
+  .kyr-sound-card::before { content: ""; position: absolute; top: -7px; right: 22px; width: 14px; height: 14px; background: ${u.paper}; transform: rotate(45deg); }
+  .kyr-sound-row {
+    position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 0 10px;
+    background: transparent; border: none; border-radius: 8px; color: ${u.ink}; font-family: ${C.body}; font-size: 16px; font-weight: 700; cursor: pointer; text-align: left;
+  }
+  .kyr-sound-row:hover { background: #f1ead9; }
+  .kyr-sound-row:focus-visible { outline: 3px solid ${u.chalkYellowDeep}; outline-offset: 1px; }
+  .kyr-switch { width: 44px; height: 26px; border-radius: 13px; background: #cfc3a8; position: relative; flex: none; transition: background 0.15s; }
+  .kyr-switch span { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,0.3); transition: transform 0.15s; }
+  .kyr-switch.is-on { background: ${u.penGreen}; }
+  .kyr-switch.is-on span { transform: translateX(18px); }
 
   /* Layout helpers. Phones get one column; laptops and desktops (900px and
      up) get a wider board so the screen is not mostly empty:

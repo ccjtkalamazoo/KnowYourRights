@@ -216,8 +216,7 @@ export const R = {
     goLabel: "Open it",
     stayLabel: "Stay here"
   },
-  soundOn: "Sound on",
-  soundOff: "Sound off",
+  sound: { on: "Sound on", off: "Sound off", music: "Music", effects: "Sound effects", menu: "Sound settings" },
   loading: "Dealing the questions…",
   loadErrorTitle: "That round did not load.",
   loadErrorBody: "Its questions could not be fetched. Check your connection and try again.",
