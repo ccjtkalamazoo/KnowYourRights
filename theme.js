@@ -171,7 +171,7 @@ export const CSS_TEXT = `
   }
   .kyr-logo { background: transparent; border: none; padding: 4px; cursor: pointer; line-height: 0; opacity: 0.85; -webkit-tap-highlight-color: transparent; }
   .kyr-logo:hover, .kyr-logo:focus-visible { opacity: 1; }
-  .kyr-logo img { height: 52px; width: auto; display: block; }
+  .kyr-logo img { height: 72px; width: auto; display: block; }
   .kyr-privacy { color: ${u.chalkDim}; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; padding: 10px 4px; }
   .kyr-privacy:hover, .kyr-privacy:focus-visible { color: ${u.chalk}; }
 
@@ -239,7 +239,7 @@ export const CSS_TEXT = `
 
   @media (min-width: 900px) {
     .kyr-col { padding-top: 26px; }
-    .kyr-logo img { height: 64px; }
+    .kyr-logo img { height: 96px; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
