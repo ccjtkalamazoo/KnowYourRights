@@ -135,6 +135,9 @@ export function SoundMenu({ musicOn, effectsOn, onMusic, onEffects, labels, comp
   const [open, setOpen] = useState(false);
   const ref = useRef(null);
   const any = musicOn || effectsOn;
+  // With no music switch (music is on hold), the button simply turns sound
+  // effects on and off, with no menu.
+  const simple = !onMusic;
   const L = labels || { on: "Sound on", off: "Sound off", music: "Music", effects: "Sound effects", menu: "Sound settings" };
 
   useEffect(() => {
@@ -157,8 +160,9 @@ export function SoundMenu({ musicOn, effectsOn, onMusic, onEffects, labels, comp
   return c.jsxs("div", { ref, className: "kyr-sound-wrap", children: [
     c.jsxs("button", {
       type: "button", className: "kyr-btn kyr-sound" + (any ? " is-on" : ""),
-      onClick: () => setOpen((o) => !o), "aria-expanded": open, "aria-haspopup": "true",
-      "aria-label": `${L.menu}: ${any ? L.on : L.off}`, title: L.menu,
+      onClick: simple ? onEffects : () => setOpen((o) => !o),
+      "aria-expanded": simple ? undefined : open, "aria-haspopup": simple ? undefined : "true", "aria-pressed": simple ? any : undefined,
+      "aria-label": simple ? (any ? L.on : L.off) : `${L.menu}: ${any ? L.on : L.off}`, title: simple ? (any ? L.on : L.off) : L.menu,
       children: [
         c.jsxs("svg", { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2.2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, children: [
           c.jsx("path", { d: "M4 9v6h4l5 4V5L8 9H4z", fill: any ? "currentColor" : "none" }),
@@ -167,10 +171,10 @@ export function SoundMenu({ musicOn, effectsOn, onMusic, onEffects, labels, comp
             : c.jsx("path", { d: "M16.5 9.5l5 5M21.5 9.5l-5 5" })
         ] }),
         !compact && c.jsx("span", { className: "kyr-sound-label", children: any ? L.on : L.off }),
-        c.jsx("svg", { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 3, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, style: { marginLeft: -2, transform: open ? "rotate(180deg)" : "none", transition: "transform 0.15s" }, children: c.jsx("path", { d: "M6 9l6 6 6-6" }) })
+        !simple && c.jsx("svg", { width: 12, height: 12, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 3, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true, style: { marginLeft: -2, transform: open ? "rotate(180deg)" : "none", transition: "transform 0.15s" }, children: c.jsx("path", { d: "M6 9l6 6 6-6" }) })
       ]
     }),
-    open && c.jsxs("div", { className: "kyr-sound-card", role: "group", "aria-label": L.menu, children: [
+    open && !simple && c.jsxs("div", { className: "kyr-sound-card", role: "group", "aria-label": L.menu, children: [
       row(L.music, musicOn, onMusic),
       row(L.effects, effectsOn, onEffects)
     ] })

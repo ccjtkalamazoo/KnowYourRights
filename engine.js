@@ -104,6 +104,12 @@ const linkedSpecial = () => {
 // How long the game holds on a locked answer before the result, in ms. Short,
 // because rounds are meant to feel quick.
 const LOCK_PAUSE_MS = 900;
+
+// MUSIC IS ON HOLD (December 2026). The song Kaleb picked is in audio.js and
+// fully wired up, but for now the game ships with sound effects only. Set this
+// to true to bring the music back; the sound button then opens a small menu
+// with separate Music and Sound effects switches.
+const MUSIC_ENABLED = false;
 const CARD_COUNT = 2;
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -236,8 +242,8 @@ export function App() {
       if (audioCtx.current.state === "suspended") { try { audioCtx.current.resume(); } catch {} }
       sfx.current.init(audioCtx.current);
       music.current.init(audioCtx.current);
-      // The song plays the whole time, from the first tap on.
-      music.current.start();
+      // The song plays the whole time, from the first tap on (when enabled).
+      if (MUSIC_ENABLED) music.current.start();
     }
   };
 
@@ -759,8 +765,8 @@ export function App() {
   // Screens
   // -------------------------------------------------------------------------
   const soundProps = {
-    musicOn: soundPrefs.music, effectsOn: soundPrefs.effects, labels: R.sound,
-    onMusic: () => { initAudio(); setSoundPrefs((p) => ({ ...p, music: !p.music })); },
+    musicOn: MUSIC_ENABLED && soundPrefs.music, effectsOn: soundPrefs.effects, labels: R.sound,
+    onMusic: MUSIC_ENABLED ? () => { initAudio(); setSoundPrefs((p) => ({ ...p, music: !p.music })); } : null,
     onEffects: () => { initAudio(); setSoundPrefs((p) => ({ ...p, effects: !p.effects })); }
   };
   const soundBtn = c.jsx(SoundMenu, soundProps);
@@ -768,9 +774,12 @@ export function App() {
 
   // Wide screens (title, topics, chapters, questions) use the whole board on a
   // laptop. Everything else stays in a narrow, readable column.
+  // The sound button is on every screen: in a slim strip at the top, or in the
+  // top bar during a round (opts.noStrip), where it sits next to the hearts.
   const page = (children, opts = {}) => c.jsxs(Board, {
     onLogoClick: askLogo, shake: opts.shake,
     children: [
+      !opts.noStrip && c.jsx("div", { className: "kyr-strip", children: soundBtn }, "strip"),
       c.jsx("div", { className: opts.wide ? "kyr-wide" : "kyr-narrow", children }, "screen"),
       logoConfirm && c.jsx(Modal, { title: R.logoConfirm.title, body: R.logoConfirm.body, primaryLabel: R.logoConfirm.goLabel, secondaryLabel: R.logoConfirm.stayLabel, onPrimary: confirmLogo, onSecondary: cancelLogo }),
       homeConfirm && c.jsx(Modal, { title: R.homeConfirm.title, body: R.homeConfirm.body, primaryLabel: R.homeConfirm.leaveLabel, secondaryLabel: R.homeConfirm.stayLabel, danger: true, onPrimary: confirmHome, onSecondary: cancelHome }),
@@ -791,7 +800,7 @@ export function App() {
 
   if (phase === "start")
     return page(c.jsx(StartScreen, {
-      soundBtn, session, districts,
+      session, districts,
       partner: districts.find((d) => d.live && d.partner),
       onPartner: openFromHome,
       onTopic: openFromHome,
@@ -835,7 +844,7 @@ export function App() {
         onContinue: (d, ch, round) => startRound(d, ch, round), onStartOver: startOver,
         onDistricts: setDistricts
       })
-    ] }), { wide: true });
+    ] }), { wide: true, noStrip: true });
 
   if (phase === "path")
     return page(district
@@ -892,7 +901,10 @@ export function App() {
       ? c.jsx(Chalk, { size: 23, color: u.chalkDim, "data-tour": "progress", children: `${level + 1} of ${deck.length}` })
       : isQuiet ? c.jsx("span", {})
       : c.jsx(MoneyLabel, { phase, correct: correctCount, lastRight }),
-    isSpecial ? soundBtnSmall : c.jsx(Hearts, { count: hearts, max: HEARTS_PER_ROUND, crackIndex: showCrack ? hearts : -1, "data-tour": "hearts" })
+    c.jsxs("div", { style: { display: "flex", alignItems: "center", gap: 6 }, children: [
+      !isSpecial && c.jsx(Hearts, { count: hearts, max: HEARTS_PER_ROUND, crackIndex: showCrack ? hearts : -1, "data-tour": "hearts" }),
+      soundBtnSmall
+    ] })
   ] });
 
   if (phase === "card")
@@ -900,20 +912,20 @@ export function App() {
       question: currentQ, cardIdx, topBar: topBar(false),
       onNext: nextCard, onPrev: prevCard, onDone: afterCards, doneLabel: lastCardLabel(),
       isSpecial
-    }), { tour: true });
+    }), { tour: true, noStrip: true });
 
   if (phase === "feedback")
     return page(c.jsx(FeedbackScreen, {
       question: currentQ, selected, right: lastRight, streak, hearts, isSpecial, quiet: isQuiet,
       topBar: topBar(!lastRight), onSeeWhy: seeWhy
-    }), { tour: true, shake, wide: true });
+    }), { tour: true, shake, wide: true, noStrip: true });
 
   // playing or locking
   return page(c.jsx(QuestionScreen, {
     question: currentQ, level, size: deck.length, results, selected, phase, isSpecial,
     removedAnswers, retryNotice, topBar: topBar(false),
     onSelect, onLockIn
-  }), { tour: true, shake, wide: true });
+  }), { tour: true, shake, wide: true, noStrip: true });
 }
 
 // ===========================================================================
@@ -975,12 +987,11 @@ const answerBase = {
 // what is inside. A featured partner topic, if there is one, sits under PLAY:
 // that spot is part of what a partner pays for. On phones the topics row
 // swipes sideways; on a laptop it sits along the bottom of the board.
-function StartScreen({ onPlay, soundBtn, partner, onPartner, districts = [], session, onTopic }) {
+function StartScreen({ onPlay, partner, onPartner, districts = [], session, onTopic }) {
   const S = R.start;
   const regular = districts.filter((d) => !d.partner);
   const shelf = [...regular.filter((d) => d.live), ...regular.filter((d) => !d.live)].slice(0, 5);
   return c.jsxs("div", { className: "kyr-home", style: { animation: "kyr-fade-in 0.35s ease-out" }, children: [
-    c.jsx("div", { style: { display: "flex", justifyContent: "flex-end" }, children: soundBtn }),
     c.jsxs("div", { className: "kyr-home-top", children: [
       c.jsxs("div", { className: "kyr-home-title", children: [
         c.jsx(Chalk, { as: "h1", size: 68, style: { lineHeight: 0.98 }, children: "Know Your Rights" }),

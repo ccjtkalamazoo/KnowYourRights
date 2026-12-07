@@ -198,6 +198,7 @@ export const CSS_TEXT = `
   @keyframes kyr-waves { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
   .kyr-sound-label { white-space: nowrap; }
   .kyr-sound-wrap { position: relative; display: inline-flex; }
+  .kyr-strip { display: flex; justify-content: flex-end; min-height: 44px; margin-bottom: 6px; }
   .kyr-sound-card {
     position: absolute; top: calc(100% + 8px); right: 0; z-index: 250; min-width: 220px;
     background: ${u.paper}; color: ${u.ink}; box-shadow: 0 6px 0 rgba(0,0,0,0.3); padding: 6px;
