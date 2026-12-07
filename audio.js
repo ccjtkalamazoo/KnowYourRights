@@ -19,6 +19,10 @@
 // with each right answer in a row. A wrong answer is a gentle "uh-oh": two
 // soft notes stepping down, never a buzzer.
 //
+// When a sound effect plays, the music dips for a moment and comes back
+// (ducking), so the two never fight over the same moment. Bigger moments dip
+// deeper and longer.
+//
 // Music and sound effects can be turned off separately (engine.js, the sound
 // menu). Both engines share one AudioContext, made on the first tap, because
 // browsers will not play audio before the player touches the page.
@@ -102,7 +106,10 @@ const CLIMB = [55, 57, 60, 62, 64, 67, 69];
 const maj7 = (m) => [m, m + 4, m + 7, m + 11];
 
 export class SfxEngine {
-  constructor() { this.ctx = null; this.muted = false; this.out = null; this.echo = null; this.chord = 0; }
+  constructor() { this.ctx = null; this.muted = false; this.out = null; this.echo = null; this.chord = 0; this.ducker = null; }
+  // engine.js hands in the music's duck(), so each sound can make room for itself.
+  setDucker(fn) { this.ducker = fn; }
+  duck(depth, hold) { if (this.ducker) this.ducker(depth, hold); }
   init(ctx) {
     if (this.ctx) return;
     this.ctx = ctx;
@@ -136,14 +143,15 @@ export class SfxEngine {
   nextChord() { const c = TAP_CHORDS[this.chord % TAP_CHORDS.length]; this.chord++; return c; }
 
   // The moments. Every public method is safe to call before init or while muted.
-  select() { if (!this.ok()) return; const t = this.now(); this.body(t, 0.06, 180); this.keys(t, this.nextChord().map((m) => m + 12), 0.9, 0.025); }
-  click() { if (!this.ok()) return; const t = this.now(); this.body(t, 0.05, 200); this.keys(t, this.nextChord().slice(1).map((m) => m + 12), 0.8, 0.022); }
+  select() { if (!this.ok()) return; this.duck(0.55, 0.3); const t = this.now(); this.body(t, 0.06, 180); this.keys(t, this.nextChord().map((m) => m + 12), 0.9, 0.025); }
+  click() { if (!this.ok()) return; this.duck(0.6, 0.25); const t = this.now(); this.body(t, 0.05, 200); this.keys(t, this.nextChord().slice(1).map((m) => m + 12), 0.8, 0.022); }
   modalOpen() { this.click(); }
-  lockIn() { if (!this.ok()) return; const t = this.now(); const c = this.nextChord(); this.swell(t, c.map((m) => m + 12), 1, 0.03); this.keys(t + 0.1, [c[3] + 24], 0.6, 0.025); }
+  lockIn() { if (!this.ok()) return; this.duck(0.45, 0.45); const t = this.now(); const c = this.nextChord(); this.swell(t, c.map((m) => m + 12), 1, 0.03); this.keys(t + 0.1, [c[3] + 24], 0.6, 0.025); }
   // streak: how many right in a row, counting this one. Each one climbs a step;
   // the third in a row gets its own little run.
   correct(streak = 1) {
     if (!this.ok()) return;
+    this.duck(0.3, streak === 3 ? 1 : 0.8);
     const t = this.now();
     if (streak === 3) {
       this.kick(t, 0.26);
@@ -155,24 +163,26 @@ export class SfxEngine {
     this.keys(t, maj7(m - 12), 1.1, 0.045);
     this.keys(t + 0.08, [m + 12], 0.6, 0.04);
   }
-  wrong() { if (!this.ok()) return; const t = this.now(); this.keys(t, [67, 71], 0.45, 0.035); this.keys(t + 0.16, [64, 67], 0.8, 0.035); }
+  wrong() { if (!this.ok()) return; this.duck(0.35, 0.7); const t = this.now(); this.keys(t, [67, 71], 0.45, 0.035); this.keys(t + 0.16, [64, 67], 0.8, 0.035); }
   outOfHearts() {
     if (!this.ok()) return;
+    this.duck(0.25, 1.6);
     const t = this.now();
     this.keys(t, [67], 0.5, 0.035); this.keys(t + 0.18, [64], 0.5, 0.035); this.keys(t + 0.36, [60], 0.6, 0.035);
     this.swell(t + 0.5, [48, 52, 55, 59], 1.4, 0.022);
   }
-  cardFlip() { if (!this.ok()) return; const t = this.now(); noise(this.ctx, this.out, t, 0.25, { vol: 0.06, f: 400, f2: 2600, q: 0.6 }); this.keys(t + 0.08, this.nextChord().map((m) => m + 12), 0.9, 0.018); }
+  cardFlip() { if (!this.ok()) return; this.duck(0.55, 0.4); const t = this.now(); noise(this.ctx, this.out, t, 0.25, { vol: 0.06, f: 400, f2: 2600, q: 0.6 }); this.keys(t + 0.08, this.nextChord().map((m) => m + 12), 0.9, 0.018); }
   cardRevisit() { if (!this.ok()) return; const t = this.now(); noise(this.ctx, this.out, t, 0.2, { vol: 0.045, f: 2600, f2: 500, q: 0.6 }); }
   win() {
     if (!this.ok()) return;
+    this.duck(0.2, 1.8);
     const t = this.now();
     this.kick(t, 0.3);
     this.keys(t, maj7(48), 1.8, 0.045);
     [60, 64, 67, 71, 74].forEach((m, i) => this.keys(t + 0.25 + i * 0.08, [m], 0.8, 0.035));
     this.bass(t, 36, 0.8);
   }
-  chapterDone() { if (!this.ok()) return; const t = this.now(); this.kick(t, 0.4); this.keys(t + 0.1, maj7(53), 1.6, 0.045); this.bass(t + 0.1, 41, 0.6); }
+  chapterDone() { if (!this.ok()) return; this.duck(0.2, 1.6); const t = this.now(); this.kick(t, 0.4); this.keys(t + 0.1, maj7(53), 1.6, 0.045); this.bass(t + 0.1, 41, 0.6); }
 }
 
 // ---------------------------------------------------------------------------
@@ -236,6 +246,16 @@ export class MusicEngine {
     this.fadeTo(0, 0.4);
   }
   setMuted(m) { this.muted = m; this.fadeTo(this.level(), m ? 0.3 : 1.2); }
+  // Ducking: dip to `depth` of the normal level quickly, hold, then ease back.
+  duck(depth = 0.5, hold = 0.4) {
+    if (!this.out || !this.timer || this.level() === 0) return;
+    const t = this.ctx.currentTime, g = this.out.gain, full = this.level();
+    g.cancelScheduledValues(t);
+    g.setValueAtTime(g.value, t);
+    g.linearRampToValueAtTime(full * depth, t + 0.05);
+    g.setValueAtTime(full * depth, t + hold);
+    g.linearRampToValueAtTime(full, t + hold + 0.6);
+  }
   // Quiet chapters: fade the music out, then back in when they end.
   setQuiet(q) { if (this.quiet === q) return; this.quiet = q; this.fadeTo(this.level(), q ? 1.5 : 2); }
 

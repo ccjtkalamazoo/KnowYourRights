@@ -105,11 +105,10 @@ const linkedSpecial = () => {
 // because rounds are meant to feel quick.
 const LOCK_PAUSE_MS = 900;
 
-// MUSIC IS ON HOLD (December 2026). The song Kaleb picked is in audio.js and
-// fully wired up, but for now the game ships with sound effects only. Set this
-// to true to bring the music back; the sound button then opens a small menu
-// with separate Music and Sound effects switches.
-const MUSIC_ENABLED = false;
+// Music is on (December 2026). Every sound effect dips the music for a moment
+// so the two do not compete (audio.js). Set this to false to ship with sound
+// effects only; the sound button then becomes a plain on/off switch.
+const MUSIC_ENABLED = true;
 const CARD_COUNT = 2;
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -170,6 +169,7 @@ export function App() {
   const cardShownAt = useRef(0);
   if (sfx.current === null) sfx.current = new SfxEngine();
   if (music.current === null) music.current = new MusicEngine();
+  if (!sfx.current.ducker) sfx.current.setDucker((depth, hold) => music.current.duck(depth, hold));
 
   useEffect(() => {
     injectStyles();
