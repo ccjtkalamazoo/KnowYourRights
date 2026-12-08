@@ -471,6 +471,21 @@
     "ro_charges_cannot_drop": "Once a felony is filed, nobody can lower it.",
     "ro_felony_hits_jobs_housing_only": "A felony only affects jobs and housing.",
     "ro_felony_hits_guns_jury_only": "A felony only affects gun rights and jury service.",
-    "ro_felony_hits_record_only": "A felony only shows up on background checks and limits school jobs."
+    "ro_felony_hits_record_only": "A felony only shows up on background checks and limits school jobs.",
+    "bondsman_works_for_jail": "A bondsman works for the jail.",
+    "bondsman_is_required": "You have to use a bondsman to get out.",
+    "lawyer_posts_bond": "Your lawyer can post your bond.",
+    "court_refunds_bondsman_fee": "The court gives back a bondsman's fee.",
+    "court_keeps_all_bond": "The court keeps all bond money.",
+    "refund_needs_acquittal": "Bond money only comes back if you are found not guilty.",
+    "signing_fast_is_fine": "It is fine to sign a bond contract without reading it.",
+    "bondsman_explains_contract": "The bondsman's summary of the contract is enough.",
+    "cosigning_is_just_a_signature": "Co-signing a bond is just a signature.",
+    "bond_cannot_be_ended": "Once posted, a bond lasts the whole case.",
+    "bondsman_needs_judge_ok": "A bondsman needs a court order to turn you in.",
+    "bondsman_changes_bond": "A bondsman can get your bond raised.",
+    "no_one_oversees_bondsmen": "Nobody oversees bondsmen because they are private.",
+    "prosecutor_oversees_bondsmen": "The prosecutor oversees bondsmen.",
+    "jail_oversees_bondsmen": "The jail oversees bondsmen."
   }
 }
