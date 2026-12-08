@@ -1,0 +1,330 @@
+{
+  "chapterId": "court.bond-and-bail.bail-bondsmen",
+  "districtId": "court",
+  "name": "Bail bondsmen",
+  "safetyNote": "Nothing here is legal advice. It explains what a bail bondsman is and what happens when you use one. Some answers are Michigan rules, and other states do it differently.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.01",
+      "version": 1,
+      "q": "Who does a bail bondsman work for?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.01.a",
+          "text": "A private bail bond company.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.01.b",
+          "text": "The court.",
+          "isCorrect": false,
+          "explanation": "No bondsman works for the court. It is a private company.",
+          "misconceptionCode": "bondsman_works_for_court"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.01.c",
+          "text": "The jail.",
+          "isCorrect": false,
+          "explanation": "The jail holds people. A bondsman is a separate business.",
+          "misconceptionCode": "bondsman_works_for_jail"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.01.d",
+          "text": "Your lawyer's office.",
+          "isCorrect": false,
+          "explanation": "A bondsman is not a lawyer and cannot give you legal advice.",
+          "misconceptionCode": "bondsman_is_a_lawyer"
+        }
+      ],
+      "principle": "A bail bondsman works for a private company, and most write bonds for an insurance company. It posts your bond so you can get out, and charges a fee for it. It does not work for the court or the jail, and it is not a lawyer.",
+      "keyPhrase": {
+        "quote": "A bondsman is a business.",
+        "gloss": "Not the court, and not a lawyer."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.02",
+      "version": 1,
+      "q": "Who can pay your bond besides a bail bondsman?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.02.a",
+          "text": "You or your family.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.02.b",
+          "text": "Nobody. Only a bondsman can.",
+          "isCorrect": false,
+          "explanation": "You do not need a bondsman. You or your family can pay the bond to the court.",
+          "misconceptionCode": "bondsman_is_required"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.02.c",
+          "text": "Only your lawyer.",
+          "isCorrect": false,
+          "explanation": "In Michigan a lawyer is not allowed to post bond for anyone charged with a crime.",
+          "misconceptionCode": "lawyer_posts_bond"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.02.d",
+          "text": "Only someone the court picks.",
+          "isCorrect": false,
+          "explanation": "The court does not pick who pays. You or your family can pay it yourselves.",
+          "misconceptionCode": "court_assigns_a_bondsman"
+        }
+      ],
+      "principle": "You do not have to use a bondsman. You or your family can pay the bond yourselves. Call the court or the jail to find out where to pay. Money you pay can come back when the case ends, but a bondsman's fee never does.",
+      "keyPhrase": {
+        "quote": "You can pay the court directly.",
+        "gloss": "A bondsman is a choice, not a rule."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.03",
+      "version": 1,
+      "q": "What can the court give back when your case ends?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.03.a",
+          "text": "Bond money paid directly to the court.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.03.b",
+          "text": "The fee you paid a bondsman.",
+          "isCorrect": false,
+          "explanation": "The court never had that fee. It went to the bondsman's company.",
+          "misconceptionCode": "court_refunds_bondsman_fee"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.03.c",
+          "text": "Nothing. The court keeps all bond money.",
+          "isCorrect": false,
+          "explanation": "Money paid to the court can come back when the case ends.",
+          "misconceptionCode": "court_keeps_all_bond"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.03.d",
+          "text": "Bond money, but only if found not guilty.",
+          "isCorrect": false,
+          "explanation": "Bond money can come back after a guilty finding too. Fines and costs may come out first.",
+          "misconceptionCode": "refund_needs_acquittal"
+        }
+      ],
+      "principle": "Bond money you or your family pay to the court can come back when the case ends, if every court date was kept. If you are found guilty, money you posted yourself may go to fines and costs first. A bondsman's fee goes to the bondsman, not the court, so the court cannot give it back.",
+      "keyPhrase": {
+        "quote": "The court returns court money.",
+        "gloss": "A bondsman's fee was never the court's."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.04",
+      "version": 1,
+      "q": "Who decides how much your bond is?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.04.a",
+          "text": "The judge or magistrate.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.04.b",
+          "text": "The bondsman.",
+          "isCorrect": false,
+          "explanation": "A bondsman only sets its own fee. The court sets the bond.",
+          "misconceptionCode": "bondsman_sets_the_amount"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.04.c",
+          "text": "The prosecutor.",
+          "isCorrect": false,
+          "explanation": "The prosecutor can ask for an amount. Asking is not deciding.",
+          "misconceptionCode": "prosecutor_sets_the_bond"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.04.d",
+          "text": "The jail.",
+          "isCorrect": false,
+          "explanation": "The jail can take your bond money, but the amount comes from the court.",
+          "misconceptionCode": "jail_sets_the_bond"
+        }
+      ],
+      "principle": "A judge sets your bond. A court officer called a magistrate can set it too, if the chief judge allows it. For some small charges, the jail uses a list of amounts the court made. A bondsman never sets the bond, only its own fee.",
+      "keyPhrase": {
+        "quote": "The court sets the bond. The bondsman sets the fee.",
+        "gloss": "Two numbers from two different places."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.05",
+      "version": 1,
+      "q": "What should you do before you co-sign a bail bond?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.05.a",
+          "text": "Read the whole contract first.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.05.b",
+          "text": "Sign fast so they get out sooner.",
+          "isCorrect": false,
+          "explanation": "Speed matters, but a few minutes of reading can save you from a promise you cannot keep.",
+          "misconceptionCode": "signing_fast_is_fine"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.05.c",
+          "text": "Let the bondsman tell you what it says.",
+          "isCorrect": false,
+          "explanation": "The bondsman wrote the contract for its business. Read it yourself and ask questions.",
+          "misconceptionCode": "bondsman_explains_contract"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.05.d",
+          "text": "Nothing. It's just a signature.",
+          "isCorrect": false,
+          "explanation": "Co-signing is a real contract. It can put your money or property on the line.",
+          "misconceptionCode": "cosigning_is_just_a_signature"
+        }
+      ],
+      "principle": "Co-signing a bail bond means signing a contract with the bondsman. The contract says what you owe if the person misses court, and it can ask you to put up your car or house. Read every page, ask questions, and keep a copy.",
+      "keyPhrase": {
+        "quote": "Read it before you sign it.",
+        "gloss": "Co-signing is a contract, not a favor."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.06",
+      "version": 1,
+      "q": "Who is responsible for getting you to court?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.06.a",
+          "text": "You are.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.06.b",
+          "text": "Your bondsman.",
+          "isCorrect": false,
+          "explanation": "A bondsman may call to remind you, because its money is at risk. The order to show up is still yours.",
+          "misconceptionCode": "bondsman_handles_attendance"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.06.c",
+          "text": "Your lawyer.",
+          "isCorrect": false,
+          "explanation": "Your lawyer may remind you. The court ordered you to come, not your lawyer.",
+          "misconceptionCode": "lawyer_handles_attendance"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.06.d",
+          "text": "Whoever paid your bond.",
+          "isCorrect": false,
+          "explanation": "Whoever paid can lose money if you miss. The order to show up is still yours.",
+          "misconceptionCode": "payer_handles_attendance"
+        }
+      ],
+      "principle": "The order to come to court is on you. A bondsman, a lawyer or a family member may remind you, but if nobody calls, the date is still yours. Write down every court date and keep your papers.",
+      "keyPhrase": {
+        "quote": "Showing up is on me.",
+        "gloss": "Nobody else can do it for you."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.07",
+      "version": 1,
+      "q": "What can a bondsman do if they want off your bond?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.07.a",
+          "text": "Take you to jail.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.07.b",
+          "text": "Nothing. The bond lasts the whole case.",
+          "isCorrect": false,
+          "explanation": "A bondsman can end its part by taking you to the jail.",
+          "misconceptionCode": "bond_cannot_be_ended"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.07.c",
+          "text": "Only ask the judge to end it.",
+          "isCorrect": false,
+          "explanation": "Michigan law lets a bondsman take you to the jail without a court order.",
+          "misconceptionCode": "bondsman_needs_judge_ok"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.07.d",
+          "text": "Make the judge raise your bond.",
+          "isCorrect": false,
+          "explanation": "Only the court sets or changes your bond. A bondsman can only end its part.",
+          "misconceptionCode": "bondsman_changes_bond"
+        }
+      ],
+      "principle": "In Michigan, a bondsman who wants off your bond can arrest you and take you to the jail. Police must help if asked. To get out again, you or your family can post bond again, with cash or a new bondsman, if the court allows it. Ask your lawyer or the court how.",
+      "keyPhrase": {
+        "quote": "A bondsman can take you back.",
+        "gloss": "But you can ask to post bond again."
+      }
+    },
+    {
+      "id": "court.bond-and-bail.bail-bondsmen.08",
+      "version": 1,
+      "q": "Who do you complain to about a bail bondsman?",
+      "options": [
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.08.a",
+          "text": "DIFS, the state insurance department.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.08.b",
+          "text": "Nobody. They are a private business.",
+          "isCorrect": false,
+          "explanation": "Bondsmen are private, but the state licenses them and takes complaints.",
+          "misconceptionCode": "no_one_oversees_bondsmen"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.08.c",
+          "text": "The prosecutor on your case.",
+          "isCorrect": false,
+          "explanation": "The prosecutor is the side charging you. It does not oversee bondsmen.",
+          "misconceptionCode": "prosecutor_oversees_bondsmen"
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen.08.d",
+          "text": "The jail where you were held.",
+          "isCorrect": false,
+          "explanation": "The jail holds people. It does not handle complaints about bondsmen.",
+          "misconceptionCode": "jail_oversees_bondsmen"
+        }
+      ],
+      "principle": "Most bondsmen need a Michigan insurance license. To complain, call the state insurance office (DIFS) at 877-999-6442. You can also tell the judge. A court can stop a bondsman from working there.",
+      "keyPhrase": {
+        "quote": "Bondsmen answer to the state.",
+        "gloss": "DIFS takes complaints."
+      }
+    }
+  ]
+}
