@@ -86,7 +86,8 @@ import { SfxEngine, MusicEngine } from "./audio.js";
 import { TopicsScreen, PartnerHomeCard, PartnerLogo, Folder, SoonFolder, topicColor, papersFor, titleCase } from "./map.js";
 import { TopicPathScreen } from "./district.js";
 import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, microProgress, liveChapters, nextRound, topicProgress, loadSoundPrefs, saveSoundPrefs } from "./state.js";
-import { loadChapter, loadTutorial, loadSpecial, loadDistricts } from "./content.js";
+import { loadChapter, loadTutorial, loadSpecial, loadDistricts, loadGlossary } from "./content.js";
+import { Glossed, buildGlossary } from "./glossary.js";
 import { TourOverlay, TourBail, TourBailConfirm, injectTourStyles, activeStep } from "./tutorial.js";
 
 // ---------------------------------------------------------------------------
@@ -199,6 +200,14 @@ export function App() {
   useEffect(() => {
     let alive = true;
     loadDistricts().then((list) => { if (alive) setDistricts(list); }).catch(() => {});
+    return () => { alive = false; };
+  }, []);
+
+  // Dotted words (glossary.js). Loaded once; until it arrives, text is plain.
+  const [glossary, setGlossary] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    loadGlossary().then((raw) => { if (alive) setGlossary(buildGlossary(raw)); });
     return () => { alive = false; };
   }, []);
 
@@ -935,24 +944,33 @@ export function App() {
     ] })
   ] });
 
+  // Dotted words are off in special topics (the R&O study stays as it was).
+  // Opening a meaning is recorded, except in the tutorial, where the tour
+  // tells the player to tap one.
+  const gloss = isSpecial ? null : glossary;
+  const onDefine = (where) => (word) => {
+    if (isTutorial || !currentQ) return;
+    EV.track("definition", { word, where, qid: EV.questionId(currentQ), level });
+  };
+
   if (phase === "card")
     return page(c.jsx(CardScreen, {
       question: currentQ, cardIdx, topBar: topBar(false),
       onNext: nextCard, onPrev: prevCard, onDone: afterCards, doneLabel: lastCardLabel(),
-      isSpecial
+      isSpecial, gloss, onDefine: onDefine("card")
     }), { tour: true, noStrip: true });
 
   if (phase === "feedback")
     return page(c.jsx(FeedbackScreen, {
       question: currentQ, selected, right: lastRight, streak, hearts, isSpecial, quiet: isQuiet,
-      topBar: topBar(!lastRight), onSeeWhy: seeWhy
+      topBar: topBar(!lastRight), onSeeWhy: seeWhy, gloss, onDefine: onDefine("feedback")
     }), { tour: true, shake, wide: true, noStrip: true });
 
   // playing or locking
   return page(c.jsx(QuestionScreen, {
     question: currentQ, level, size: deck.length, results, selected, phase, isSpecial,
     removedAnswers, retryNotice, topBar: topBar(false),
-    onSelect, onLockIn
+    onSelect, onLockIn, gloss, onDefine: onDefine("question")
   }), { tour: true, shake, wide: true, noStrip: true });
 }
 
@@ -1070,13 +1088,18 @@ function SafetyScreen({ onTutorial, onSkip, onBack, skipLabel }) {
 // ===========================================================================
 // The question
 // ===========================================================================
-function QuestionScreen({ question, level, size, results, selected, phase, isSpecial, removedAnswers, retryNotice, topBar, onSelect, onLockIn }) {
+function QuestionScreen({ question, level, size, results, selected, phase, isSpecial, removedAnswers, retryNotice, topBar, onSelect, onLockIn, gloss, onDefine }) {
   const locking = phase === "locking";
   return c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 18, flex: 1 }, children: [
     topBar,
     c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 8 }, children: [
       !isSpecial && c.jsx(Progress, { level, size, results }),
-      c.jsx("h1", { "data-tour": "question", className: "kyr-question", style: { margin: 0, fontSize: 23, lineHeight: 1.35, fontWeight: 800 }, children: question.q })
+      // Before answering: only the question has dotted words, and never one
+      // whose meaning would point at the right answer (see glossary.js).
+      c.jsx(Glossed, {
+        as: "h1", "data-tour": "question", className: "kyr-question", style: { margin: 0, fontSize: 23, lineHeight: 1.35, fontWeight: 800 },
+        text: question.q, gloss, guard: { stem: question.q, right: question.options[question.correct] }, onOpen: onDefine, labels: R.glossary
+      })
     ] }),
     c.jsx("div", {
       "data-tour": "answers", role: "radiogroup", "aria-label": "Answers",
@@ -1123,7 +1146,7 @@ function QuestionScreen({ question, level, size, results, selected, phase, isSpe
 // ===========================================================================
 // Right or wrong, shown on the answers themselves
 // ===========================================================================
-function FeedbackScreen({ question, selected, right, streak, hearts, isSpecial, quiet, topBar, onSeeWhy }) {
+function FeedbackScreen({ question, selected, right, streak, hearts, isSpecial, quiet, topBar, onSeeWhy, gloss, onDefine }) {
   const F = R.feedback;
   const why = !right && question.optionExplanations ? question.optionExplanations[selected] : null;
   return c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 18, flex: 1 }, children: [
@@ -1134,7 +1157,7 @@ function FeedbackScreen({ question, selected, right, streak, hearts, isSpecial, 
         right && !quiet && streak >= 3 && c.jsx(Chalk, { size: 23, color: u.chalkYellow, style: { transform: "rotate(-3deg)", animation: "kyr-pop 0.45s ease-out 0.15s both" }, children: F.streak(streak) })
       ] }),
       !right && !isSpecial && c.jsx("span", { style: { fontSize: 16, color: u.chalkDim, fontWeight: 700 }, children: F.heartLost(hearts) }),
-      c.jsx("p", { className: "kyr-question", style: { margin: 0, fontSize: 19, lineHeight: 1.35, fontWeight: 800, color: u.chalkDim }, children: question.q })
+      c.jsx(Glossed, { as: "p", className: "kyr-question", style: { margin: 0, fontSize: 19, lineHeight: 1.35, fontWeight: 800, color: u.chalkDim }, text: question.q, gloss, onOpen: onDefine, labels: R.glossary })
     ] }),
     c.jsx("div", { "data-tour": "answers-feedback", className: "kyr-answers", children: question.options.map((opt, i) => {
       const isRight = i === question.correct;
@@ -1168,7 +1191,7 @@ function FeedbackScreen({ question, selected, right, streak, hearts, isSpecial, 
 // ===========================================================================
 // The two review cards, one screen each
 // ===========================================================================
-function CardScreen({ question, cardIdx, topBar, onNext, onPrev, onDone, doneLabel, isSpecial }) {
+function CardScreen({ question, cardIdx, topBar, onNext, onPrev, onDone, doneLabel, isSpecial, gloss, onDefine }) {
   const K = R.cards;
   const kp = question.keyPhrase || { quote: "", gloss: "" };
   const long = !!question.longPhrase;
@@ -1178,7 +1201,7 @@ function CardScreen({ question, cardIdx, topBar, onNext, onPrev, onDone, doneLab
           c.jsx("span", { "aria-hidden": true, style: { fontFamily: C.chalk, fontSize: 22 }, children: "✓" }),
           c.jsx("span", { children: question.options[question.correct] })
         ] }),
-        c.jsx("p", { style: { margin: 0, fontSize: 17, lineHeight: "28px", fontWeight: 600 }, children: question.principle || "" }),
+        c.jsx(Glossed, { as: "p", style: { margin: 0, fontSize: 17, lineHeight: "28px", fontWeight: 600 }, text: question.principle || "", gloss, onOpen: onDefine, labels: R.glossary }),
         question.safetyNote && c.jsxs("p", { style: { margin: 0, fontSize: 15, lineHeight: "28px", color: "#8a2a20", fontWeight: 700 }, children: [K.safetyHeading + ": ", question.safetyNote] })
       ] })
     : c.jsxs(IndexCard, { key: "remember", tone: "yellow", label: K.remember, count: K.count(2, CARD_COUNT), "data-tour": "card", children: [

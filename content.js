@@ -311,6 +311,14 @@ export async function loadSpecial(topicId) {
 }
 
 // Testing aid: drop caches so a reload picks up edited JSON.
+// ---------------------------------------------------------------------------
+// The glossary (dotted words). One small file for the whole game, fetched once.
+// A missing or broken file just means no dotted words, never a broken game.
+// ---------------------------------------------------------------------------
+export async function loadGlossary() {
+  try { return await getJSON("content/glossary.json"); } catch { return null; }
+}
+
 export function clearContentCache() {
   cache.clear();
   chapters.clear();

@@ -167,6 +167,11 @@ export const R = {
     rightAnswer: "Right answer",
     whyNot: "Why not:"
   },
+  // Dotted words: tap one to see what it means.
+  glossary: {
+    close: "Close",
+    ask: (w) => `What does ${w} mean?`
+  },
   cards: {
     law: "THE LAW",
     remember: "REMEMBER THIS",
