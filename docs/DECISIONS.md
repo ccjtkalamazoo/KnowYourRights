@@ -12,6 +12,32 @@ so an old doc that disagrees can be spotted. Detail lives in the linked docs.
 
 ---
 
+## 8 December 2026: full question restart
+
+**Every question is rewritten from scratch.** All existing questions are being
+retired and replaced, one micro topic at a time, in the new simple style. The
+R&O special topic stays as it is for now.
+
+- **How a micro topic is written:** first list the 8 things a person should
+  know, then ask each one as a direct question. Research Michigan law first and
+  fact-check every claim against official sources. Avoid gray areas: if a fact
+  depends on a contract or is not clear in the law, ask a different question.
+- **Review:** each micro topic is sent as a game-style PDF (one page per
+  question, a fact-check page, sources) before any file is written.
+- **Drafts:** new questions go in `<micro>.draft.json` next to the old file. The
+  game does not read drafts. The old questions stay live until the new ones are
+  attorney-reviewed; then the draft replaces the old file.
+- **IDs:** old question IDs retire. New questions get new IDs (`.01` to `.08`).
+- **Reading level:** every part is scored and kept at grade 6 or below. Hard
+  words are explained where they are used.
+- **Data:** events now carry data version 2, so analysis can split the new rules
+  and questions from the old. The Cloudflare Worker also accepts `share` events
+  now (they were being dropped).
+- **Schema:** answer IDs in the new format (`<micro>.01.a`) now pass the checker.
+- **First done:** Bail bondsmen (`content/court/bond-and-bail/bail-bondsmen.draft.json`).
+
+---
+
 ## 8 December 2026: micro topics
 
 **Micro topics replace chapters.** Players did not want quiz after quiz on the
