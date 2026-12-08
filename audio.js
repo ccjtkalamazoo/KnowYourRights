@@ -9,11 +9,13 @@
 // ---------------------------------------------------------------------------
 // Music: a quiet background version of a neo-soul groove. Soft, dark
 // electric piano chords and a round bass, with a faint heartbeat kick. It plays
-// on the title, topics and chapter screens, results and review cards, and drops
-// to 20% of its volume while a question is on screen, so players can read and
-// think and the sound effects have the room (setFocus). This is how many
-// mobile trivia and puzzle games handle it. It fades out completely during
-// quiet chapters and comes back after.
+// at one steady volume the whole time: it never changes on its own when the
+// screen changes. The only time it moves is when the player does something and
+// a sound effect plays (ducking, below). It fades out completely during quiet
+// chapters and comes back after.
+//
+// Every volume change glides (setTargetAtTime) rather than jumping, because a
+// sudden jump in volume is heard as a click.
 //
 // Sound effects: "chord taps". Every click plays a soft electric piano chord
 // that moves through the song's chords, so clicking around sounds musical.
@@ -194,16 +196,15 @@ export class SfxEngine {
 const BPM = 82;
 const CHORDS = [[55, 58, 62, 65, 69], [53, 57, 60, 64, 67], [51, 55, 58, 62, 65], [50, 54, 57, 60, 64]];
 const ROOTS = [31, 29, 27, 26];
-const LEVEL = 0.38; // how loud the music sits under everything else
-const FOCUS = 0.2; // 20% of that is left while a question is on screen
-// Which background version plays: "pulse" (keys, bass and a faint heartbeat
-// kick), "keys" (keys and bass only) or "slow" (one long chord a bar). All three
+const LEVEL = 0.24; // one steady volume, low enough to stay in the background
+// Which background version plays: "pulse" (keys, bass and a soft heartbeat
+// kick on the first beat of each bar), "keys" (keys and bass only) or "slow" (one long chord a bar). All three
 // were on the sound samples page.
 const STYLE = "pulse";
 
 export class MusicEngine {
   constructor() {
-    this.ctx = null; this.muted = false; this.quiet = false; this.focus = false;
+    this.ctx = null; this.muted = false; this.quiet = false;
     this.out = null; this.bus = null; this.echo = null;
     this.timer = null; this.beat = 0; this.nextAt = 0;
   }
@@ -228,13 +229,13 @@ export class MusicEngine {
     this.echo = makeEcho(ctx, this.out);
   }
   playing() { return !!this.timer; }
-  level() { return this.muted || this.quiet ? 0 : this.focus ? LEVEL * FOCUS : LEVEL; }
-  fadeTo(v, secs) {
+  level() { return this.muted || this.quiet ? 0 : LEVEL; }
+  // Glide smoothly to a new volume from wherever it is right now.
+  fadeTo(v, secs, at) {
     if (!this.out) return;
-    const t = this.ctx.currentTime;
-    this.out.gain.cancelScheduledValues(t);
-    this.out.gain.setValueAtTime(this.out.gain.value, t);
-    this.out.gain.linearRampToValueAtTime(v, t + secs);
+    const t = at ?? this.ctx.currentTime, g = this.out.gain;
+    if (g.cancelAndHoldAtTime) g.cancelAndHoldAtTime(t); else g.cancelScheduledValues(t);
+    g.setTargetAtTime(v, t, Math.max(0.01, secs / 3));
   }
   // Safe to call any number of times: it only starts once.
   start() {
@@ -247,8 +248,10 @@ export class MusicEngine {
       if (!this.ctx) return;
       // A tab in the background throttles timers; skip ahead rather than
       // playing a pile of late notes at once.
-      if (this.nextAt < this.ctx.currentTime - 0.5) this.nextAt = this.ctx.currentTime + 0.05;
-      while (this.nextAt < this.ctx.currentTime + 0.3) { this.step(this.beat, this.nextAt, spb); this.nextAt += spb; this.beat++; }
+      if (this.nextAt < this.ctx.currentTime - 0.5) this.nextAt = this.ctx.currentTime + 0.1;
+      // Notes are booked a whole second ahead, so a busy moment on the page
+      // (a screen change) cannot make the music stumble or click.
+      while (this.nextAt < this.ctx.currentTime + 1.0) { this.step(this.beat, this.nextAt, spb); this.nextAt += spb; this.beat++; }
     }, 50);
   }
   stop() {
@@ -256,21 +259,16 @@ export class MusicEngine {
     this.fadeTo(0, 0.4);
   }
   setMuted(m) { this.muted = m; this.fadeTo(this.level(), m ? 0.3 : 1.2); }
-  // Ducking: dip to `depth` of the normal level quickly, hold, then ease back.
+  // Ducking: when a sound effect plays, glide down to `depth` of the normal
+  // volume, hold, then glide back. Only ever happens when the player acts.
   duck(depth = 0.5, hold = 0.4) {
     if (!this.out || !this.timer || this.level() === 0) return;
-    const t = this.ctx.currentTime, g = this.out.gain, full = this.level();
-    g.cancelScheduledValues(t);
-    g.setValueAtTime(g.value, t);
-    g.linearRampToValueAtTime(full * depth, t + 0.05);
-    g.setValueAtTime(full * depth, t + hold);
-    g.linearRampToValueAtTime(full, t + hold + 0.6);
+    const t = this.ctx.currentTime;
+    this.fadeTo(this.level() * depth, 0.12, t);
+    this.out.gain.setTargetAtTime(this.level(), t + hold, 0.25);
   }
   // Quiet chapters: fade the music out, then back in when they end.
   setQuiet(q) { if (this.quiet === q) return; this.quiet = q; this.fadeTo(this.level(), q ? 1.5 : 2); }
-  // While a question is on screen the music drops to 20% of its volume, and
-  // rises again for the results and the review cards.
-  setFocus(f) { if (this.focus === f) return; this.focus = f; this.fadeTo(this.level(), f ? 0.8 : 1.5); }
 
   rhodes(t, m, dur, vol) {
     fm(this.ctx, this.bus, this.echo, t, N(m), { ratio: 1, index: 1.0, dur, vol, a: 0.02, decayIndex: 0.3, send: 0.2, trem: 4 });
@@ -294,7 +292,6 @@ export class MusicEngine {
     }
     if (STYLE === "pulse") {
       if (beat === 0) tone(this.ctx, this.bus, null, 95, t, 0.4, { vol: 0.16, f2: 45, a: 0.02 });
-      noise(this.ctx, this.bus, t + spb / 2 + sw, 0.06, { vol: 0.008, f: 5000, q: 1 });
     }
   }
 }
