@@ -120,6 +120,8 @@ export const R = {
     beforeSub: "One quick question. There is no wrong answer.",
     afterTitle: "Cleared!",
     afterTitleQuiet: "Finished",
+    // After a quiz that did not pass. No exclamation point, and not a verdict.
+    afterTitleNotPassed: "Quiz over",
     afterSub: "Same question as before. Has anything changed?",
     question: "How well do you understand this?",
     chapterLabel: (n) => `Chapter ${n}`,
