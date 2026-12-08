@@ -105,9 +105,9 @@ const linkedSpecial = () => {
 // because rounds are meant to feel quick.
 const LOCK_PAUSE_MS = 900;
 
-// Music is on (December 2026). It plays at one steady volume the whole time,
-// and every sound effect dips it for a moment so the two do not compete
-// (audio.js). Set this to false to ship with sound
+// Music is on (December 2026): full volume on the menus, about half for the
+// whole of a round, and every sound effect dips it for a moment so the two do
+// not compete (audio.js). Set this to false to ship with sound
 // effects only; the sound button then becomes a plain on/off switch.
 const MUSIC_ENABLED = true;
 const CARD_COUNT = 2;
@@ -215,6 +215,8 @@ export function App() {
   useEffect(() => {
     const playingQuiet = isQuiet && ["loading", "playing", "locking", "feedback", "card", "roundEnd", "rateafter"].includes(phase);
     music.current.setQuiet(playingQuiet);
+    // About half volume for the whole round, full volume everywhere else.
+    music.current.setRound(["loading", "playing", "locking", "feedback", "card", "roundEnd"].includes(phase));
   }, [isQuiet, phase]);
   // Chapter numbers count every chapter, written or not, matching the folders.
   const chapterNumber = (d, ch) => (d && ch ? d.chapters.findIndex((x) => x.id === ch.id) + 1 : 0);

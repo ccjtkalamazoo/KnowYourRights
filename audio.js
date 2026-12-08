@@ -7,11 +7,15 @@
 // ---------------------------------------------------------------------------
 // THE SOUND (picked by Kaleb, December 2026)
 // ---------------------------------------------------------------------------
-// Music: a quiet background version of a neo-soul groove. Soft, dark
-// electric piano chords and a round bass, with a faint heartbeat kick. It plays
-// at one steady volume the whole time: it never changes on its own when the
-// screen changes. The only time it moves is when the player does something and
-// a sound effect plays (ducking, below). It fades out completely during quiet
+// Music: "Organ groove". A warm organ holding each chord so it flows into the
+// next with no gaps, a walking electric bass, a soft kick, a soft thump where a
+// snare would be, and quiet hi-hats. It is a different instrument from the
+// click sounds on purpose, so the music never sounds like a tap.
+//
+// Volume: full on the title, topics and chapter screens; about half for the
+// whole of a round (setRound), so it never competes with reading. It moves
+// only when the screen changes between those two, or for a moment when a sound
+// effect plays (ducking, below). It fades out completely during quiet
 // chapters and comes back after.
 //
 // Every volume change glides (setTargetAtTime) rather than jumping, because a
@@ -192,19 +196,16 @@ export class SfxEngine {
 // ---------------------------------------------------------------------------
 // Music
 // ---------------------------------------------------------------------------
-// The chords loop over four bars, 82 beats a minute.
-const BPM = 82;
-const CHORDS = [[55, 58, 62, 65, 69], [53, 57, 60, 64, 67], [51, 55, 58, 62, 65], [50, 54, 57, 60, 64]];
-const ROOTS = [31, 29, 27, 26];
-const LEVEL = 0.24; // one steady volume, low enough to stay in the background
-// Which background version plays: "pulse" (keys, bass and a soft heartbeat
-// kick on the first beat of each bar), "keys" (keys and bass only) or "slow" (one long chord a bar). All three
-// were on the sound samples page.
-const STYLE = "pulse";
+// Four bars that loop, 84 beats a minute.
+const BPM = 84;
+const CHORDS = [[55, 58, 62, 65], [53, 57, 60, 64], [51, 55, 58, 62], [50, 54, 57, 60]];
+const ROOTS = [43, 41, 39, 38];
+const LEVEL = 0.38; // full volume, on the menus
+const ROUND = 0.45; // share of that kept during a round
 
 export class MusicEngine {
   constructor() {
-    this.ctx = null; this.muted = false; this.quiet = false;
+    this.ctx = null; this.muted = false; this.quiet = false; this.round = false;
     this.out = null; this.bus = null; this.echo = null;
     this.timer = null; this.beat = 0; this.nextAt = 0;
   }
@@ -220,16 +221,11 @@ export class MusicEngine {
     for (let i = 0; i < n; i++) { const x = i / (n - 1) * 2 - 1; curve[i] = Math.tanh(1.6 * x) / Math.tanh(1.6); }
     ws.curve = curve; lp.type = "lowpass"; lp.frequency.value = 7000;
     ws.connect(lp); lp.connect(this.out);
-    // Everything goes through a dark filter first: this is what keeps it in
-    // the background.
-    const dark = ctx.createBiquadFilter(), dg = ctx.createGain();
-    dark.type = "lowpass"; dark.frequency.value = 1800; dg.gain.value = 0.6;
-    dark.connect(dg); dg.connect(ws);
-    this.bus = dark;
+    this.bus = ws;
     this.echo = makeEcho(ctx, this.out);
   }
   playing() { return !!this.timer; }
-  level() { return this.muted || this.quiet ? 0 : LEVEL; }
+  level() { return this.muted || this.quiet ? 0 : this.round ? LEVEL * ROUND : LEVEL; }
   // Glide smoothly to a new volume from wherever it is right now.
   fadeTo(v, secs, at) {
     if (!this.out) return;
@@ -269,29 +265,44 @@ export class MusicEngine {
   }
   // Quiet chapters: fade the music out, then back in when they end.
   setQuiet(q) { if (this.quiet === q) return; this.quiet = q; this.fadeTo(this.level(), q ? 1.5 : 2); }
+  // During a round the music sits at about half volume, steady the whole time.
+  setRound(r) { if (this.round === r) return; this.round = r; this.fadeTo(this.level(), 1.5); }
 
-  rhodes(t, m, dur, vol) {
-    fm(this.ctx, this.bus, this.echo, t, N(m), { ratio: 1, index: 1.0, dur, vol, a: 0.02, decayIndex: 0.3, send: 0.2, trem: 4 });
+  // Organ: three sine harmonics (like drawbars) with a gentle wobble.
+  organ(t, notes, dur, vol = 0.016) {
+    const ctx = this.ctx;
+    notes.forEach((m) => [[1, 1], [2, 0.45], [3, 0.2]].forEach(([h, lv]) => {
+      const o = ctx.createOscillator(), g = ctx.createGain(), tr = ctx.createOscillator(), tg = ctx.createGain(), tw = ctx.createGain();
+      o.type = "sine"; o.frequency.value = N(m) * h;
+      const v = vol * lv;
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(v, t + 0.15); g.gain.setValueAtTime(v, t + dur); g.gain.linearRampToValueAtTime(0.0001, t + dur + 0.4);
+      tr.frequency.value = 5.5; tg.gain.value = 0.15; tw.gain.value = 0.85; tr.connect(tg); tg.connect(tw.gain);
+      o.connect(g); g.connect(tw); tw.connect(this.bus);
+      o.start(t); tr.start(t); o.stop(t + dur + 0.5); tr.stop(t + dur + 0.5);
+    }));
   }
-  sub(t, m, dur, vol = 0.16) { tone(this.ctx, this.bus, null, N(m), t, dur, { vol, a: 0.03 }); }
+  // Electric bass: a plucked tone with a closing filter.
+  bass(t, m, dur, vol = 0.16) {
+    const ctx = this.ctx, a = ctx.createOscillator(), b2 = ctx.createOscillator(), f = ctx.createBiquadFilter(), g = ctx.createGain(), am = ctx.createGain();
+    a.type = "sawtooth"; b2.type = "triangle"; a.frequency.value = N(m); b2.frequency.value = N(m);
+    f.type = "lowpass"; f.Q.value = 2; f.frequency.setValueAtTime(1100, t); f.frequency.exponentialRampToValueAtTime(260, t + 0.18);
+    g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(vol, t + 0.006); g.gain.exponentialRampToValueAtTime(vol * 0.45, t + 0.25); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    am.gain.value = 0.5; a.connect(am); am.connect(f); b2.connect(f); f.connect(g); g.connect(this.bus);
+    a.start(t); b2.start(t); a.stop(t + dur + 0.05); b2.stop(t + dur + 0.05);
+  }
+  kick(t, vol) { tone(this.ctx, this.bus, null, 110, t, 0.34, { vol, f2: 42, a: 0.012 }); }
+  thump(t, vol) {
+    tone(this.ctx, this.bus, null, 200, t, 0.15, { vol, f2: 145, a: 0.008, cut: 900 });
+    noise(this.ctx, this.bus, t, 0.14, { vol: 0.012, f: 1500, q: 0.5 });
+  }
+  hat(t, vol) { noise(this.ctx, this.bus, t, 0.04, { vol, f: 5000, q: 0.9 }); }
 
   step(b, t, spb) {
-    const bar = Math.floor(b / 4) % 4, beat = b % 4, ch = CHORDS[bar], r = ROOTS[bar], sw = spb * 0.1;
-    if (STYLE === "slow") {
-      if (beat === 0) { ch.forEach((m, i) => this.rhodes(t + i * 0.02, m, spb * 3.8, 0.02)); this.sub(t, r, spb * 3.8, 0.15); }
-      if (beat === 3) this.rhodes(t + sw, ch[4] + 12, spb * 1.2, 0.01);
-      return;
-    }
-    if (beat === 0) {
-      ch.slice(0, 4).forEach((m, i) => this.rhodes(t + i * 0.015, m, spb * 1.9, 0.024));
-      this.sub(t, r, STYLE === "keys" ? spb * 3.5 : spb * 1.8);
-    }
-    if (beat === 2) {
-      ch.slice(1).forEach((m, i) => this.rhodes(t + sw + i * 0.015, m, spb * (STYLE === "keys" ? 1.8 : 1.6), STYLE === "keys" ? 0.017 : 0.016));
-      if (STYLE === "pulse") this.sub(t + sw, r + 7, spb * 1.2, 0.12);
-    }
-    if (STYLE === "pulse") {
-      if (beat === 0) tone(this.ctx, this.bus, null, 95, t, 0.4, { vol: 0.16, f2: 45, a: 0.02 });
-    }
+    const bar = Math.floor(b / 4) % 4, beat = b % 4, ch = CHORDS[bar], r = ROOTS[bar];
+    if (beat === 0) this.organ(t, ch, spb * 4);
+    this.bass(t, [r - 12, r - 5, r, r - 5][beat], spb * 0.9);
+    if (beat === 0 || beat === 2) this.kick(t, 0.22);
+    if (beat === 1 || beat === 3) this.thump(t, 0.08);
+    this.hat(t + spb / 2, 0.012);
   }
 }
