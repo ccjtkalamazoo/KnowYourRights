@@ -114,6 +114,38 @@ it.
 
 ---
 
+## Dotted words (added 8 December 2026)
+
+Hard words get a dotted underline in the game. Tapping one shows a short
+meaning. The words and meanings live in `content/glossary.json`, one meaning per
+word, used everywhere.
+
+**Writing a meaning:** 20 words or fewer, 6th grade or below, no em dashes. Say
+what the word IS, not what happens in any one question. "A court officer who
+does some court work but is not a judge" is good. "The officer who sets your
+bond" is not: it answers a question.
+
+**What the game does so a meaning never gives an answer away:**
+
+1. Before the player answers, only words in the question are underlined, never
+   the answers.
+2. A word is not underlined when the question asks what it is or does ("What is
+   a bailiff?", "Who does a bondsman work for?").
+3. A word is not underlined when its meaning shares a key word with the right
+   answer (words already in the question do not count).
+4. After the player answers, the question and THE LAW card are underlined freely.
+
+`tools/validate_content.py` lists every word the game skips and why, using the
+same rules as the game (`glossary.js`). The review PDF shows each question's
+dotted words and meanings so a person can check for give-aways the rules miss,
+such as a meaning that uses a different word for the answer.
+
+Special topics (R&O) do not use dotted words. Each time a player opens a meaning,
+a `definition` event is saved (word, question, and where: question, feedback or
+card), so we can see which words confuse people. Tutorial taps are not saved.
+
+---
+
 ## IDs
 
 **Question ID format (micro topics):** `<topic>.<group>.<micro>.<number>`

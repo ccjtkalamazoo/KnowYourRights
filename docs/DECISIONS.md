@@ -12,6 +12,26 @@ so an old doc that disagrees can be spotted. Detail lives in the linked docs.
 
 ---
 
+## 8 December 2026: dotted words
+
+- **What:** hard words (magistrate, prosecutor, co-sign...) get a dotted
+  underline. Tap one to see a short meaning in a yellow note. Word list:
+  `content/glossary.json` (28 words to start). Code: `glossary.js`.
+- **No give-aways:** before answering, only the question is underlined; a word
+  the question asks about is never underlined; a word whose meaning shares a key
+  word with the right answer is skipped. The checker uses the same rules and
+  lists every skipped word. Full rules in CONTENT.md.
+- **After answering:** the question and THE LAW card are underlined freely. The
+  answers themselves are not, to keep the answer list uncluttered.
+- **Data:** a new `definition` event (word, question id, where). The Cloudflare
+  Worker accepts it. Tutorial taps are not saved.
+- **Tutorial:** two new steps on question 2's law card show a dotted word and
+  explain the rule.
+- **Special topics (R&O)** stay as they were: no dotted words.
+- The meaning's close button says "Close" because the tour already uses "Got it".
+
+---
+
 ## 8 December 2026: full question restart
 
 **Every question is rewritten from scratch.** All existing questions are being
