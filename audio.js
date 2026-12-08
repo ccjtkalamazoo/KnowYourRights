@@ -12,7 +12,7 @@
 // snare would be, and quiet hi-hats. It is a different instrument from the
 // click sounds on purpose, so the music never sounds like a tap.
 //
-// Volume: full on the title, topics and chapter screens; about half for the
+// Volume: full on the title, topics and chapter screens; a quarter for the
 // whole of a round (setRound), so it never competes with reading. It moves
 // only when the screen changes between those two, or for a moment when a sound
 // effect plays (ducking, below). It fades out completely during quiet
@@ -30,6 +30,9 @@
 // When a sound effect plays, the music dips for a moment and comes back
 // (ducking), so the two never fight over the same moment. Bigger moments dip
 // deeper and longer.
+//
+// Every sound effect is timed to land on the music's beat (the nearest 16th
+// note), so clicking along feels like playing with the band.
 //
 // Music and sound effects can be turned off separately (engine.js, the sound
 // menu). Both engines share one AudioContext, made on the first tap, because
@@ -114,9 +117,11 @@ const CLIMB = [55, 57, 60, 62, 64, 67, 69];
 const maj7 = (m) => [m, m + 4, m + 7, m + 11];
 
 export class SfxEngine {
-  constructor() { this.ctx = null; this.muted = false; this.out = null; this.echo = null; this.chord = 0; this.ducker = null; }
+  constructor() { this.ctx = null; this.muted = false; this.out = null; this.echo = null; this.chord = 0; this.ducker = null; this.clock = null; }
   // engine.js hands in the music's duck(), so each sound can make room for itself.
   setDucker(fn) { this.ducker = fn; }
+  // engine.js also hands in the music's beat grid, so sounds land in time.
+  setClock(fn) { this.clock = fn; }
   duck(depth, hold) { if (this.ducker) this.ducker(depth, hold); }
   init(ctx) {
     if (this.ctx) return;
@@ -129,7 +134,16 @@ export class SfxEngine {
   }
   setMuted(m) { this.muted = m; if (this.out) this.out.gain.value = m ? 0 : 0.63; }
   ok() { return !!this.ctx && !this.muted; }
-  now() { return this.ctx.currentTime + 0.01; }
+  // Sounds land on the music's beat. If the last 16th note was a moment ago
+  // (under 60 ms), play right away: it still sounds in time. Otherwise wait
+  // for the next 16th note, which is never more than about 120 ms off.
+  now() {
+    const t = this.ctx.currentTime + 0.01;
+    const g = this.clock ? this.clock() : null;
+    if (!g) return t;
+    const k = Math.ceil((t - g.anchor) / g.sub), next = g.anchor + k * g.sub;
+    return next - t > g.sub - 0.06 ? t : next;
+  }
 
   // pieces
   keys(t, notes, dur = 0.9, vol = 0.05) {
@@ -201,7 +215,7 @@ const BPM = 84;
 const CHORDS = [[55, 58, 62, 65], [53, 57, 60, 64], [51, 55, 58, 62], [50, 54, 57, 60]];
 const ROOTS = [43, 41, 39, 38];
 const LEVEL = 0.38; // full volume, on the menus
-const ROUND = 0.45; // share of that kept during a round
+const ROUND = 0.25; // share of that kept during a round, and the dip on menus
 
 export class MusicEngine {
   constructor() {
@@ -225,6 +239,12 @@ export class MusicEngine {
     this.echo = makeEcho(ctx, this.out);
   }
   playing() { return !!this.timer; }
+  // The beat grid (16th notes) for sound effects to snap to, or null when
+  // the music is off and there is nothing to be in time with.
+  grid() {
+    if (!this.timer || this.level() === 0) return null;
+    return { anchor: this.nextAt, sub: 60 / BPM / 4 };
+  }
   level() { return this.muted || this.quiet ? 0 : this.round ? LEVEL * ROUND : LEVEL; }
   // Glide smoothly to a new volume from wherever it is right now.
   fadeTo(v, secs, at) {
@@ -255,17 +275,18 @@ export class MusicEngine {
     this.fadeTo(0, 0.4);
   }
   setMuted(m) { this.muted = m; this.fadeTo(this.level(), m ? 0.3 : 1.2); }
-  // Ducking: when a sound effect plays, glide down to `depth` of the normal
-  // volume, hold, then glide back. Only ever happens when the player acts.
+  // Ducking: when a sound effect plays, glide down, hold, then glide back.
+  // On menus every click dips to the round volume (25%); in a round, where
+  // it already sits at 25%, it dips by `depth` of that. Big moments go lower.
   duck(depth = 0.5, hold = 0.4) {
     if (!this.out || !this.timer || this.level() === 0) return;
     const t = this.ctx.currentTime;
-    this.fadeTo(this.level() * depth, 0.12, t);
+    this.fadeTo(Math.min(LEVEL * ROUND, this.level() * depth), 0.12, t);
     this.out.gain.setTargetAtTime(this.level(), t + hold, 0.25);
   }
   // Quiet chapters: fade the music out, then back in when they end.
   setQuiet(q) { if (this.quiet === q) return; this.quiet = q; this.fadeTo(this.level(), q ? 1.5 : 2); }
-  // During a round the music sits at about half volume, steady the whole time.
+  // During a round the music sits at a quarter volume, steady the whole time.
   setRound(r) { if (this.round === r) return; this.round = r; this.fadeTo(this.level(), 1.5); }
 
   // Organ: three sine harmonics (like drawbars) with a gentle wobble.

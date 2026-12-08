@@ -171,6 +171,7 @@ export function App() {
   if (sfx.current === null) sfx.current = new SfxEngine();
   if (music.current === null) music.current = new MusicEngine();
   if (!sfx.current.ducker) sfx.current.setDucker((depth, hold) => music.current.duck(depth, hold));
+  if (!sfx.current.clock) sfx.current.setClock(() => music.current.grid());
 
   useEffect(() => {
     injectStyles();
