@@ -1,0 +1,33 @@
+{
+  "$comment": "Hard words the game explains. A word gets a dotted underline and a short meaning when a player taps it. One meaning per word, used everywhere, so a meaning is never written to fit one question. Before a player answers, only words in the question get underlined, and the game skips any word whose meaning shares a key word with the right answer. tools/validate_content.py lists every word it skips. Rules: 6th grade reading level or below, 20 words or fewer, no em dashes, say what the word IS, not what happens in any one question. 'forms' are other spellings to match (plurals, other endings). See docs/CONTENT.md.",
+  "words": {
+    "appeal": { "def": "Asking a higher court to look at a case again and change the decision.", "forms": ["appeals", "appealed"] },
+    "appoint": { "def": "To choose someone for a job.", "forms": ["appoints", "appointed"] },
+    "arraignment": { "def": "An early court hearing where a person hears the charges against them.", "forms": ["arraignments"] },
+    "bail": { "def": "Money or rules a court sets so a person can leave jail while their case goes on." },
+    "bailiff": { "def": "An officer who works in a courtroom.", "forms": ["bailiffs"] },
+    "bond": { "def": "A promise to come back to court, often backed by money.", "forms": ["bonds"] },
+    "bondsman": { "def": "A person who is paid to help get someone out of jail before their case ends.", "forms": ["bondsmen", "bail bondsman", "bail bondsmen"] },
+    "co-sign": { "def": "To sign a contract with someone else and share their promise.", "forms": ["co-signs", "co-signed", "co-signer", "cosign", "cosigner"] },
+    "contempt": { "def": "Breaking a court's order or rules. A judge can punish it.", "forms": ["contempt of court"] },
+    "conviction": { "def": "Being found guilty of a crime.", "forms": ["convictions"] },
+    "court-appointed": { "def": "Chosen by the court for you." },
+    "custody": { "def": "Being held by police or in jail." },
+    "defendant": { "def": "The person a court case is brought against.", "forms": ["defendants"] },
+    "felony": { "def": "A serious crime that can lead to prison.", "forms": ["felonies"] },
+    "interpreter": { "def": "A person who turns words from one language into another.", "forms": ["interpreters"] },
+    "juror": { "def": "A person chosen to serve on a jury.", "forms": ["jurors"] },
+    "magistrate": { "def": "A court officer who does some court work but is not a judge.", "forms": ["magistrates"] },
+    "misdemeanor": { "def": "A less serious crime than a felony.", "forms": ["misdemeanors"] },
+    "mistrial": { "def": "A trial that stops before it is over, so there is no decision.", "forms": ["mistrials"] },
+    "plea": { "def": "What a person tells the court about the charge against them.", "forms": ["pleas"] },
+    "probation": { "def": "Time spent living at home under rules set by a court." },
+    "prosecutor": { "def": "The lawyer for the state who brings a criminal case against someone.", "forms": ["prosecutors"] },
+    "subpoena": { "def": "A court order to come to court or to hand over papers.", "forms": ["subpoenas", "subpoenaed"] },
+    "summons": { "def": "A paper from a court that tells you to come in." },
+    "testify": { "def": "To answer questions in court under an oath to tell the truth.", "forms": ["testifies", "testified", "testifying"] },
+    "truancy": { "def": "Missing school a lot without a good reason." },
+    "unanimous": { "def": "When everyone in a group agrees." },
+    "verdict": { "def": "The decision at the end of a trial.", "forms": ["verdicts"] }
+  }
+}
