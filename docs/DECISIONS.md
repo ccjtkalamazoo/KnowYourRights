@@ -12,6 +12,18 @@ so an old doc that disagrees can be spotted. Detail lives in the linked docs.
 
 ---
 
+## 8 December 2026: confidence rating every quiz
+
+- The 1 to 10 rating is now asked **before every quiz and after every quiz**,
+  passed or not. Replaces: before the first quiz only, and after the first pass
+  only. Most people play a micro topic once; someone who fails and tries again
+  is asked again.
+- After a quiz that did not pass, the screen says "Quiz over" (not "Cleared!").
+- The `after` rating event now also carries `before` (this quiz's before
+  number) and `passed`, so each pair is complete in one row.
+
+---
+
 ## 8 December 2026: dotted words
 
 - **What:** hard words (magistrate, prosecutor, co-sign...) get a dotted
