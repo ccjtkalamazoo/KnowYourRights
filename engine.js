@@ -105,8 +105,9 @@ const linkedSpecial = () => {
 // because rounds are meant to feel quick.
 const LOCK_PAUSE_MS = 900;
 
-// Music is on (December 2026). Every sound effect dips the music for a moment
-// so the two do not compete (audio.js). Set this to false to ship with sound
+// Music is on (December 2026). It plays between questions and fades almost to
+// silence while a question is on screen, and every sound effect dips it for a
+// moment so the two do not compete (audio.js). Set this to false to ship with sound
 // effects only; the sound button then becomes a plain on/off switch.
 const MUSIC_ENABLED = true;
 const CARD_COUNT = 2;
@@ -214,6 +215,8 @@ export function App() {
   useEffect(() => {
     const playingQuiet = isQuiet && ["loading", "playing", "locking", "feedback", "card", "roundEnd", "rateafter"].includes(phase);
     music.current.setQuiet(playingQuiet);
+    // While a question is on screen the music drops almost to silence.
+    music.current.setFocus(["playing", "locking", "feedback"].includes(phase));
   }, [isQuiet, phase]);
   // Chapter numbers count every chapter, written or not, matching the folders.
   const chapterNumber = (d, ch) => (d && ch ? d.chapters.findIndex((x) => x.id === ch.id) + 1 : 0);

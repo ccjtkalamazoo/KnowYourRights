@@ -7,11 +7,13 @@
 // ---------------------------------------------------------------------------
 // THE SOUND (picked by Kaleb, December 2026)
 // ---------------------------------------------------------------------------
-// Music: one neo-soul groove that plays the whole time, at the same level
-// from the title screen to the end. Low electric piano chords, a round bass, a
-// soft kick, a soft thump with a whisper of air where a snare would be, and
-// quiet hi-hats. It does not get busier as a round goes on (the old music did).
-// It fades out during quiet chapters and comes back after.
+// Music: a quiet background version of a neo-soul groove. Soft, dark
+// electric piano chords and a round bass, with a faint heartbeat kick. It plays
+// on the title, topics and chapter screens, results and review cards, and fades
+// almost to silence while a question is on screen, so players can read and
+// think and the sound effects have the room (setFocus). This is how many
+// mobile trivia and puzzle games handle it. It fades out completely during
+// quiet chapters and comes back after.
 //
 // Sound effects: "chord taps". Every click plays a soft electric piano chord
 // that moves through the song's chords, so clicking around sounds musical.
@@ -188,17 +190,20 @@ export class SfxEngine {
 // ---------------------------------------------------------------------------
 // Music
 // ---------------------------------------------------------------------------
-// The groove, in D minor territory, 82 beats a minute, four bars that loop.
+// The chords loop over four bars, 82 beats a minute.
 const BPM = 82;
 const CHORDS = [[55, 58, 62, 65, 69], [53, 57, 60, 64, 67], [51, 55, 58, 62, 65], [50, 54, 57, 60, 64]];
 const ROOTS = [31, 29, 27, 26];
-// When the piano plays within each bar: [beat, length in beats].
-const COMP = [[0, 0.75], [0.5, 0.4], [1.5, 0.5], [2.5, 0.4], [3.25, 0.6]];
 const LEVEL = 0.38; // how loud the music sits under everything else
+const FOCUS = 0.12; // how much of that is left while a question is on screen
+// Which background version plays: "pulse" (keys, bass and a faint heartbeat
+// kick), "keys" (keys and bass only) or "slow" (one long chord a bar). All three
+// were on the sound samples page.
+const STYLE = "pulse";
 
 export class MusicEngine {
   constructor() {
-    this.ctx = null; this.muted = false; this.quiet = false;
+    this.ctx = null; this.muted = false; this.quiet = false; this.focus = false;
     this.out = null; this.bus = null; this.echo = null;
     this.timer = null; this.beat = 0; this.nextAt = 0;
   }
@@ -214,11 +219,16 @@ export class MusicEngine {
     for (let i = 0; i < n; i++) { const x = i / (n - 1) * 2 - 1; curve[i] = Math.tanh(1.6 * x) / Math.tanh(1.6); }
     ws.curve = curve; lp.type = "lowpass"; lp.frequency.value = 7000;
     ws.connect(lp); lp.connect(this.out);
-    this.bus = ws;
+    // Everything goes through a dark filter first: this is what keeps it in
+    // the background.
+    const dark = ctx.createBiquadFilter(), dg = ctx.createGain();
+    dark.type = "lowpass"; dark.frequency.value = 1800; dg.gain.value = 0.6;
+    dark.connect(dg); dg.connect(ws);
+    this.bus = dark;
     this.echo = makeEcho(ctx, this.out);
   }
   playing() { return !!this.timer; }
-  level() { return this.muted || this.quiet ? 0 : LEVEL; }
+  level() { return this.muted || this.quiet ? 0 : this.focus ? LEVEL * FOCUS : LEVEL; }
   fadeTo(v, secs) {
     if (!this.out) return;
     const t = this.ctx.currentTime;
@@ -258,31 +268,33 @@ export class MusicEngine {
   }
   // Quiet chapters: fade the music out, then back in when they end.
   setQuiet(q) { if (this.quiet === q) return; this.quiet = q; this.fadeTo(this.level(), q ? 1.5 : 2); }
+  // While a question is on screen the music drops almost to silence, and
+  // rises again for the results and the review cards.
+  setFocus(f) { if (this.focus === f) return; this.focus = f; this.fadeTo(this.level(), f ? 0.8 : 1.5); }
 
   rhodes(t, m, dur, vol) {
-    fm(this.ctx, this.bus, this.echo, t, N(m), { ratio: 1, index: 1.4, dur, vol, decayIndex: 0.25, send: 0.15, trem: 4.5 });
-    fm(this.ctx, this.bus, null, t, N(m), { ratio: 14, index: 0.12, dur: 0.2, vol: vol * 0.1, a: 0.01, decayIndex: 0.5 });
+    fm(this.ctx, this.bus, this.echo, t, N(m), { ratio: 1, index: 1.0, dur, vol, a: 0.02, decayIndex: 0.3, send: 0.2, trem: 4 });
   }
-  sub(t, m, dur, vol = 0.22) {
-    tone(this.ctx, this.bus, null, N(m), t, dur, { vol, a: 0.01 });
-    tone(this.ctx, this.bus, null, N(m) * 2, t, dur * 0.6, { type: "triangle", vol: vol * 0.15, cut: 500 });
-  }
-  kick(t, vol) { tone(this.ctx, this.bus, null, 110, t, 0.34, { vol, f2: 42, a: 0.012 }); }
-  thump(t) {
-    tone(this.ctx, this.bus, null, 200, t, 0.15, { vol: 0.12, f2: 145, a: 0.008, cut: 900 });
-    noise(this.ctx, this.bus, t, 0.14, { vol: 0.012, f: 1500, q: 0.5 });
-  }
-  hat(t, vol) { noise(this.ctx, this.bus, t, 0.045, { vol, type: "highpass", f: 8000 }); }
+  sub(t, m, dur, vol = 0.16) { tone(this.ctx, this.bus, null, N(m), t, dur, { vol, a: 0.03 }); }
 
   step(b, t, spb) {
     const bar = Math.floor(b / 4) % 4, beat = b % 4, ch = CHORDS[bar], r = ROOTS[bar], sw = spb * 0.1;
-    if (beat === 0) COMP.forEach(([at, len], k) => ch.forEach((m, i) =>
-      this.rhodes(t + at * spb + (k % 2 ? sw : 0) + i * 0.008, m, len * spb * 1.6, k ? 0.022 : 0.03)));
-    if (beat === 0) this.sub(t, r, spb * 1.4);
-    if (beat === 2) this.sub(t + sw, r + 7, spb * 0.9, 0.18);
-    if (beat === 0) this.kick(t, 0.32);
-    if (beat === 2) this.kick(t + spb / 2 + sw, 0.22);
-    if (beat === 1 || beat === 3) this.thump(t);
-    this.hat(t, 0.024); this.hat(t + spb / 2 + sw, 0.017);
+    if (STYLE === "slow") {
+      if (beat === 0) { ch.forEach((m, i) => this.rhodes(t + i * 0.02, m, spb * 3.8, 0.02)); this.sub(t, r, spb * 3.8, 0.15); }
+      if (beat === 3) this.rhodes(t + sw, ch[4] + 12, spb * 1.2, 0.01);
+      return;
+    }
+    if (beat === 0) {
+      ch.slice(0, 4).forEach((m, i) => this.rhodes(t + i * 0.015, m, spb * 1.9, 0.024));
+      this.sub(t, r, STYLE === "keys" ? spb * 3.5 : spb * 1.8);
+    }
+    if (beat === 2) {
+      ch.slice(1).forEach((m, i) => this.rhodes(t + sw + i * 0.015, m, spb * (STYLE === "keys" ? 1.8 : 1.6), STYLE === "keys" ? 0.017 : 0.016));
+      if (STYLE === "pulse") this.sub(t + sw, r + 7, spb * 1.2, 0.12);
+    }
+    if (STYLE === "pulse") {
+      if (beat === 0) tone(this.ctx, this.bus, null, 95, t, 0.4, { vol: 0.16, f2: 45, a: 0.02 });
+      noise(this.ctx, this.bus, t + spb / 2 + sw, 0.06, { vol: 0.008, f: 5000, q: 1 });
+    }
   }
 }
