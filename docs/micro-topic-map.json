@@ -1,0 +1,1705 @@
+{
+ "asOf": "2026-12-08",
+ "questionsPerMicroTopic": 8,
+ "dealtPerQuiz": 5,
+ "topics": [
+  {
+   "name": "Stops and Searches",
+   "order": "any",
+   "groups": [
+    {
+     "name": "Staying Silent",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Saying it out loud",
+       "have": true
+      },
+      {
+       "name": "What silence covers",
+       "have": false
+      },
+      {
+       "name": "Giving your name",
+       "have": false
+      },
+      {
+       "name": "When Miranda applies",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Asking for a Lawyer",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "The exact words",
+       "have": false
+      },
+      {
+       "name": "What police must do next",
+       "have": false
+      },
+      {
+       "name": "A lawyer when you can't pay",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Talking to Officers",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Am I free to leave?",
+       "have": true
+      },
+      {
+       "name": "What police can say",
+       "have": true
+      },
+      {
+       "name": "Questions you don't have to answer",
+       "have": false
+      },
+      {
+       "name": "Staying calm and safe",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Street Stops",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Why police can stop you",
+       "have": false
+      },
+      {
+       "name": "Pat-downs",
+       "have": false
+      },
+      {
+       "name": "Walking away",
+       "have": false
+      },
+      {
+       "name": "Stops in a group",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Traffic Stops",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What the driver must show",
+       "have": false
+      },
+      {
+       "name": "Passengers",
+       "have": false
+      },
+      {
+       "name": "Getting out of the car",
+       "have": false
+      },
+      {
+       "name": "Tickets or arrest",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Search and Consent",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Saying no to a search",
+       "have": false
+      },
+      {
+       "name": "Who else can say yes",
+       "have": false
+      },
+      {
+       "name": "Changing your mind",
+       "have": false
+      },
+      {
+       "name": "Things in plain view",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Searches at Home",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Opening the door",
+       "have": false
+      },
+      {
+       "name": "Warrants at the door",
+       "have": false
+      },
+      {
+       "name": "Emergencies",
+       "have": false
+      },
+      {
+       "name": "Roommates and guests",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Phone Searches",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Phones need a warrant",
+       "have": false
+      },
+      {
+       "name": "Passcodes and face unlock",
+       "have": false
+      },
+      {
+       "name": "Your data held by companies",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Warrants",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Search warrants",
+       "have": false
+      },
+      {
+       "name": "Arrest warrants",
+       "have": false
+      },
+      {
+       "name": "Checking for a warrant",
+       "have": false
+      },
+      {
+       "name": "What a warrant must say",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Filming Officers",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Your right to record",
+       "have": false
+      },
+      {
+       "name": "Keeping your distance",
+       "have": false
+      },
+      {
+       "name": "When an officer says stop",
+       "have": false
+      },
+      {
+       "name": "Saving and sharing video",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Protest Rights",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Where you can protest",
+       "have": false
+      },
+      {
+       "name": "Orders to leave",
+       "have": false
+      },
+      {
+       "name": "Signs, masks and speech",
+       "have": false
+      },
+      {
+       "name": "Arrested at a protest",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Force and Body Cams",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "When police can use force",
+       "have": false
+      },
+      {
+       "name": "Body cameras",
+       "have": false
+      },
+      {
+       "name": "Making a complaint",
+       "have": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Arrest and Court",
+   "order": "in-order",
+   "groups": [
+    {
+     "name": "Arrest and Booking",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What an arrest is",
+       "have": false
+      },
+      {
+       "name": "Booking: prints and photos",
+       "have": false
+      },
+      {
+       "name": "Your phone call and property",
+       "have": false
+      },
+      {
+       "name": "How long they can hold you",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Bond and Bail",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who sets bond",
+       "have": false
+      },
+      {
+       "name": "Kinds of bond",
+       "have": false
+      },
+      {
+       "name": "Bond rules you must follow",
+       "have": false
+      },
+      {
+       "name": "Bail bondsmen",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "Arraignment",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What happens at arraignment",
+       "have": false
+      },
+      {
+       "name": "The pleas you can enter",
+       "have": false
+      },
+      {
+       "name": "Asking for a lawyer there",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Public Defenders",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Getting a free lawyer",
+       "have": true
+      },
+      {
+       "name": "You and your lawyer",
+       "have": true
+      },
+      {
+       "name": "What your lawyer keeps private",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Types of Charges",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Civil infractions",
+       "have": false
+      },
+      {
+       "name": "Misdemeanors",
+       "have": false
+      },
+      {
+       "name": "Felonies",
+       "have": false
+      },
+      {
+       "name": "Who decides the charge",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "How a Case Moves",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Misdemeanor or felony path",
+       "have": false
+      },
+      {
+       "name": "The preliminary exam",
+       "have": false
+      },
+      {
+       "name": "Motions before trial",
+       "have": false
+      },
+      {
+       "name": "Your right to a speedy trial",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Plea Deals",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What a plea deal is",
+       "have": false
+      },
+      {
+       "name": "Your choice to plead",
+       "have": false
+      },
+      {
+       "name": "What you give up",
+       "have": false
+      },
+      {
+       "name": "No contest pleas",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Trials",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "The Judge",
+       "have": true
+      },
+      {
+       "name": "Court staff",
+       "have": true
+      },
+      {
+       "name": "Judge or jury trial",
+       "have": false
+      },
+      {
+       "name": "Your right not to testify",
+       "have": false
+      },
+      {
+       "name": "Watching court",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "Missed Court",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Missing a court date",
+       "have": true
+      },
+      {
+       "name": "Bench warrants",
+       "have": false
+      },
+      {
+       "name": "Moving a court date the right way",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Jury Duty",
+     "anytime": true,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who gets called",
+       "have": true
+      },
+      {
+       "name": "Your summons",
+       "have": true
+      },
+      {
+       "name": "Your job and pay",
+       "have": true
+      },
+      {
+       "name": "Jury duty scams",
+       "have": true
+      },
+      {
+       "name": "Picking the jury",
+       "have": true
+      },
+      {
+       "name": "Reaching a verdict",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "Witnesses, Victims",
+     "anytime": true,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Being a witness",
+       "have": false
+      },
+      {
+       "name": "Subpoenas",
+       "have": false
+      },
+      {
+       "name": "Interpreters",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "Forensics and Evidence",
+     "anytime": true,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "DNA",
+       "have": false
+      },
+      {
+       "name": "Fingerprints",
+       "have": false
+      },
+      {
+       "name": "Eyewitness memory",
+       "have": false
+      },
+      {
+       "name": "Keeping evidence safe",
+       "have": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sentencing and Custody",
+   "order": "in-order",
+   "groups": [
+    {
+     "name": "Sentencing",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who decides your sentence",
+       "have": false
+      },
+      {
+       "name": "Sentencing guidelines",
+       "have": false
+      },
+      {
+       "name": "The presentence report",
+       "have": false
+      },
+      {
+       "name": "Speaking at sentencing",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Fines and Fees",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Court costs",
+       "have": false
+      },
+      {
+       "name": "When you can't afford to pay",
+       "have": false
+      },
+      {
+       "name": "Payment plans and community service",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Restitution",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What restitution is",
+       "have": false
+      },
+      {
+       "name": "Who gets paid",
+       "have": false
+      },
+      {
+       "name": "When you can't pay it",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Appeals",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What an appeal is",
+       "have": false
+      },
+      {
+       "name": "Appeal deadlines",
+       "have": false
+      },
+      {
+       "name": "A lawyer for your appeal",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Probation",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Probation officers",
+       "have": true
+      },
+      {
+       "name": "Probation rules",
+       "have": false
+      },
+      {
+       "name": "Ending probation early",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Probation Violations",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Technical or new crime",
+       "have": false
+      },
+      {
+       "name": "Violation hearings",
+       "have": false
+      },
+      {
+       "name": "Limits on jail for small violations",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Parole",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "The parole board",
+       "have": false
+      },
+      {
+       "name": "Parole rules",
+       "have": false
+      },
+      {
+       "name": "Parole or probation",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Life in Custody",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Jail or prison",
+       "have": false
+      },
+      {
+       "name": "Medical care inside",
+       "have": false
+      },
+      {
+       "name": "Filing a grievance",
+       "have": false
+      },
+      {
+       "name": "Religion and mail rules",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Loved One Inside",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Phone calls and costs",
+       "have": false
+      },
+      {
+       "name": "Visits",
+       "have": false
+      },
+      {
+       "name": "Sending money and mail",
+       "have": false
+      },
+      {
+       "name": "Finding someone in jail",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Getting Out",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Release day",
+       "have": false
+      },
+      {
+       "name": "Getting your ID back",
+       "have": false
+      },
+      {
+       "name": "Refunds on phone and commissary money",
+       "have": false
+      },
+      {
+       "name": "Help after release",
+       "have": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crimes and Victims",
+   "order": "any",
+   "groups": [
+    {
+     "name": "Traffic Tickets",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What a civil infraction is",
+       "have": false
+      },
+      {
+       "name": "Points on your license",
+       "have": false
+      },
+      {
+       "name": "Fighting a ticket",
+       "have": false
+      },
+      {
+       "name": "Ignoring a ticket",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "City Ordinance Tickets",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What an ordinance is",
+       "have": false
+      },
+      {
+       "name": "City rule or state law",
+       "have": false
+      },
+      {
+       "name": "Common city tickets",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Driving Charges",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Drunk driving",
+       "have": false
+      },
+      {
+       "name": "Driving high",
+       "have": false
+      },
+      {
+       "name": "Driving on a suspended license",
+       "have": false
+      },
+      {
+       "name": "Fleeing police",
+       "have": false
+      },
+      {
+       "name": "Leaving a crash",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Theft and Property",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Shoplifting levels",
+       "have": false
+      },
+      {
+       "name": "Store demand letters",
+       "have": false
+      },
+      {
+       "name": "Taking and keeping things",
+       "have": false
+      },
+      {
+       "name": "Damaging property",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Public Order Charges",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Trespassing",
+       "have": false
+      },
+      {
+       "name": "Disorderly conduct",
+       "have": false
+      },
+      {
+       "name": "Resisting and obstructing",
+       "have": false
+      },
+      {
+       "name": "Loitering",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Assault, Self-Defense",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Assault and battery",
+       "have": false
+      },
+      {
+       "name": "Self-defense",
+       "have": false
+      },
+      {
+       "name": "Defending someone else",
+       "have": false
+      },
+      {
+       "name": "Fights and threats",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Drugs and Marijuana",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Marijuana at 21",
+       "have": false
+      },
+      {
+       "name": "Where you can't use it",
+       "have": false
+      },
+      {
+       "name": "Drug possession",
+       "have": false
+      },
+      {
+       "name": "Selling and sharing",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Gun Laws",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Carrying a gun",
+       "have": false
+      },
+      {
+       "name": "Safe storage",
+       "have": false
+      },
+      {
+       "name": "Red flag orders",
+       "have": false
+      },
+      {
+       "name": "Who can't have a gun",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Victim Rights",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Your rights as a victim",
+       "have": false
+      },
+      {
+       "name": "Speaking at sentencing",
+       "have": false
+      },
+      {
+       "name": "Victim compensation",
+       "have": false
+      },
+      {
+       "name": "Being told when someone is released",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Protection Orders",
+     "anytime": false,
+     "care": true,
+     "quiet": true,
+     "micro": [
+      {
+       "name": "The three kinds of PPO",
+       "have": false
+      },
+      {
+       "name": "Getting a PPO",
+       "have": false
+      },
+      {
+       "name": "When a PPO is broken",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Domestic Violence",
+     "anytime": false,
+     "care": true,
+     "quiet": true,
+     "micro": [
+      {
+       "name": "What counts as domestic violence",
+       "have": false
+      },
+      {
+       "name": "Getting help and staying safe",
+       "have": false
+      },
+      {
+       "name": "Guns and domestic violence",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Stalking, Harassment",
+     "anytime": false,
+     "care": true,
+     "quiet": true,
+     "micro": [
+      {
+       "name": "What stalking is",
+       "have": false
+      },
+      {
+       "name": "Online harassment",
+       "have": false
+      },
+      {
+       "name": "Reporting it",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Scams, Identity Theft",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Common scams",
+       "have": false
+      },
+      {
+       "name": "Fake police and warrant calls",
+       "have": false
+      },
+      {
+       "name": "Identity theft steps",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Hate Crimes",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What makes it a hate crime",
+       "have": false
+      },
+      {
+       "name": "Michigan's ethnic intimidation law",
+       "have": false
+      },
+      {
+       "name": "Reporting bias",
+       "have": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Second Chances",
+   "order": "any",
+   "groups": [
+    {
+     "name": "Diversion",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What diversion is",
+       "have": false
+      },
+      {
+       "name": "Who can get it",
+       "have": false
+      },
+      {
+       "name": "Finishing the program",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Treatment Courts",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Drug court",
+       "have": false
+      },
+      {
+       "name": "Mental health court",
+       "have": false
+      },
+      {
+       "name": "Veterans court",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Youthful Trainee",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who qualifies (ages 18 to 26)",
+       "have": false
+      },
+      {
+       "name": "What it does for your record",
+       "have": false
+      },
+      {
+       "name": "How you can lose it",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Expungement",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Automatic expungement (Clean Slate)",
+       "have": false
+      },
+      {
+       "name": "Applying to expunge",
+       "have": false
+      },
+      {
+       "name": "Who can still see it",
+       "have": false
+      },
+      {
+       "name": "Old marijuana convictions",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Life With a Record",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Background checks",
+       "have": false
+      },
+      {
+       "name": "Talking about your record",
+       "have": false
+      },
+      {
+       "name": "Job applications",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Housing and Jobs",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Renting with a record",
+       "have": false
+      },
+      {
+       "name": "Work licenses",
+       "have": false
+      },
+      {
+       "name": "Getting turned down",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "License Suspension",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Why licenses get suspended now",
+       "have": false
+      },
+      {
+       "name": "Getting your license back",
+       "have": false
+      },
+      {
+       "name": "Child support and your license",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Restoring Rights",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Guns after a felony",
+       "have": false
+      },
+      {
+       "name": "Jury service after a felony",
+       "have": false
+      },
+      {
+       "name": "Running for office",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Voting With a Record",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who can vote",
+       "have": false
+      },
+      {
+       "name": "Voting from jail",
+       "have": false
+      },
+      {
+       "name": "Registering after release",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Wrongful Convictions",
+     "anytime": false,
+     "care": true,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "How it happens",
+       "have": false
+      },
+      {
+       "name": "Getting a case looked at again",
+       "have": false
+      },
+      {
+       "name": "Money for the wrongly convicted",
+       "have": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Community and System",
+   "order": "any",
+   "groups": [
+    {
+     "name": "Mental Health, 988",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "What 988 is",
+       "have": false
+      },
+      {
+       "name": "988 or 911",
+       "have": false
+      },
+      {
+       "name": "Mental health and police",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Overdose Amnesty",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Calling 911 for an overdose",
+       "have": false
+      },
+      {
+       "name": "Naloxone",
+       "have": false
+      },
+      {
+       "name": "What the law doesn't cover",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Homelessness Rules",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Sleeping in public",
+       "have": false
+      },
+      {
+       "name": "Asking for money",
+       "have": false
+      },
+      {
+       "name": "Your belongings",
+       "have": false
+      },
+      {
+       "name": "Using public spaces",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Immigration",
+     "anytime": false,
+     "care": true,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Your rights with ICE",
+       "have": false
+      },
+      {
+       "name": "Local police and ICE",
+       "have": false
+      },
+      {
+       "name": "Criminal cases and immigration",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Who Makes the Laws",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "City, county, state, federal",
+       "have": false
+      },
+      {
+       "name": "How a law gets made",
+       "have": false
+      },
+      {
+       "name": "Who to contact",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Federal vs. State",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Two court systems",
+       "have": false
+      },
+      {
+       "name": "Federal crimes",
+       "have": false
+      },
+      {
+       "name": "Federal agents",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Public Records",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "FOIA basics",
+       "have": false
+      },
+      {
+       "name": "Court records",
+       "have": true
+      },
+      {
+       "name": "Police records",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Disparities",
+     "anytime": false,
+     "care": true,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who gets stopped",
+       "have": false
+      },
+      {
+       "name": "Who is in jail",
+       "have": false
+      },
+      {
+       "name": "What the data shows",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Oversight",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Police complaints",
+       "have": false
+      },
+      {
+       "name": "Civilian oversight boards",
+       "have": false
+      },
+      {
+       "name": "Internal affairs",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Surveillance",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Cameras and plate readers",
+       "have": false
+      },
+      {
+       "name": "Facial recognition",
+       "have": false
+      },
+      {
+       "name": "Your phone's location data",
+       "have": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Young People",
+   "order": "any",
+   "groups": [
+    {
+     "name": "Juvenile Court",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "How juvenile court works",
+       "have": false
+      },
+      {
+       "name": "Questioning at your age",
+       "have": false
+      },
+      {
+       "name": "Parents and police",
+       "have": true
+      },
+      {
+       "name": "Held after a pickup",
+       "have": true
+      },
+      {
+       "name": "Truancy and running away",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "Charged as an Adult",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Adult court at 14 and up",
+       "have": true
+      },
+      {
+       "name": "What changed for 17-year-olds",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "School Rights",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "When staff can search",
+       "have": true
+      },
+      {
+       "name": "Phones, lockers and dogs",
+       "have": true
+      },
+      {
+       "name": "Saying yes to a search",
+       "have": true
+      },
+      {
+       "name": "When police get involved",
+       "have": true
+      },
+      {
+       "name": "Free speech at school",
+       "have": true
+      },
+      {
+       "name": "Getting suspended",
+       "have": true
+      },
+      {
+       "name": "Appeals and your file",
+       "have": true
+      },
+      {
+       "name": "OK2SAY tip line",
+       "have": true
+      }
+     ]
+    },
+    {
+     "name": "Juvenile Records",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Who can see them",
+       "have": false
+      },
+      {
+       "name": "Clearing them",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Minor in Possession",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Drinking, vaping and 18",
+       "have": true
+      },
+      {
+       "name": "MIP tickets",
+       "have": false
+      },
+      {
+       "name": "Calling for help when someone is drunk",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "Online Threats",
+     "anytime": false,
+     "care": false,
+     "quiet": false,
+     "micro": [
+      {
+       "name": "Threats and jokes",
+       "have": false
+      },
+      {
+       "name": "Posting about school",
+       "have": false
+      }
+     ]
+    },
+    {
+     "name": "When CPS Gets Involved",
+     "anytime": false,
+     "care": true,
+     "quiet": true,
+     "micro": [
+      {
+       "name": "What CPS does",
+       "have": false
+      },
+      {
+       "name": "When CPS calls",
+       "have": false
+      },
+      {
+       "name": "Foster care basics",
+       "have": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

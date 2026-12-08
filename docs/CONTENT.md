@@ -1,11 +1,16 @@
 # Writing Questions
 
-Read this before writing a question. It is the difference between 1,440
-consistent questions and 1,440 individual judgment calls.
+Read this before writing a question. It is the difference between 2,100
+consistent questions and 2,100 individual judgment calls.
 
-The audience is middle and high school students. Assume no legal background,
-assume a real chance the reader is nervous about the topic, and assume the thing
-they take away is one sentence, not a paragraph.
+The audience is anyone, from middle school students to adults. Assume no legal
+background, assume a real chance the reader is nervous about the topic, and
+assume the thing they take away is one sentence, not a paragraph.
+
+**Updated 8 December 2026:** the game now uses micro topics (8 questions each, 5
+dealt per quiz) and a new, simpler way of writing questions. Both are below. The
+full list of micro topics is in `docs/MICRO-TOPICS.md`; the decision log is
+`docs/DECISIONS.md`.
 
 ---
 
@@ -33,13 +38,62 @@ that breaks one of them does not merge.
 
 ---
 
+## How to write the question (decided 2026-12-08)
+
+Every question is one plain question about one fact, answered in a few words.
+Earlier banks set up a story ("Your cousin has a hearing next week...") and asked
+in a careful, legally precise way. That made questions long and hard to read. The
+legal detail now goes on THE LAW card after the answer, not in the question.
+
+**Start every question with one of these:**
+
+| Type | Starts like | Example |
+| --- | --- | --- |
+| What do you do | "What should you do when..." | What should you do if an officer asks to search your car? |
+| Who does this | "Who decides..." / "Who can..." | Who decides your sentence in Michigan? |
+| What does this person do | "What does a ... do?" | What does a bailiff do? |
+| What is your right | "What is your right when..." | What is your right when police ask you questions? |
+| What is against the law | "Which of these is against the law?" | Which of these is against the law for a 19-year-old? |
+| What do you say | "What do you say to..." | What do you say to stop police questioning? |
+| What happens next | "What happens if..." | What happens if you miss a court date? |
+| True or not | "Which of these is true?" | Which of these is true about free lawyers? |
+
+**The rules:**
+
+1. One question, one sentence, 15 words or fewer.
+2. No story setups. No uncle, cousin, or class trip. Write "you", or name the
+   role ("a juror", "a passenger").
+3. One short "if" or "when" is fine: "What happens if you miss jury duty?"
+4. Answers are 8 words or fewer, and all four read the same way (all people, all
+   actions, or all places).
+5. Only ask what is true in the normal case. If the right answer needs "usually"
+   or an exception, put the exception on THE LAW card. If the exception is the
+   whole point, pick a different question.
+6. Michigan facts (ages, days, dollar amounts) belong in the answer only when
+   they are the point of the question.
+7. Each micro topic has 8 questions, each about a different fact. No two share a
+   key phrase.
+
+**Before and after:**
+
+| Before | After |
+| --- | --- |
+| A jury in Michigan just found your uncle guilty. Who decides how long his sentence will be? | Who decides your sentence in Michigan? |
+| You are on a jury and the room cannot agree on what the law means. What do you do? | Who tells the jury what the law means? |
+| The court gave your brother a lawyer because the family cannot pay. Who does that lawyer work for? | Who does a court-appointed lawyer work for? |
+| You and your appointed lawyer keep disagreeing and you want a different one. What can you do? | What can you do if you want a different court-appointed lawyer? |
+
+---
+
 ## What a question is made of
 
 Beyond the four options, each question carries three teaching fields. They are
 not decoration; they are the reason the game works. After every answer the player
 sees two review cards: THE LAW, then REMEMBER THIS.
 
-**`hint`**: what the COUNSEL lifeline shows. It should point at the reasoning,
+**`hint`** is retired. The game removed hints and lifelines in December 2026.
+The field is optional now; older questions keep theirs. What it used to be:
+what the COUNSEL lifeline shows. It should point at the reasoning,
 not the answer. "A right the officer can't tell you're using doesn't protect you
 yet. How do you make it clear?" is a good hint: it reframes the question without
 giving it away.
@@ -62,12 +116,16 @@ it.
 
 ## IDs
 
-**Question ID format:** `<district>.<chapter>.<number>`
+**Question ID format (micro topics):** `<topic>.<group>.<micro>.<number>`
 
-Examples: `stop.03.007`, `juvenile.01.014`, `tutorial.005`
+Examples: `court.bond.who-sets.01`, `young.school.lockers.08`
 
-- District and chapter slugs come from `meta.json`. Chapter is zero-padded to two
-  digits, question number to three.
+- Topic, group and micro topic slugs are short, lowercase, and use hyphens. They
+  come from the topic's `meta.json`. The question number is two digits, 01 to 08
+  (or higher if a bank grows).
+- **Older format:** `<district>.<chapter>.<number>`, such as `court.01.007` or
+  `juvenile.01.014`. Questions with these IDs keep them forever, even after they
+  move into a micro topic.
 - **IDs are permanent.** They survive rewording, reordering, and rewriting.
 - **IDs are never reused.** If a question is retired, its ID retires with it.
 
@@ -190,27 +248,36 @@ filler and the question needs rework.
 
 ---
 
-## Chapter structure
+## Micro topic structure (replaces chapters, 2026-12-08)
 
-- **30 questions per chapter.** The game deals 15.
-- **No difficulty tiers.** There is no easy/medium/hard, no difficulty field, and
-  no attempt to balance a chapter by difficulty. A quiz pulls 15 at random. Who is
-  to say what a given person finds easy.
-- **Chapters are sequential within a district.** Chapter 3 may rely on anything
-  taught in chapters 1 and 2, and must assume nothing from chapter 4. This is a
-  real authoring constraint, not just navigation: write chapter 1 as though the
-  reader knows nothing.
-- **Districts are free choice.** A chapter may not assume another district has
-  been played.
+- **Topic > Group > Micro topic.** Example: Arrest and Court > Bond and Bail >
+  Who sets bond. The full list is `docs/MICRO-TOPICS.md`.
+- **8 questions per micro topic.** The game deals 5 at random. A player passes
+  with 4 of 5 right and has 2 hearts.
+- **One micro topic, one subject.** If you cannot find 8 different facts, the
+  micro topic is too narrow: merge it with a neighbour. If you have 15, split it.
+- **No difficulty tiers.** There is no easy/medium/hard and no difficulty field.
+  Who is to say what a given person finds easy.
+- **Micro topics stand alone.** A player can start any micro topic in a group,
+  so a question may not rely on another micro topic having been played. Some
+  topics open their groups in case order (see MICRO-TOPICS.md), but each micro
+  topic is still written as though the reader knows nothing.
+- **Reusing old questions.** A question moved from an old 30-question chapter
+  into a micro topic keeps its old ID (IDs are permanent). Rewrite it to the new
+  rules and bump its `version`.
 
 ### Avoiding sameness
 
-The failure mode at 30 questions per chapter is thirty rephrasings of one idea. If
-a chapter's questions are the same doctrine with a different noun swapped in, the
-chapter is too narrow and should merge with its neighbour.
+The failure mode is eight rephrasings of one idea. A useful test: if two
+questions share a misconception code and a key phrase, they are probably the
+same question twice.
 
-A useful test: if two questions share a misconception code and a key phrase, they
-are probably the same question twice.
+### Handle with care
+
+Some groups need extra care with wording and attorney review: Disparities,
+Immigration, Wrongful Convictions, Domestic Violence, Protection Orders,
+Stalking and Harassment, and When CPS Gets Involved. The last four use quiet
+mode. MICRO-TOPICS.md keeps the current list.
 
 ---
 
@@ -221,7 +288,7 @@ are probably the same question twice.
 3. Attorney reviews the chapter file. JSON is readable without touching code,
    which is the entire reason the content lives in JSON.
 4. `reviewedBy` and `reviewedAt` are filled in.
-5. Only then can the district's `live` flag flip in `meta.json`.
+5. Only then can the micro topic's `live` flag flip in `meta.json`.
 
 **A chapter with unreviewed questions cannot ship.** The review fields exist so
 that is checkable at a glance rather than remembered.

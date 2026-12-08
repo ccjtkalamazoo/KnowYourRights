@@ -7,6 +7,13 @@ down, because the reason is the part that gets forgotten.
 Maintained by one person. Every choice here is biased toward "obvious in six
 months to someone with no context" over "clever."
 
+> **Out of date in parts (December 2026).** The game moved to micro topics and
+> new rules. These sections are replaced: **1 (districts)** by the 7 topics in
+> `docs/MICRO-TOPICS.md`; **2 (content rules)** by `docs/CONTENT.md`; **9 (still
+> open)** items 2, 3 and 7 are settled; **10 and 11 (map screen)** by the
+> December screens in `docs/DECISIONS.md`. Sections 4 to 8 (tracking, data,
+> modes, infrastructure) still stand. Newest decisions: `docs/DECISIONS.md`.
+
 ---
 
 ## 1. The districts

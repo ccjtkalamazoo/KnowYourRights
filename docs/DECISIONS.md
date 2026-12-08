@@ -1,0 +1,104 @@
+# Decision Log
+
+What was decided, when, and why. Newest first. Each entry says what it replaced,
+so an old doc that disagrees can be spotted. Detail lives in the linked docs.
+
+| Doc | What it covers |
+| --- | --- |
+| `docs/MICRO-TOPICS.md` | Every topic, group and micro topic the game will cover |
+| `docs/micro-topic-map.json` | The same map as data, for code |
+| `docs/CONTENT.md` | How to write questions |
+| `docs/DESIGN.md` | Older design decisions (tracking, data, infrastructure) |
+
+---
+
+## 8 December 2026: micro topics
+
+**Micro topics replace chapters.** Players did not want quiz after quiz on the
+same chapter. Each chapter (like "The Judge, the Jury, and the Lawyers") becomes
+several micro topics ("The Judge", "The Prosecutor", "Getting a free lawyer"),
+each about one specific thing. This also lets the game cover niche subjects that
+could never fill a 30-question bank.
+
+- **Structure:** Topic > Group > Micro topic. Replaces District > Chapter > Round.
+- **Bank:** 8 questions per micro topic; a quiz deals 5. Replaces 30 per chapter,
+  dealt as 3 rounds of 5.
+- **Passing:** 4 of 5 right, 2 hearts. Unchanged.
+- **Money ladder:** $100 to $1,000,000 over the 5 questions. Unchanged.
+- **Topics:** the game switches to the 7 topics of the 2027 plan: Stops and
+  Searches, Arrest and Court, Sentencing and Custody, Crimes and Victims, Second
+  Chances, Community and System, Young People. Replaces the 8 districts
+  (Courthouse, Juvenile, The Stop, The Arrest, What You Say, The Bystander,
+  Jail, After the Charge).
+- **Size:** 75 groups, 264 micro topics, about 2,110 questions. 33 micro topics
+  can be built mostly from existing Courthouse and Juvenile questions.
+- **Order:** Arrest and Court and Sentencing and Custody follow the steps of a
+  case: the next group opens after one micro topic in the group before it is
+  passed. Jury Duty, Witnesses, Victims, and Forensics are open any time. The
+  other 5 topics, and micro topics inside every group, are any order.
+- **Confidence rating:** 1 to 10, before and after every micro topic, now with a
+  Skip button. A skip is recorded as a skip. Replaces a required rating before
+  round 1 and after round 3 of each chapter.
+- **Handle with care:** Disparities, Immigration, Wrongful Convictions, Domestic
+  Violence, Protection Orders, Stalking and Harassment, When CPS Gets Involved.
+  The last four use quiet mode.
+- **Question writing:** questions are now simple and direct: one sentence, 15
+  words or fewer, no story setups, starting with a set question type ("What
+  should you do...", "Who decides...", "What is your right..."). Legal detail
+  moves to THE LAW card. See CONTENT.md.
+- **Schema:** a bank needs at least 8 questions (was 30). `hint` is optional.
+- **Status:** decided and documented. The game itself still runs on chapters and
+  rounds until the rework is built on the `new-rules` branch.
+
+## 8 December 2026: music and sound
+
+- **Music:** "Organ groove", a warm organ with a walking bass, soft kick, soft
+  thump in place of a snare, and quiet hi-hats. Plays the whole time.
+- **Volume:** full on menus, 25% during a round. A click anywhere dips the music
+  to 25% for a moment.
+- **On the beat:** every sound effect waits for the next 16th note of the music
+  (never more than about a tenth of a second), so clicks land in time.
+- **Sound effects:** "chord taps" (each click plays a soft electric piano chord
+  that moves through the song's chords), a soft lock-in swell, right answers that
+  climb with the streak, a "3 in a row" run, and a gentle "uh-oh" for a wrong
+  answer and for running out of hearts.
+- **Sound button** on every screen. Its menu has separate Music and Sound
+  effects switches, saved on the device.
+- **Quiet chapters:** the music fades out.
+- Tried and dropped: layered music that built up during a round, a dreamy synth
+  style, a Rhodes bed (sounded like the clicks), a minor "gothic" bed, a sharp
+  snare.
+
+## 7 December 2026: screens and layout
+
+- **Home:** big title, a tagline, a large PLAY button, and a "Pick a topic"
+  shelf. No sponsor call to action.
+- **Topics screen:** a Continue bar, then the featured partner card, then folder
+  tiles in each topic's color. Unwritten topics show as "Coming soon". Special
+  topics (like R&O) look different from partner topics.
+- **Chapter screen:** folders in the topic's color; papers stick out as rounds
+  are cleared, plus round bars, stars, and a gold sticker when complete.
+- **Fonts:** Fraunces for headings and Source Sans 3 for text. The topics are
+  serious and some players carry trauma about them, so the type must not read
+  as playful.
+- **Desktop:** wider board so the extra space is used. Bigger CCJT logo.
+- **Quiet mode** for sensitive chapters: no money, stars, streaks, chimes or
+  share; a care card and a Take a break button.
+- **Partner (sponsored) topics:** a wood-framed featured card, a home screen
+  card, a "Made with" bar, and a help link at the end. Must look premium and
+  separate from special topics.
+- **Progress saved on the device** (like Wordle), with a Start over button. The
+  privacy page was updated to say so.
+
+## December 2026: core rules
+
+- Quizzes cut from 15 questions to 5; 4 right to pass; 2 hearts.
+- Hints, the shop, points and lifelines removed.
+- Money ladder $100, $1,000, $10,000, $100,000, $1,000,000.
+- Review cards (THE LAW, REMEMBER THIS) stay after every question.
+- Look: a classroom chalkboard with a wood frame, notebook paper answers, and
+  index card reviews. Serious, like a game a teacher runs in class.
+- A guided tutorial replaces the single how-to screen. The event demo mode is
+  removed.
+- All of this is built on the `new-rules` branch and merges to `main` once
+  approved.
