@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SCHEMA = CONTENT / "schema" / "chapter.schema.json"
 MISCONCEPTIONS = CONTENT / "schema" / "misconceptions.json"
+GLOSSARY = CONTENT / "glossary.json"
 
 # Rules JSON Schema handles poorly or not at all.
 EM_DASH = "\u2014"
@@ -138,6 +139,94 @@ def sameness_check(chapter, warnings, label):
                 seen[key] = q.get("id")
 
 
+# ---------------------------------------------------------------------------
+# Glossary (dotted words). glossary.js applies the SAME rule in the game, so
+# keep the two in step: a word in the question is underlined unless its
+# meaning shares a key word with the right answer (words already in the
+# question do not count, they give nothing away).
+# ---------------------------------------------------------------------------
+STOP = set("""a an the and or but if of to in on at by for with from as is are was were be been
+being it its this that these those you your yours they them their there here who whom what
+when where which why how not no nor so than then too very can could may might must shall
+should will would do does did done has have had having into onto out over under about after
+before again also just only own same some such any all each both few more most other once
+until while because during above below between through off up down one two get gets got
+person people someone something thing things like""".split())
+
+
+ASKS_ABOUT = re.compile(r"^\s*(what|who)\s+(is|are|was|were|does|do|did)\b", re.I)
+
+
+def key_words(text):
+    out = set()
+    for w in re.findall(r"[a-z]+(?:-[a-z]+)*", (text or "").lower()):
+        if len(w) < 4 or w in STOP:
+            continue
+        out.add(w[:-1] if len(w) > 4 and w.endswith("s") else w)
+    return out
+
+
+def load_glossary(errors):
+    if not GLOSSARY.exists():
+        return []
+    raw = load(GLOSSARY).get("words", {})
+    terms = []
+    for word, entry in raw.items():
+        d = entry.get("def", "")
+        label = f"content/glossary.json[{word}]"
+        if EM_DASH in d:
+            errors.append(f"{label}: contains an em dash")
+        if len(d.split()) > 20:
+            errors.append(f"{label}: meaning is {len(d.split())} words (max 20)")
+        if not d.endswith("."):
+            errors.append(f"{label}: meaning should end with a period")
+        forms = [word] + list(entry.get("forms", []))
+        terms.append((word, d, forms))
+    return terms
+
+
+def find_terms(text, terms):
+    """Words from the glossary in text, matched the way glossary.js does it:
+    one pass, longest form first, so "bail bondsman" counts as bondsman and
+    not also as bail. First match per word."""
+    by_form = {}
+    for word, d, forms in terms:
+        for f in forms:
+            by_form[f.lower()] = (word, d)
+    if not by_form:
+        return []
+    alt = "|".join(re.escape(f) for f in sorted(by_form, key=len, reverse=True))
+    found, seen = [], set()
+    for m in re.finditer(r"(?<![a-z-])(" + alt + r")(?![a-z-])", (text or "").lower()):
+        word, d = by_form[m.group(1)]
+        if word not in seen:
+            seen.add(word)
+            found.append((word, d))
+    return found
+
+
+def glossary_check(q, terms, warnings, where):
+    """Warn about words the game will NOT underline in this question."""
+    stem = q.get("q", "")
+    right = next((o.get("text", "") for o in q.get("options", []) if o.get("isCorrect")), "")
+    stem_words = key_words(stem)
+    asks_about = set()
+    for sentence in re.split(r"[.?!]\s+", stem):
+        if ASKS_ABOUT.match(sentence):
+            head = " ".join(sentence.split()[:6])
+            asks_about |= {w for w, _ in find_terms(head, terms)}
+    for word, d in find_terms(stem, terms):
+        if word in asks_about:
+            warnings.append(f"{where}: '{word}' not underlined (the question asks what it is)")
+            continue
+        shared = (key_words(d) & key_words(right)) - stem_words
+        if shared:
+            warnings.append(
+                f"{where}: '{word}' not underlined (its meaning shares "
+                f"{', '.join(sorted(shared))} with the right answer)"
+            )
+
+
 def main():
     if not SCHEMA.exists():
         print(f"missing schema: {SCHEMA}")
@@ -150,6 +239,7 @@ def main():
     # meta.json lists its groups and micro topics, and each micro topic names
     # its file. Retired chapter files that nothing points at are not checked.
     errors, warnings = [], []
+    terms = load_glossary(errors)
     chapters, live_of = [], {}
     index = load(CONTENT / "index.json")
     for tid in index.get("districts", []):
@@ -186,12 +276,24 @@ def main():
         schema_validate(chapter, schema, errors, label)
         semantic_checks(chapter, codes, errors, warnings, label, seen_ids, seen_opt_ids)
         sameness_check(chapter, warnings, label)
+        for q in chapter.get("questions", []):
+            glossary_check(q, terms, warnings, f"{label}[{q.get('id')}]")
         n = len(chapter.get("questions", []))
         if path in live_of:
             if live_of[path] and n < 5:
                 errors.append(f"{label}: live with only {n} questions (a quiz deals 5)")
             elif n < 8:
                 warnings.append(f"{label}: bank has {n} of 8 questions")
+
+    # Drafts and the tutorial are not in the map, but their questions are
+    # shown with dotted words too, so check those words here.
+    extra = sorted(CONTENT.glob("**/*.draft.json")) + [CONTENT / "tutorial" / "questions.json"]
+    for path in extra:
+        if not path.exists():
+            continue
+        label = str(path.relative_to(ROOT))
+        for q in load(path).get("questions", []):
+            glossary_check(q, terms, warnings, f"{label}[{q.get('id')}]")
 
     print(f"checked {len(chapters)} file(s), {len(seen_ids)} question(s)\n")
 
