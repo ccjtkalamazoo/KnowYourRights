@@ -254,6 +254,22 @@
           "title": "SEE WHY",
           "body": "",
           "action": "tap"
+        },
+        {
+          "id": "s2.word",
+          "phase": "card1",
+          "target": "term",
+          "title": "DOTTED WORDS",
+          "body": "A dotted line means you can tap the word to see what it means. Try this one.",
+          "action": "tap"
+        },
+        {
+          "id": "s2.wordcard",
+          "phase": "card1",
+          "target": "term-card",
+          "title": "WHAT IT MEANS",
+          "body": "Tap any dotted word, any time. Before you answer, only words in the question have dots. They never give the answer away.",
+          "action": "next"
         }
       ]
     },
