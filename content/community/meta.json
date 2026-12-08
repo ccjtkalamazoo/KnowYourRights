@@ -1,0 +1,271 @@
+{
+  "districtId": "community",
+  "name": "COMMUNITY AND SYSTEM",
+  "blurb": "Crisis help, homelessness rules, who makes laws, records and oversight.",
+  "color": "#b9b3e0",
+  "order": "any",
+  "live": false,
+  "covers": [
+    "Mental Health, 988",
+    "Overdose Amnesty",
+    "Homelessness Rules",
+    "Immigration",
+    "Who Makes the Laws",
+    "Federal vs. State",
+    "Public Records",
+    "Disparities",
+    "Oversight",
+    "Surveillance"
+  ],
+  "chapters": [
+    {
+      "id": "community.mental-health-988",
+      "name": "MENTAL HEALTH, 988",
+      "micro": [
+        {
+          "id": "community.mental-health-988.what-988-is",
+          "name": "What 988 is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.mental-health-988.988-or-911",
+          "name": "988 or 911",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.mental-health-988.mental-health-and-police",
+          "name": "Mental health and police",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.overdose-amnesty",
+      "name": "OVERDOSE AMNESTY",
+      "micro": [
+        {
+          "id": "community.overdose-amnesty.calling-911-for-an-overdose",
+          "name": "Calling 911 for an overdose",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.overdose-amnesty.naloxone",
+          "name": "Naloxone",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.overdose-amnesty.what-the-law-doesnt-cover",
+          "name": "What the law doesn't cover",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.homelessness-rules",
+      "name": "HOMELESSNESS RULES",
+      "micro": [
+        {
+          "id": "community.homelessness-rules.sleeping-in-public",
+          "name": "Sleeping in public",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.homelessness-rules.asking-for-money",
+          "name": "Asking for money",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.homelessness-rules.your-belongings",
+          "name": "Your belongings",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.homelessness-rules.using-public-spaces",
+          "name": "Using public spaces",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.immigration",
+      "name": "IMMIGRATION",
+      "micro": [
+        {
+          "id": "community.immigration.your-rights-with-ice",
+          "name": "Your rights with ICE",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.immigration.local-police-and-ice",
+          "name": "Local police and ICE",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.immigration.criminal-cases-and-immigration",
+          "name": "Criminal cases and immigration",
+          "file": null,
+          "live": false
+        }
+      ],
+      "care": true
+    },
+    {
+      "id": "community.who-makes-the-laws",
+      "name": "WHO MAKES THE LAWS",
+      "micro": [
+        {
+          "id": "community.who-makes-the-laws.city-county-state-federal",
+          "name": "City, county, state, federal",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.who-makes-the-laws.how-a-law-gets-made",
+          "name": "How a law gets made",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.who-makes-the-laws.who-to-contact",
+          "name": "Who to contact",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.federal-vs-state",
+      "name": "FEDERAL VS. STATE",
+      "micro": [
+        {
+          "id": "community.federal-vs-state.two-court-systems",
+          "name": "Two court systems",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.federal-vs-state.federal-crimes",
+          "name": "Federal crimes",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.federal-vs-state.federal-agents",
+          "name": "Federal agents",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.public-records",
+      "name": "PUBLIC RECORDS",
+      "micro": [
+        {
+          "id": "community.public-records.foia-basics",
+          "name": "FOIA basics",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.public-records.court-records",
+          "name": "Court records",
+          "file": "public-records/court-records.json",
+          "live": false,
+          "questions": 4
+        },
+        {
+          "id": "community.public-records.police-records",
+          "name": "Police records",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.disparities",
+      "name": "DISPARITIES",
+      "micro": [
+        {
+          "id": "community.disparities.who-gets-stopped",
+          "name": "Who gets stopped",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.disparities.who-is-in-jail",
+          "name": "Who is in jail",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.disparities.what-the-data-shows",
+          "name": "What the data shows",
+          "file": null,
+          "live": false
+        }
+      ],
+      "care": true
+    },
+    {
+      "id": "community.oversight",
+      "name": "OVERSIGHT",
+      "micro": [
+        {
+          "id": "community.oversight.police-complaints",
+          "name": "Police complaints",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.oversight.civilian-oversight-boards",
+          "name": "Civilian oversight boards",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.oversight.internal-affairs",
+          "name": "Internal affairs",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "community.surveillance",
+      "name": "SURVEILLANCE",
+      "micro": [
+        {
+          "id": "community.surveillance.cameras-and-plate-readers",
+          "name": "Cameras and plate readers",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.surveillance.facial-recognition",
+          "name": "Facial recognition",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "community.surveillance.your-phones-location-data",
+          "name": "Your phone's location data",
+          "file": null,
+          "live": false
+        }
+      ]
+    }
+  ]
+}

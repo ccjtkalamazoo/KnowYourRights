@@ -1,12 +1,11 @@
 {
   "districts": [
+    "stops",
     "court",
-    "juvenile",
-    "stop",
-    "arrest",
-    "saying",
-    "bystander",
-    "jail",
-    "after"
+    "sentencing",
+    "crimes",
+    "chances",
+    "community",
+    "young"
   ]
 }

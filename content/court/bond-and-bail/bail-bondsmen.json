@@ -1,0 +1,323 @@
+{
+  "chapterId": "court.bond-and-bail.bail-bondsmen",
+  "districtId": "court",
+  "name": "Bail bondsmen",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.013",
+      "version": 2,
+      "q": "A sign outside the courthouse says BAIL BONDS. What is a bail bondsman?",
+      "options": [
+        {
+          "id": "court.02.013.a",
+          "text": "A business that posts bond for a fee.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.013.b",
+          "text": "A court official who handles bonds.",
+          "isCorrect": false,
+          "explanation": "A bondsman is a private business. Nobody at the courthouse works for one.",
+          "misconceptionCode": "bondsman_works_for_court"
+        },
+        {
+          "id": "court.02.013.c",
+          "text": "A lender the court assigns you.",
+          "isCorrect": false,
+          "explanation": "No court assigns you a bondsman. Whether to use one is a decision a family makes.",
+          "misconceptionCode": "court_assigns_a_bondsman"
+        },
+        {
+          "id": "court.02.013.d",
+          "text": "A lawyer who specializes in bond.",
+          "isCorrect": false,
+          "explanation": "A bondsman is not a lawyer and cannot give legal advice.",
+          "misconceptionCode": "bondsman_is_a_lawyer"
+        }
+      ],
+      "hint": "Ask who makes money when somebody uses one.",
+      "principle": "A bail bondsman is a private business. It puts up a bond so somebody can get out, and charges a fee for it. Nobody at the courthouse works for a bondsman. No bondsman works for the courthouse. Using one is a money choice a family makes.",
+      "keyPhrase": {
+        "quote": "A bondsman is a business.",
+        "gloss": "Not part of the court, not on anybody's side."
+      },
+      "scenario": {
+        "setup": "An advert on a bench outside the courthouse.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Is that a court office?"
+          },
+          {
+            "label": "MOM",
+            "text": "No. It's a company. They charge a fee to post it."
+          },
+          {
+            "label": "YES",
+            "text": "The family treats it as a money decision and asks the price first."
+          },
+          {
+            "label": "NO",
+            "text": "Somebody signs assuming the court sent them."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.014",
+      "version": 1,
+      "q": "Your family pays a bondsman a fee to post a bond. Do you get that money back at the end?",
+      "options": [
+        {
+          "id": "court.02.014.a",
+          "text": "No. That is the fee.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.014.b",
+          "text": "Yes, if you go to every hearing.",
+          "isCorrect": false,
+          "explanation": "Going to every hearing is what you agreed to do. It does not earn the fee back.",
+          "misconceptionCode": "attendance_refunds_the_fee"
+        },
+        {
+          "id": "court.02.014.c",
+          "text": "Yes, if the case gets dropped.",
+          "isCorrect": false,
+          "explanation": "A dismissal ends the case. It does not refund a business its price for a service already provided.",
+          "misconceptionCode": "dismissal_refunds_the_fee"
+        },
+        {
+          "id": "court.02.014.d",
+          "text": "Half of it, at the end of the case.",
+          "isCorrect": false,
+          "explanation": "None of it comes back. A fee is a price, not a deposit.",
+          "misconceptionCode": "part_of_the_fee_returns"
+        }
+      ],
+      "hint": "A fee is a price for a service, not a deposit.",
+      "principle": "A bondsman's fee is what the business charges. It is not a deposit and it does not come back. Not if the case is dropped. Not if every hearing is kept. Bond money paid to the court is different. That can come back at the end.",
+      "keyPhrase": {
+        "quote": "A fee is not a deposit.",
+        "gloss": "It does not come back."
+      },
+      "scenario": {
+        "setup": "Kitchen table, months after a relative's case finished.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "So when do we get the fee back?"
+          },
+          {
+            "label": "MOM",
+            "text": "We don't. That part was the price."
+          },
+          {
+            "label": "YES",
+            "text": "Nobody was counting on that money coming back."
+          },
+          {
+            "label": "NO",
+            "text": "The family budgets around money that is not coming back."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.015",
+      "version": 1,
+      "q": "Your family cannot reach the bondsman and your court date is tomorrow. Who is responsible for you showing up?",
+      "options": [
+        {
+          "id": "court.02.015.a",
+          "text": "You are.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.015.b",
+          "text": "The bondsman.",
+          "isCorrect": false,
+          "explanation": "A bondsman has money riding on you appearing and may call. That is the business protecting itself, not a duty owed to you.",
+          "misconceptionCode": "bondsman_handles_attendance"
+        },
+        {
+          "id": "court.02.015.c",
+          "text": "Your lawyer.",
+          "isCorrect": false,
+          "explanation": "Your lawyer will remind you and is not the one ordered to appear.",
+          "misconceptionCode": "lawyer_handles_attendance"
+        },
+        {
+          "id": "court.02.015.d",
+          "text": "Whoever posted the bond.",
+          "isCorrect": false,
+          "explanation": "Whoever posted the bond loses money if you miss. The order to appear is still on you.",
+          "misconceptionCode": "payer_handles_attendance"
+        }
+      ],
+      "hint": "Ask whose name is on the order to appear.",
+      "principle": "The order to show up is on you. A bondsman has money riding on it, so the bondsman may call or come looking. That is the business guarding its money, not a duty to you. If nobody calls, the court date is still yours.",
+      "keyPhrase": {
+        "quote": "Showing up is yours.",
+        "gloss": "Nobody else is responsible for it."
+      },
+      "scenario": {
+        "setup": "Your friend has court in the morning and the bondsman is not picking up.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "Nobody's answering. Do I still go?"
+          },
+          {
+            "label": "YOU",
+            "text": "Yeah. It's your date either way."
+          },
+          {
+            "label": "IF SHE GOES",
+            "text": "She is there in the morning."
+          },
+          {
+            "label": "IF SHE DOESN'T",
+            "text": "She misses it, and there is a warrant by lunchtime."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.016",
+      "version": 2,
+      "q": "Someone you know was arrested in Michigan and is waiting to hear the bond amount. Who decides how much it is?",
+      "options": [
+        {
+          "id": "court.02.016.a",
+          "text": "The judge or the magistrate.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.016.b",
+          "text": "The bondsman.",
+          "isCorrect": false,
+          "explanation": "A bondsman charges a fee for posting whatever number the court already set.",
+          "misconceptionCode": "bondsman_sets_the_amount"
+        },
+        {
+          "id": "court.02.016.c",
+          "text": "The prosecutor.",
+          "isCorrect": false,
+          "explanation": "The prosecutor can ask for an amount. Asking is not setting.",
+          "misconceptionCode": "prosecutor_sets_the_bond"
+        },
+        {
+          "id": "court.02.016.d",
+          "text": "The jail.",
+          "isCorrect": false,
+          "explanation": "The jail holds people. It has no say in the amount.",
+          "misconceptionCode": "jail_sets_the_bond"
+        }
+      ],
+      "hint": "The court sets the number. A business does not.",
+      "principle": "A judge sets bond. In Michigan a magistrate can too, if the chief judge allows it. A magistrate is not a judge. A magistrate does a set list of things. A bondsman only picks what to charge for posting the number the court already set.",
+      "keyPhrase": {
+        "quote": "The court sets the amount. The bondsman sets the fee.",
+        "gloss": "Two different numbers from two different people."
+      },
+      "scenario": {
+        "setup": "School trip. The class watches a first appearance.",
+        "lines": [
+          {
+            "label": "MAGISTRATE",
+            "text": "Bond is set at five thousand, ten percent."
+          },
+          {
+            "label": "YOU",
+            "text": "That's not the judge, is it?"
+          }
+        ],
+        "note": "A judge sets bond, and in Michigan a magistrate can too, for certain offenses."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.025",
+      "version": 2,
+      "q": "Your mom posted bond for your uncle, and your uncle just missed a hearing. Who has to be told?",
+      "options": [
+        {
+          "id": "court.02.025.a",
+          "text": "Whoever posted the bond.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.025.b",
+          "text": "Nobody. It is between your uncle and the court.",
+          "isCorrect": false,
+          "explanation": "Whoever put up the bond has money on the line, so the court has to give notice.",
+          "misconceptionCode": "missed_date_is_private"
+        },
+        {
+          "id": "court.02.025.c",
+          "text": "Your uncle's employer.",
+          "isCorrect": false,
+          "explanation": "Courts do not contact employers about missed hearings.",
+          "misconceptionCode": "court_notifies_employer"
+        },
+        {
+          "id": "court.02.025.d",
+          "text": "Only your uncle's lawyer.",
+          "isCorrect": false,
+          "explanation": "The lawyer finds out, and so does whoever put money up.",
+          "misconceptionCode": "notice_stops_at_the_lawyer"
+        }
+      ],
+      "hint": "Somebody put money up on the promise that your uncle would be there.",
+      "principle": "In Michigan the court has to tell whoever put up the bond within seven days of a missed hearing. That is usually a bondsman. Sometimes it is a family member who signed for the bond. Somebody put money on the line. A missed date is the moment that person finds out. This is the part nobody warns people about.",
+      "keyPhrase": {
+        "quote": "Missing a date is not just yours.",
+        "gloss": "Whoever posted the bond gets told."
+      },
+      "scenario": {
+        "setup": "Your aunt posted bond for a relative, who has just missed a hearing.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Does anybody have to tell her?"
+          },
+          {
+            "label": "MOM",
+            "text": "Within a week. She put the money up."
+          },
+          {
+            "label": "YES",
+            "text": "Somebody rings your aunt before the letter reaches her."
+          },
+          {
+            "label": "NO",
+            "text": "She finds out from the post."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    }
+  ]
+}

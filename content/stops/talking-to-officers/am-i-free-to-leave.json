@@ -1,0 +1,574 @@
+{
+  "chapterId": "stops.talking-to-officers.am-i-free-to-leave",
+  "districtId": "stops",
+  "name": "Am I free to leave?",
+  "safetyNote": "Using this right is legal, but a stop can still get tense. Stay calm, keep your hands where the officer can see them, and do not run or argue. If an officer tells you to do something, do it, and then say your words again. Getting home safe comes first. You fight an unfair stop later, in court, with a lawyer.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.01.008",
+      "version": 1,
+      "q": "An officer starts asking you questions and you are not sure whether you have to stay. What is the most useful thing to ask?",
+      "options": [
+        {
+          "id": "juvenile.01.008.a",
+          "text": "\"Am I free to leave?\"",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.008.b",
+          "text": "\"Did I do something wrong?\"",
+          "isCorrect": false,
+          "explanation": "This is the most natural thing to ask, but it does not tell you whether you can go, and it opens a longer conversation instead of a shorter one.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.01.008.c",
+          "text": "\"Do you have a warrant?\"",
+          "isCorrect": false,
+          "explanation": "Warrants are for searches and arrests. An officer does not need one to walk up and talk to you, so the answer tells you nothing about your situation.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        },
+        {
+          "id": "juvenile.01.008.d",
+          "text": "\"What am I being charged with?\"",
+          "isCorrect": false,
+          "explanation": "Charges are filed later by a prosecutor, not by the officer in front of you. There may be no charges at all.",
+          "misconceptionCode": "police_can_hold_anyone"
+        }
+      ],
+      "hint": "You want to know one thing: can you walk away? Which of these asks that directly?",
+      "principle": "Most conversations with police are ordinary. Officers talk to people all day for reasons that have nothing to do with suspicion, and there is nothing wrong with a normal conversation. But sometimes you cannot tell whether you are chatting or being held, and the two start exactly the same way. One question sorts it out: \"Am I free to leave?\" You can also ask \"Am I being detained?\" They mean the same thing. If the answer is yes, you can go. If the answer is no, you are being held, and that is the moment when staying silent and asking for a lawyer matter most. Asking is polite and it is not an admission of anything.",
+      "keyPhrase": {
+        "quote": "Am I free to leave?",
+        "gloss": "Or \"Am I being detained?\" Same question. The answer tells you which situation you are in."
+      },
+      "scenario": {
+        "setup": "You are waiting outside a store for your ride. An officer walks over and starts talking.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "How's it going? You waiting on somebody?"
+          },
+          {
+            "label": "YOU",
+            "text": "Am I free to leave?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "Sure, you're not in any trouble. Just checking in."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay, thanks. My ride's almost here."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing bad happened. You found out where you stand, and you can stay and chat or go, whichever you want."
+          },
+          {
+            "label": "NO",
+            "text": "If the answer had been no, you would know it is serious, and you would know to say you want a lawyer."
+          }
+        ],
+        "note": "Asking works in both directions. Most of the time the answer is yes, and the conversation stays friendly."
+      }
+    },
+    {
+      "id": "juvenile.01.019",
+      "version": 1,
+      "q": "Courts have said your age matters when deciding if you were being held. Why does that help you?",
+      "options": [
+        {
+          "id": "juvenile.01.019.a",
+          "text": "Because a young person can feel unable to leave in a situation where an adult would not.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.019.b",
+          "text": "Because minors get a warning that adults do not get.",
+          "isCorrect": false,
+          "explanation": "The warning is the same. What differs is how a judge weighs the situation you were in.",
+          "misconceptionCode": "adult_age_is_17"
+        },
+        {
+          "id": "juvenile.01.019.c",
+          "text": "Because statements by minors are never allowed in court.",
+          "isCorrect": false,
+          "explanation": "Statements by young people are used all the time. Age is one factor a judge weighs, not an automatic block.",
+          "misconceptionCode": "miranda_at_arrest"
+        },
+        {
+          "id": "juvenile.01.019.d",
+          "text": "Because officers have to treat minors more gently.",
+          "isCorrect": false,
+          "explanation": "This is about how a judge looks back at the situation later, not about a rule for how officers behave.",
+          "misconceptionCode": "nerves_are_suspicion"
+        }
+      ],
+      "hint": "The question is not what an officer must do. It is what a judge decides a situation felt like.",
+      "principle": "The Supreme Court decided a case called J.D.B. v. North Carolina. It says your age counts when a judge decides if you were being held. The reason is simple. A fourteen-year-old with adults in charge all around may feel stuck. A grown adult in the same spot might just walk away. Michigan courts use this too, including at school. It helps you, because more situations can count as being held. But it does not decide anything in the moment. Asking if you are free to leave still does.",
+      "keyPhrase": {
+        "quote": "Am I being detained?",
+        "gloss": "Same question as free to leave. Either one works."
+      },
+      "scenario": {
+        "setup": "Sitting in the back of a friend's car, parked. An officer is at the window with a flashlight.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Everybody stay where you are. I've got some questions."
+          },
+          {
+            "label": "YOU",
+            "text": "Am I free to leave?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "No. Sit tight."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent. I want a lawyer."
+          },
+          {
+            "label": "YES",
+            "text": "You said the words at the moment it turned into being held."
+          },
+          {
+            "label": "NO",
+            "text": "You answer because nobody said the word custody, and the answers count."
+          }
+        ],
+        "note": "You will not know at the time whether a judge would call it custody. Asking and staying silent works either way."
+      }
+    },
+    {
+      "id": "juvenile.01.021",
+      "version": 2,
+      "q": "What does it mean to be \"in custody\" for the purposes of your rights?",
+      "options": [
+        {
+          "id": "juvenile.01.021.a",
+          "text": "That a reasonable person would not feel free to leave.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.021.b",
+          "text": "That you have been handcuffed.",
+          "isCorrect": false,
+          "explanation": "Handcuffs are one sign, but you can be in custody without them and handcuffed without being questioned.",
+          "misconceptionCode": "miranda_at_arrest"
+        },
+        {
+          "id": "juvenile.01.021.c",
+          "text": "That the questions are happening inside a police station.",
+          "isCorrect": false,
+          "explanation": "It depends on the situation, not the building. It can happen on a sidewalk, in a car, or at school.",
+          "misconceptionCode": "booking_needs_miranda"
+        },
+        {
+          "id": "juvenile.01.021.d",
+          "text": "That an officer has told you that you are in custody.",
+          "isCorrect": false,
+          "explanation": "There is no announcement. It is decided later by looking at the whole situation.",
+          "misconceptionCode": "rights_depend_on_a_signal"
+        }
+      ],
+      "hint": "It is about how the moment would feel, not about a word or an object.",
+      "principle": "\"In custody\" does not mean handcuffs, and it does not mean being at a station. It means a reasonable person in your situation would not feel free to end things and walk away. A judge decides that later by looking at everything: where you were, how many officers, how long, what was said. It matters because custody plus questioning is what triggers the warning. There is one part that helps you: courts have said a young person's age counts in this, because a fifteen-year-old may feel much less free to leave than an adult would in the same spot. You do not have to work this out yourself. Ask if you are free to leave.",
+      "keyPhrase": {
+        "quote": "Am I free to leave, or am I being detained?",
+        "gloss": "You do not have to figure out custody. Just ask."
+      },
+      "scenario": {
+        "setup": "A hallway at school. Two officers, and the door is shut.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Am I free to leave?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "Not right now."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent. I want a lawyer."
+          },
+          {
+            "label": "YES",
+            "text": "You learn where you stand without needing to know any legal terms."
+          },
+          {
+            "label": "NO",
+            "text": "You may assume it is casual because there are no handcuffs, and answer everything."
+          }
+        ],
+        "note": "No handcuffs does not mean free to go. The answer to the question does."
+      }
+    },
+    {
+      "id": "juvenile.01.022",
+      "version": 1,
+      "q": "A school officer pulls you out of class to ask about something that happened off campus. Do your rights apply?",
+      "options": [
+        {
+          "id": "juvenile.01.022.a",
+          "text": "Yes. A school officer is still an officer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.022.b",
+          "text": "No. Anything said to school staff stays at school.",
+          "isCorrect": false,
+          "explanation": "What you say to a school officer can leave the school and end up in a case.",
+          "misconceptionCode": "sro_is_off_the_record"
+        },
+        {
+          "id": "juvenile.01.022.c",
+          "text": "No, because school rules replace your rights during the school day.",
+          "isCorrect": false,
+          "explanation": "School rules can govern discipline, but they do not remove your right to stay silent or ask for a lawyer.",
+          "misconceptionCode": "school_matches_street"
+        },
+        {
+          "id": "juvenile.01.022.d",
+          "text": "Yes, but only if the officer is in uniform.",
+          "isCorrect": false,
+          "explanation": "A uniform is not what matters. It depends on who they are and what they are doing.",
+          "misconceptionCode": "rights_depend_on_a_signal"
+        }
+      ],
+      "hint": "Does the building someone works in change what they are?",
+      "principle": "A school resource officer is a police officer who works at a school. That is easy to forget. You see them every day and they may be friendly, which is a good thing. But when they ask about something that could become a case, your rights work the same. School discipline and a court case are two different tracks. One talk can feed both. It is not rude to say you want a lawyer or a parent first. You can be polite and still not answer.",
+      "keyPhrase": {
+        "quote": "Can I call my parents first?",
+        "gloss": "Being at school does not change who you are talking to."
+      },
+      "scenario": {
+        "setup": "Pulled out of third hour. A school officer you know by name.",
+        "lines": [
+          {
+            "label": "SRO",
+            "text": "You're not in trouble. I just want to hear your side about Saturday."
+          },
+          {
+            "label": "YOU",
+            "text": "I want to talk to my parents and a lawyer first."
+          },
+          {
+            "label": "SRO",
+            "text": "This is just between us."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I'd still like to talk to them first."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing you said travels, because you did not say anything."
+          },
+          {
+            "label": "NO",
+            "text": "What you said can go beyond the school and into a case."
+          }
+        ],
+        "note": "Knowing an officer and being off the record with them are two different things."
+      }
+    },
+    {
+      "id": "juvenile.01.023",
+      "version": 1,
+      "q": "You are a passenger in a car that gets pulled over. What are you actually required to do?",
+      "options": [
+        {
+          "id": "juvenile.01.023.a",
+          "text": "Follow instructions, and possibly give your name, but not answer questions about a case.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.023.b",
+          "text": "Answer everything the officer asks, the same as the driver.",
+          "isCorrect": false,
+          "explanation": "A traffic stop is about the driving. It does not put every passenger under an obligation to answer questions about a case.",
+          "misconceptionCode": "passenger_has_driver_duties"
+        },
+        {
+          "id": "juvenile.01.023.c",
+          "text": "Answer, because you are in someone else's car.",
+          "isCorrect": false,
+          "explanation": "Being a passenger does not give you the driver's responsibilities. Whose car it is does not decide your rights.",
+          "misconceptionCode": "roommate_can_consent_to_anything"
+        },
+        {
+          "id": "juvenile.01.023.d",
+          "text": "Nothing at all, and you can walk away whenever you want.",
+          "isCorrect": false,
+          "explanation": "You may be required to stay while the stop is happening, and officers can tell people to stay in or step out of the car. Not answering is different from leaving.",
+          "misconceptionCode": "can_refuse_to_exit"
+        }
+      ],
+      "hint": "Two different things: what you must do with your body, and what you must say.",
+      "principle": "A traffic stop is about the driver and the driving. As a passenger, you may have to stay while it happens. An officer can tell you to stay in the car or step out. Do what they say. In some states you may also have to give your name. Giving your name is not the same as being interviewed. You do not have to answer anything past that. People mix those two up all the time. You can follow every order, give your name, and still not answer questions.",
+      "keyPhrase": {
+        "quote": "I'll do what you ask. I'm not answering questions.",
+        "gloss": "Follow instructions with your body. Keep your rights with your words."
+      },
+      "scenario": {
+        "setup": "Passenger seat, late evening. Your friend got pulled over for a taillight.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Where are you two headed?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Step out of the vehicle please."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm still not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "You cooperate with the stop and nothing about a case comes from you."
+          },
+          {
+            "label": "NO",
+            "text": "You turn a taillight stop into a much bigger problem for yourself."
+          }
+        ],
+        "note": "Doing what you are told and staying silent are not in conflict. Do both."
+      }
+    },
+    {
+      "id": "juvenile.01.024",
+      "version": 2,
+      "q": "Officers knock on your door and ask to come in and talk. Do you have to open it?",
+      "options": [
+        {
+          "id": "juvenile.01.024.a",
+          "text": "No. You can talk through the door or say you would rather not.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.024.b",
+          "text": "Yes. Refusing to open the door is against the law.",
+          "isCorrect": false,
+          "explanation": "You usually do not have to open your door. Police need a warrant or another legal reason to come in.",
+          "misconceptionCode": "must_open_the_door"
+        },
+        {
+          "id": "juvenile.01.024.c",
+          "text": "Only when there is no adult in the house with you.",
+          "isCorrect": false,
+          "explanation": "Whether an adult is home does not create a duty to open the door.",
+          "misconceptionCode": "police_can_always_search"
+        },
+        {
+          "id": "juvenile.01.024.d",
+          "text": "No, but if you open it, anything said is just a friendly conversation.",
+          "isCorrect": false,
+          "explanation": "A conversation at your door is like any other conversation with police. It can be used the same way.",
+          "misconceptionCode": "talking_at_open_door_is_safe"
+        }
+      ],
+      "hint": "There are two choices here. Opening a door is one. Answering is the other.",
+      "principle": "You usually do not have to open your door for police. They need a warrant or another legal reason to come in. You also do not have to answer questions through the door. Two things people miss. A talk at the door counts the same as any other talk. And stepping outside can change things. If you are home alone and under eighteen, it is fine to say you want to wait for a parent. That is not refusing to help. It is asking for the adult who should be there.",
+      "keyPhrase": {
+        "quote": "I'd rather wait until my parents are home.",
+        "gloss": "A closed door is an answer. So is not answering."
+      },
+      "scenario": {
+        "setup": "Home alone after school. A knock at the front door.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Can we come in and talk for a minute?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'd rather wait until my parents are home."
+          },
+          {
+            "label": "OFFICER",
+            "text": "It'll only take a second."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd still rather wait until they're here."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing happens that a parent is not part of."
+          },
+          {
+            "label": "NO",
+            "text": "A conversation you did not have to have becomes part of the record."
+          }
+        ],
+        "note": "If officers say they have a warrant, do not fight about it at the door. Step aside, stay quiet, and let a lawyer handle it later."
+      }
+    },
+    {
+      "id": "juvenile.01.025",
+      "version": 1,
+      "q": "You are stopped and you are sure the officer has no good reason. What is the best thing to do right now?",
+      "options": [
+        {
+          "id": "juvenile.01.025.a",
+          "text": "Stay calm, follow instructions, and say you are not answering questions.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.025.b",
+          "text": "Explain why the stop is not allowed and refuse to cooperate until they admit it.",
+          "isCorrect": false,
+          "explanation": "The street is not where that gets decided. Arguing it out usually makes the stop longer and can create a new charge.",
+          "misconceptionCode": "being_right_helps_now"
+        },
+        {
+          "id": "juvenile.01.025.c",
+          "text": "Walk away, since an unlawful stop does not count.",
+          "isCorrect": false,
+          "explanation": "Walking away from a stop can be its own crime. That stays true even if the stop was not proper.",
+          "misconceptionCode": "illegal_stop_means_resist"
+        },
+        {
+          "id": "juvenile.01.025.d",
+          "text": "Record it and tell the officer nothing they do counts now.",
+          "isCorrect": false,
+          "explanation": "You may be allowed to record. But saying nothing counts does not make it so, and it tends to heat things up.",
+          "misconceptionCode": "violation_means_self_help"
+        }
+      ],
+      "hint": "There are two places to fight this. Which one has a judge in it?",
+      "principle": "Being right about a stop and winning right now are two different things. If a stop was not proper, a judge sorts that out later. A lawyer can argue to keep evidence out. What almost never works is fighting about it on the street. It can add charges that did not exist a minute ago. It can also make a short stop long. The best thing you can do is stay calm, do what you are told, say you are not answering, and remember details. Your objection is worth more later.",
+      "keyPhrase": {
+        "quote": "I'll sort this out later, with a lawyer.",
+        "gloss": "Win it in court, not on the street."
+      },
+      "scenario": {
+        "setup": "Stopped while walking home. You do not think there was any reason for it.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "This isn't right. He can't just stop me."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Keep your hands where I can see them."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "The stop ends sooner and your objection is still available later, in a place where it counts."
+          },
+          {
+            "label": "NO",
+            "text": "The stop gets longer, and something new can be added that had nothing to do with why you were stopped."
+          }
+        ],
+        "note": "Being right is worth a lot. It is worth the most in court."
+      }
+    },
+    {
+      "id": "juvenile.01.030",
+      "version": 1,
+      "q": "An officer stops you and starts asking questions. What is the order that protects you best?",
+      "options": [
+        {
+          "id": "juvenile.01.030.a",
+          "text": "Ask if you are free to leave, then say you are staying silent and want a lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.030.b",
+          "text": "Explain what happened first, then ask for a lawyer if it gets serious.",
+          "isCorrect": false,
+          "explanation": "By the time it feels serious, the explanation already exists. The protection has to come first.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.01.030.c",
+          "text": "Stay completely silent from the start and say nothing at all.",
+          "isCorrect": false,
+          "explanation": "Silence alone does not turn the right on. You have to say you are using it.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.030.d",
+          "text": "Ask for a lawyer first, then answer anything that seems harmless while you wait.",
+          "isCorrect": false,
+          "explanation": "Asking only works if you also stop talking. Answering while you wait undoes it.",
+          "misconceptionCode": "unclear_request_counts"
+        }
+      ],
+      "hint": "Find out where you stand, then say the words, then stop.",
+      "principle": "Put it together and it is short. First, find out where you stand: \"Am I free to leave?\" If yes, you can go. If no, say the words out loud: \"I am using my right to remain silent. I want a lawyer.\" Then stop talking, and repeat it calmly if the questions keep coming. Do what you are told with your body the whole time. That is the entire thing. It works at fourteen and at forty, on a sidewalk, in a car, at school, or at a station. You do not need to know legal terms or figure out whether you are in custody. You need three sentences and the patience to repeat them.",
+      "keyPhrase": {
+        "quote": "Am I free to leave? I am using my right to remain silent. I want a lawyer.",
+        "gloss": "Three sentences, in that order. That is the whole plan."
+      },
+      "scenario": {
+        "setup": "Anywhere. A sidewalk, a car, a school hallway. It always looks like this.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Am I free to leave?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "No, not yet."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent. I want a lawyer."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Just tell me one thing first."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent."
+          },
+          {
+            "label": "YES",
+            "text": "You know where you stand, the rights are on, and nothing new comes from you."
+          },
+          {
+            "label": "NO",
+            "text": "You end up explaining first and protecting yourself second, which is backwards."
+          }
+        ],
+        "note": "You will not remember a court case under stress. You can remember three sentences."
+      }
+    }
+  ]
+}

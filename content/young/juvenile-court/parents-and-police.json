@@ -1,0 +1,649 @@
+{
+  "chapterId": "young.juvenile-court.parents-and-police",
+  "districtId": "young",
+  "name": "Parents and police",
+  "safetyNote": "Using this right is legal, but a stop can still get tense. Stay calm, keep your hands where the officer can see them, and do not run or argue. If an officer tells you to do something, do it, and then say your words again. Getting home safe comes first. You fight an unfair stop later, in court, with a lawyer.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.01.011",
+      "version": 1,
+      "q": "An officer tells you \"you're a minor, so you have to answer my questions.\" Is that correct?",
+      "options": [
+        {
+          "id": "juvenile.01.011.a",
+          "text": "No. The right to stay silent applies at any age.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.011.b",
+          "text": "Yes. Minors have to answer until a parent gets there.",
+          "isCorrect": false,
+          "explanation": "There is no rule that makes minors answer. The right to stay silent does not wait for a parent to arrive.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.011.c",
+          "text": "Yes, but only for basic questions like where you live.",
+          "isCorrect": false,
+          "explanation": "Being a minor does not create a category of questions you are required to answer.",
+          "misconceptionCode": "must_always_give_name"
+        },
+        {
+          "id": "juvenile.01.011.d",
+          "text": "No, but it becomes true once you are actually arrested.",
+          "isCorrect": false,
+          "explanation": "It works the other way. Once you are in custody, the right to stay silent matters more, not less.",
+          "misconceptionCode": "miranda_at_arrest"
+        }
+      ],
+      "hint": "Is this a right you get at a certain birthday, or one you already have?",
+      "principle": "These rights are not something you get when you turn eighteen. A fourteen-year-old has the same right to stay silent and the same right to a lawyer as an adult. Age changes some things in the legal system, but not whether these two rights exist. Courts have also recognized that age matters in a second way: how old you are can affect whether a judge later decides you were being held, because a young person may feel far less free to walk away than an adult would. That works in your favor. It does not make the rights wait until you are older.",
+      "keyPhrase": {
+        "quote": "I'm using my right to remain silent, same as anyone.",
+        "gloss": "Age does not turn these on or off."
+      },
+      "scenario": {
+        "setup": "You are at the bus stop after practice. An officer walks up.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "You're a minor, so you need to answer me."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent."
+          },
+          {
+            "label": "OFFICER",
+            "text": "I can call your parents."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I am still not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "The rights work. Your age did not cancel them."
+          },
+          {
+            "label": "NO",
+            "text": "You answer everything thinking you had no choice, when you did."
+          }
+        ],
+        "note": "Calling your parents is fine and often a good thing. It does not change your answer."
+      }
+    },
+    {
+      "id": "juvenile.01.012",
+      "version": 1,
+      "q": "Your family cannot afford a lawyer. What does that mean for you?",
+      "options": [
+        {
+          "id": "juvenile.01.012.a",
+          "text": "You still get a lawyer, for free, if your family cannot pay.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.012.b",
+          "text": "You have to answer questions until your family can hire someone.",
+          "isCorrect": false,
+          "explanation": "You never have to answer while you wait for anything. Asking for a lawyer works right now, no matter what your family can pay.",
+          "misconceptionCode": "no_money_no_lawyer"
+        },
+        {
+          "id": "juvenile.01.012.c",
+          "text": "You get a lawyer only if you are charged with something serious.",
+          "isCorrect": false,
+          "explanation": "How serious the charge is does not change it. In juvenile cases you get a lawyer either way.",
+          "misconceptionCode": "rights_start_at_charges"
+        },
+        {
+          "id": "juvenile.01.012.d",
+          "text": "You can ask for one, but you will get a bill later.",
+          "isCorrect": false,
+          "explanation": "Worrying about a bill is not a reason to skip asking. Cost is something the court sorts out, not something you decide in the moment.",
+          "misconceptionCode": "unclear_request_counts"
+        }
+      ],
+      "hint": "Which of these turns a right into something you have to buy?",
+      "principle": "You do not need money to get a lawyer. If your family cannot pay, the court gives you one. That is true in juvenile cases too. The Supreme Court decided this in a case called In re Gault in 1967. Before that, juvenile courts often ran with no lawyer at all. Now young people get one, plus notice of the charges and a chance to question witnesses. Money is not the gate. Ask first and let the court work out who pays.",
+      "keyPhrase": {
+        "quote": "I can't pay, and I still want a lawyer.",
+        "gloss": "Money is not the gate. Ask and let the court sort it out."
+      },
+      "scenario": {
+        "setup": "Kitchen table at home. Your mom is worried about what a lawyer costs.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "We can't afford a lawyer right now."
+          },
+          {
+            "label": "YOU",
+            "text": "I think the court gives you one if you can't pay."
+          },
+          {
+            "label": "MOM",
+            "text": "Are you sure?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm going to ask for one either way."
+          },
+          {
+            "label": "YES",
+            "text": "The court sorts out who pays. That is not your job to figure out first."
+          },
+          {
+            "label": "NO",
+            "text": "Questions may keep coming in the meantime, and answers given while waiting still count."
+          }
+        ],
+        "note": "Ask for a lawyer before anyone figures out the money. Those are separate problems."
+      }
+    },
+    {
+      "id": "juvenile.01.013",
+      "version": 1,
+      "q": "Your mom arrives and tells the officer it is fine for you to answer. Whose decision is it?",
+      "options": [
+        {
+          "id": "juvenile.01.013.a",
+          "text": "Yours. A parent cannot give up your rights for you.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.013.b",
+          "text": "Your mom's, because you are under 18 and she is responsible for you.",
+          "isCorrect": false,
+          "explanation": "A parent is responsible for a lot of things, but your right to stay silent is not one of them. It belongs to you.",
+          "misconceptionCode": "parent_decides_for_me"
+        },
+        {
+          "id": "juvenile.01.013.c",
+          "text": "The officer's, once a parent has agreed.",
+          "isCorrect": false,
+          "explanation": "An officer does not decide whether you use your rights. Nobody in the room can turn them off for you.",
+          "misconceptionCode": "police_can_hold_anyone"
+        },
+        {
+          "id": "juvenile.01.013.d",
+          "text": "Both of yours together, so you have to agree with her.",
+          "isCorrect": false,
+          "explanation": "You do not need anyone to sign off. You can use your rights even if the adults present want you to talk.",
+          "misconceptionCode": "unclear_request_counts"
+        }
+      ],
+      "hint": "These rights are attached to a person. Which person?",
+      "principle": "Your rights belong to you, not to your parents. A parent can be there and can help. But they cannot give up your right to stay quiet for you. That surprises people. Parents make almost every other choice for a kid. It works both ways too. Your parent cannot make you talk. And you do not need their okay to ask for a lawyer. If a parent says yes for you and you do not want to answer, say so yourself.",
+      "keyPhrase": {
+        "quote": "I still don't want to answer questions.",
+        "gloss": "Your rights are yours. Nobody else can spend them."
+      },
+      "scenario": {
+        "setup": "The station lobby. Your mom just got there and she is trying to help.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "He'll talk to you, it's fine, we have nothing to hide."
+          },
+          {
+            "label": "YOU",
+            "text": "I still don't want to answer questions. I want a lawyer."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Your mom says it's alright."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I still don't want to answer questions."
+          },
+          {
+            "label": "YES",
+            "text": "Your words are the ones that count. The questioning stops on what you said."
+          },
+          {
+            "label": "NO",
+            "text": "You answer because an adult said it was fine, and those answers are yours, not hers."
+          }
+        ],
+        "note": "This is not disobeying your parent. It is the one decision the law says is yours alone."
+      }
+    },
+    {
+      "id": "juvenile.01.016",
+      "version": 2,
+      "q": "Your dad is upset and tells you to just explain everything so this can be over. What is the best thing to say?",
+      "options": [
+        {
+          "id": "juvenile.01.016.a",
+          "text": "\"I want to talk to a lawyer first.\"",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.016.b",
+          "text": "\"Okay, I'll tell them everything.\"",
+          "isCorrect": false,
+          "explanation": "Explaining because a parent is upset is still explaining. The pressure makes sense. The statement still lasts forever.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.01.016.c",
+          "text": "\"I'll leave out the part that looks bad.\"",
+          "isCorrect": false,
+          "explanation": "Half a story is still a statement, and the missing part usually comes out later anyway.",
+          "misconceptionCode": "partial_answers_are_safe"
+        },
+        {
+          "id": "juvenile.01.016.d",
+          "text": "\"You talk to them for me.\"",
+          "isCorrect": false,
+          "explanation": "A parent cannot answer for you, and what they repeat can become part of the case too.",
+          "misconceptionCode": "roommate_can_consent_to_anything"
+        }
+      ],
+      "hint": "Who is the one person in this situation whose job is to advise you?",
+      "principle": "Parents want this over with, and that is love, not bad advice from a bad person. But a parent is not a lawyer, and \"just explain it\" is the most common piece of well meant advice that makes a case worse. You can respect your parent and still wait for a lawyer. Saying so out loud is not disrespect. It also helps to tell your parent why: not because you did something, but because a statement cannot be taken back and a lawyer is the person who knows what is safe to say.",
+      "keyPhrase": {
+        "quote": "I want to talk to a lawyer first.",
+        "gloss": "You can love your parents and still wait."
+      },
+      "scenario": {
+        "setup": "Your living room. Your dad is pacing and wants this handled tonight.",
+        "lines": [
+          {
+            "label": "DAD",
+            "text": "Just tell them what happened. You didn't do anything, so say it."
+          },
+          {
+            "label": "YOU",
+            "text": "I want to talk to a lawyer first."
+          },
+          {
+            "label": "DAD",
+            "text": "That makes it look like you did something."
+          },
+          {
+            "label": "YOU",
+            "text": "It doesn't. Everyone gets one. I just don't want to say the wrong thing."
+          },
+          {
+            "label": "YES",
+            "text": "You wait for the person whose job is knowing what is safe to say."
+          },
+          {
+            "label": "NO",
+            "text": "You explain to calm the room down, and that explanation stays in the case."
+          }
+        ],
+        "note": "Your parent is on your side. A lawyer is the one who knows what to do with that."
+      }
+    },
+    {
+      "id": "juvenile.04.011",
+      "version": 1,
+      "q": "Police pick up your 14-year-old brother. They call your house twice and nobody answers. What are they allowed to do?",
+      "options": [
+        {
+          "id": "juvenile.04.011.a",
+          "text": "Question him. The law tells them to try, not to succeed.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.011.b",
+          "text": "Wait. Nothing can happen until a parent picks up the phone.",
+          "isCorrect": false,
+          "explanation": "Nothing has to stop. That is the hard part of this rule and it is worth knowing early.",
+          "misconceptionCode": "parents_must_be_called_first"
+        },
+        {
+          "id": "juvenile.04.011.c",
+          "text": "Keep dialing, and nothing else, until somebody answers.",
+          "isCorrect": false,
+          "explanation": "The duty is to try. It is not a promise that anybody gets reached.",
+          "misconceptionCode": "trying_means_they_will_reach_them"
+        },
+        {
+          "id": "juvenile.04.011.d",
+          "text": "Question him, but none of it can be used afterward.",
+          "isCorrect": false,
+          "explanation": "A failed call erases nothing. It becomes one more fact a judge can weigh later.",
+          "misconceptionCode": "a_violation_throws_it_out"
+        }
+      ],
+      "hint": "The word in the law is attempt. What does that leave open?",
+      "principle": "When police pick up somebody under 18 in Michigan, they have to try right away to reach a parent. The word is try. If nobody answers, nothing has to stop. The questions can go on and what gets said can still be used. That is the hard part of this rule. The two things that help are yours to do. Give a number that will be answered, and say you are not answering questions until somebody gets there.",
+      "keyPhrase": {
+        "quote": "I'm not answering anything until somebody gets here.",
+        "gloss": "Trying is required. Reaching them is not guaranteed."
+      },
+      "scenario": {
+        "setup": "A small room at the station. A phone on speaker, ringing out.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "No answer. We can start without her."
+          },
+          {
+            "label": "YOU",
+            "text": "Try this other number first."
+          },
+          {
+            "label": "OFFICER",
+            "text": "We will. Meanwhile, let's talk."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering anything until somebody gets here."
+          },
+          {
+            "label": "YES",
+            "text": "The evening still goes on, and none of it is built out of your words."
+          },
+          {
+            "label": "NO",
+            "text": "The call failed and the questioning filled the gap it left."
+          }
+        ],
+        "note": "A failed call is not a shield. Your own sentence is the only thing that is."
+      }
+    },
+    {
+      "id": "juvenile.04.013",
+      "version": 1,
+      "q": "An officer says he does not need your mom here for this conversation. Is he right?",
+      "options": [
+        {
+          "id": "juvenile.04.013.a",
+          "text": "Mostly. He does not need her, and asking for her is still worth it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.013.b",
+          "text": "No. In Michigan a parent has to be in the room for any of it.",
+          "isCorrect": false,
+          "explanation": "A parent being there is not required for police to ask a young person questions.",
+          "misconceptionCode": "parents_must_be_called_first"
+        },
+        {
+          "id": "juvenile.04.013.c",
+          "text": "Yes, so there is no point in asking for her at all.",
+          "isCorrect": false,
+          "explanation": "Asking is never wasted. Whether a parent was there is looked at afterward.",
+          "misconceptionCode": "asking_is_pointless_if_not_required"
+        },
+        {
+          "id": "juvenile.04.013.d",
+          "text": "Not true. Having her there does a lawyer's job.",
+          "isCorrect": false,
+          "explanation": "A parent cannot give legal advice. Both are worth asking for, for different reasons.",
+          "misconceptionCode": "parent_is_my_lawyer"
+        }
+      ],
+      "hint": "Two things can be true. Which two?",
+      "principle": "This is the honest part. In Michigan a parent does not have to be in the room for police to question a young person, so an officer saying he does not need her is usually right. That is not the end of it. Whether a parent was there is one of the things a judge weighs later when deciding if a statement counts. So asking is worth doing even when the answer is no, and the answer being no is not a reason to start talking. Ask for a parent, ask for a lawyer, and wait.",
+      "keyPhrase": {
+        "quote": "I know you don't have to. I'm asking anyway.",
+        "gloss": "Not required and not pointless are both true."
+      },
+      "scenario": {
+        "setup": "An interview room, door open, nobody else in it.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "I don't need your mother for this."
+          },
+          {
+            "label": "YOU",
+            "text": "I know. I'm asking anyway."
+          },
+          {
+            "label": "OFFICER",
+            "text": "It won't change anything."
+          },
+          {
+            "label": "YOU",
+            "text": "That's okay. I'm not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "The ask is on the record, and so is the answer to it."
+          },
+          {
+            "label": "NO",
+            "text": "Nobody ever asked, so later there is nothing to weigh."
+          }
+        ],
+        "note": "You can accept that the answer is no and still not answer questions."
+      }
+    },
+    {
+      "id": "juvenile.04.014",
+      "version": 1,
+      "q": "Police are asking you questions and your dad tells you to just answer them. Do you have to?",
+      "options": [
+        {
+          "id": "juvenile.04.014.a",
+          "text": "No. It is your choice to make, whatever your dad says about it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.014.b",
+          "text": "Yes. A parent can make that decision for somebody under 18.",
+          "isCorrect": false,
+          "explanation": "A parent can give you advice. The choice being judged afterward is the one you made.",
+          "misconceptionCode": "parent_decides_for_me"
+        },
+        {
+          "id": "juvenile.04.014.c",
+          "text": "Yes, since he is responsible for you until you are 18.",
+          "isCorrect": false,
+          "explanation": "Being responsible for you is not the same as speaking for you when police ask questions.",
+          "misconceptionCode": "responsibility_means_control"
+        },
+        {
+          "id": "juvenile.04.014.d",
+          "text": "No, but staying quiet after he says that counts against you.",
+          "isCorrect": false,
+          "explanation": "Staying quiet is not evidence of anything, whoever it was that told you to speak.",
+          "misconceptionCode": "refusal_implies_guilt"
+        }
+      ],
+      "hint": "Whose right is it in the first place?",
+      "principle": "When a court looks back at what a young person said to police, it looks at the choice that young person made. Not a parent's. In re Gault, a Supreme Court case about a 15-year-old, says statements from young people need the greatest care to be sure they were not the product of fear or of not understanding. Plenty of parents will tell a kid to just clear it up, and they usually mean well. It is still your words in the file. You can say you would rather wait for a lawyer without arguing with your dad about it.",
+      "keyPhrase": {
+        "quote": "I'd rather wait for a lawyer.",
+        "gloss": "The choice being looked at afterward is yours."
+      },
+      "scenario": {
+        "setup": "The living room, two officers at the door and your dad in the hallway.",
+        "lines": [
+          {
+            "label": "DAD",
+            "text": "Just tell them what happened. It'll be easier."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd rather wait for a lawyer."
+          },
+          {
+            "label": "DAD",
+            "text": "You're making this worse."
+          },
+          {
+            "label": "YOU",
+            "text": "Maybe. I'm still going to wait."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing gets said tonight that somebody has to explain later."
+          },
+          {
+            "label": "NO",
+            "text": "You talk to keep the peace at home, and the words leave the house."
+          }
+        ],
+        "note": "You can disagree with a parent quietly. Do not turn it into an argument in front of anybody."
+      }
+    },
+    {
+      "id": "juvenile.04.027",
+      "version": 1,
+      "q": "A 16-year-old's mother is sitting next to him while an officer asks questions. What does her being there give him?",
+      "options": [
+        {
+          "id": "juvenile.04.027.a",
+          "text": "Support, and a witness, but not what a lawyer would give.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.027.b",
+          "text": "The same protection as having a lawyer in the room.",
+          "isCorrect": false,
+          "explanation": "A parent does not know the law and cannot keep what you say private. A lawyer does both.",
+          "misconceptionCode": "parent_equals_lawyer"
+        },
+        {
+          "id": "juvenile.04.027.c",
+          "text": "Nothing, since a parent has no role in questioning at all.",
+          "isCorrect": false,
+          "explanation": "It counts for something. Whether a parent was there is one of the things a court looks at later.",
+          "misconceptionCode": "parent_presence_is_worthless"
+        },
+        {
+          "id": "juvenile.04.027.d",
+          "text": "The power to end the questioning whenever she decides.",
+          "isCorrect": false,
+          "explanation": "Stopping it is done by you, saying so. It is not a power that belongs to her.",
+          "misconceptionCode": "parent_can_stop_it"
+        }
+      ],
+      "hint": "Two different people, two different jobs.",
+      "principle": "Having a parent there matters. Courts look at whether one was present when deciding whether what a young person said was truly voluntary. But a parent is not a lawyer. A parent does not know the law, is not required to keep what you say private, and can be asked about it later. Plenty of parents tell their kid to just explain, which is advice a lawyer would almost never give. Ask for a parent and ask for a lawyer, and understand they are doing two different jobs.",
+      "keyPhrase": {
+        "quote": "Ask for both. They are not the same job.",
+        "gloss": "One is support. One is protection."
+      },
+      "scenario": {
+        "setup": "A small room with three chairs and a conversation already moving.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "Just tell him what happened."
+          },
+          {
+            "label": "YOU",
+            "text": "I want to. I want a lawyer first."
+          },
+          {
+            "label": "MOM",
+            "text": "You'll look like you're hiding something."
+          },
+          {
+            "label": "YOU",
+            "text": "I know. I still want one."
+          },
+          {
+            "label": "YES",
+            "text": "You get the one person in that room whose job is protecting you."
+          },
+          {
+            "label": "NO",
+            "text": "You have somebody who loves you and cannot do that job."
+          }
+        ],
+        "note": "This is not about trusting your parents. It is about what the law lets each person do."
+      }
+    },
+    {
+      "id": "juvenile.04.029",
+      "version": 1,
+      "q": "A 15-year-old at a police station wants her dad there before she says anything. What is the strongest thing she can do?",
+      "options": [
+        {
+          "id": "juvenile.04.029.a",
+          "text": "Ask for him out loud, and say she is not answering until he comes.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.029.b",
+          "text": "Refuse to give her name until he gets there.",
+          "isCorrect": false,
+          "explanation": "Your name is what gets a parent called. Holding it back works against the thing you want.",
+          "misconceptionCode": "name_can_be_withheld"
+        },
+        {
+          "id": "juvenile.04.029.c",
+          "text": "Wait quietly and hope somebody offers to call him.",
+          "isCorrect": false,
+          "explanation": "Sitting quietly asks for nothing and stops nothing. It has to be said.",
+          "misconceptionCode": "silence_asks_for_things"
+        },
+        {
+          "id": "juvenile.04.029.d",
+          "text": "Say she will answer as soon as he arrives.",
+          "isCorrect": false,
+          "explanation": "That gives away the thing you were protecting. Arriving is not the same as advising you.",
+          "misconceptionCode": "promising_later_protects_now"
+        }
+      ],
+      "hint": "Two separate things have to be said, not one.",
+      "principle": "Asking for a parent is not the same as invoking a right, so both parts are worth saying out loud. Say you want your dad there. Then say you are not answering questions until he is. Staying quiet does not communicate either one and does not stop the questions from coming. Promising to answer once he shows up hands over the thing you were holding on to. Your name is different, and worth simply giving, because it is what gets a parent called at all.",
+      "keyPhrase": {
+        "quote": "I want my dad here, and I am not answering until he is.",
+        "gloss": "Two sentences. Say both."
+      },
+      "scenario": {
+        "setup": "A room with a table and a door that has closed.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "We just need your side of it."
+          },
+          {
+            "label": "YOU",
+            "text": "I want my dad here."
+          },
+          {
+            "label": "OFFICER",
+            "text": "He's on his way. Let's get started."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering anything until he's here."
+          },
+          {
+            "label": "YES",
+            "text": "The request is clear and so is the refusal, and neither one depends on the other."
+          },
+          {
+            "label": "NO",
+            "text": "The questions keep coming while you wait, and answering them feels easy."
+          }
+        ],
+        "note": "Say it once, plainly, then stop. You do not have to argue about it."
+      }
+    }
+  ]
+}

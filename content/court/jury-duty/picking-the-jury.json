@@ -1,0 +1,182 @@
+{
+  "chapterId": "court.jury-duty.picking-the-jury",
+  "districtId": "court",
+  "name": "Picking the jury",
+  "safetyNote": "Only adults 18 and older serve on juries. Real jury letters come from a court in the mail. A call or text that demands money for missed jury duty is a scam.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.03.023",
+      "version": 1,
+      "q": "You are 20 and waiting in a courtroom for jury selection. Before any questions start, what does every possible juror promise?",
+      "options": [
+        {
+          "id": "court.03.023.a",
+          "text": "To answer every question truthfully and completely.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.023.b",
+          "text": "To side with the prosecutor when the evidence is close.",
+          "isCorrect": false,
+          "explanation": "Jurors promise to be truthful, not to favor either side.",
+          "misconceptionCode": "jurors_favor_prosecution"
+        },
+        {
+          "id": "court.03.023.c",
+          "text": "To stay on the jury no matter what comes up.",
+          "isCorrect": false,
+          "explanation": "The first promise is only about honest answers. Many people are sent home after the questions.",
+          "misconceptionCode": "juror_oath_locks_you_in"
+        },
+        {
+          "id": "court.03.023.d",
+          "text": "To never speak about the case for the rest of your life.",
+          "isCorrect": false,
+          "explanation": "The first promise covers honest answers during selection, not lifelong silence.",
+          "misconceptionCode": "jury_secrecy_is_forever"
+        }
+      ],
+      "hint": "The first promise comes before anyone knows who will be picked.",
+      "principle": "Before jury selection, Michigan judges have every possible juror swear or affirm to answer all questions about serving truthfully and completely. A person with religious beliefs against oaths can affirm instead of swearing.",
+      "keyPhrase": {
+        "quote": "Jury selection starts with a promise to tell the truth.",
+        "gloss": "A person with religious beliefs against oaths can affirm instead."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.024",
+      "version": 1,
+      "q": "You are watching jury selection on a class trip. One possible juror turns out to be the defendant's cousin. What can happen to that possible juror?",
+      "options": [
+        {
+          "id": "court.03.024.a",
+          "text": "The judge can send that person home.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.024.b",
+          "text": "The juror stays, since the court already sent the letter.",
+          "isCorrect": false,
+          "explanation": "A summons only brings someone to selection. Being related to someone in the case is a reason to be removed.",
+          "misconceptionCode": "summoned_means_seated"
+        },
+        {
+          "id": "court.03.024.c",
+          "text": "The whole trial gets canceled and starts over later.",
+          "isCorrect": false,
+          "explanation": "Only that one juror is removed. Selection keeps going with the next person.",
+          "misconceptionCode": "conflict_cancels_trial"
+        },
+        {
+          "id": "court.03.024.d",
+          "text": "The cousin gets a fine for coming to court.",
+          "isCorrect": false,
+          "explanation": "Being related is not wrong. The court only makes sure a relative does not decide the case.",
+          "misconceptionCode": "related_juror_is_punished"
+        }
+      ],
+      "hint": "Ask whether a relative could judge the case fairly.",
+      "principle": "In Michigan, being related to a party or a lawyer in the case is a reason to remove a juror \"for cause.\" Other causes include a fixed opinion about the case, bias for or against one side, or being a witness in the case. The judge rules on each challenge.",
+      "keyPhrase": {
+        "quote": "A relative of someone in the case can be removed for cause.",
+        "gloss": "Being related to someone in the case is a reason for removal."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.025",
+      "version": 1,
+      "q": "During jury selection, a lawyer sends your dad home and gives no reason. How many jurors can each side excuse this way?",
+      "options": [
+        {
+          "id": "court.03.025.a",
+          "text": "A small number set by court rules.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.025.b",
+          "text": "As many as each side wants.",
+          "isCorrect": false,
+          "explanation": "The number is limited. In most Michigan criminal cases, a defendant gets five.",
+          "misconceptionCode": "unlimited_peremptories"
+        },
+        {
+          "id": "court.03.025.c",
+          "text": "None, since only the judge can excuse jurors.",
+          "isCorrect": false,
+          "explanation": "Lawyers on each side can excuse a few jurors without the judge ruling on it.",
+          "misconceptionCode": "only_judge_excuses"
+        },
+        {
+          "id": "court.03.025.d",
+          "text": "Just one for each side.",
+          "isCorrect": false,
+          "explanation": "Each side gets more than one. Most Michigan criminal defendants get five.",
+          "misconceptionCode": "single_peremptory"
+        }
+      ],
+      "hint": "A defendant facing life in prison gets more of these than usual.",
+      "principle": "Each side gets a set number of peremptory challenges, which excuse a juror with no reason given. In most Michigan criminal cases, a defendant gets five. Michigan's jury instructions tell people who are excused not to feel bad or take it personally. Lawyers cannot use these challenges to remove jurors because of race.",
+      "keyPhrase": {
+        "quote": "Being excused without a reason is normal, not personal.",
+        "gloss": "Each side gets a few of these, and race can never be the reason."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.026",
+      "version": 1,
+      "q": "During jury selection, the judge and lawyers ask you questions about your life. Why do the judge and lawyers ask these questions?",
+      "options": [
+        {
+          "id": "court.03.026.a",
+          "text": "To find anything that could keep a juror from being fair.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.026.b",
+          "text": "To test how much you know about the law.",
+          "isCorrect": false,
+          "explanation": "Jurors do not need to know the law. The judge explains the law during the trial.",
+          "misconceptionCode": "jurors_need_legal_knowledge"
+        },
+        {
+          "id": "court.03.026.c",
+          "text": "To find the smartest people in the room.",
+          "isCorrect": false,
+          "explanation": "The questions look for fairness, not intelligence.",
+          "misconceptionCode": "jurors_picked_for_smarts"
+        },
+        {
+          "id": "court.03.026.d",
+          "text": "To see who wants to be on the jury the most.",
+          "isCorrect": false,
+          "explanation": "Wanting to serve is not the test. The goal is a jury that can be fair.",
+          "misconceptionCode": "jurors_picked_for_eagerness"
+        }
+      ],
+      "hint": "The questions are about opinions and life experiences.",
+      "principle": "Jury selection is also called voir dire. The questions look for bias, opinions about the case, or experiences that could push a juror toward one side. Michigan's jury instructions say the questions are not meant to pry into private life; the law needs the answers to pick a fair jury. A judge can let a person answer away from the other jurors.",
+      "keyPhrase": {
+        "quote": "Jury selection questions look for fairness, not smarts.",
+        "gloss": "The questions look for anything that could push a juror to one side."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

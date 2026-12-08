@@ -1,0 +1,436 @@
+{
+  "chapterId": "young.school-rights.appeals-and-your-file",
+  "districtId": "young",
+  "name": "Appeals and your file",
+  "safetyNote": "Most things at school feel like a big deal and turn out not to be. Safety is the exception. If you are worried that somebody could get hurt, tell an adult. Do not wait until you are sure. Being asked about something you did is the other kind of moment. That is when you slow down and ask for a parent first.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.03.019",
+      "version": 1,
+      "q": "Something you said at school got you suspended and also got police involved. What is true about those two?",
+      "options": [
+        {
+          "id": "juvenile.03.019.a",
+          "text": "They run side by side, on different rules and different clocks.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.019.b",
+          "text": "They run in order, since the school waits for the police part.",
+          "isCorrect": false,
+          "explanation": "Neither waits. School discipline usually moves in days and a case can take months.",
+          "misconceptionCode": "one_track_replaces_the_other"
+        },
+        {
+          "id": "juvenile.03.019.c",
+          "text": "They rise and fall together, so fixing one fixes the other.",
+          "isCorrect": false,
+          "explanation": "A win in one does not clear the other. They are decided separately, by different people.",
+          "misconceptionCode": "a_violation_throws_it_out"
+        },
+        {
+          "id": "juvenile.03.019.d",
+          "text": "They never touch, since words at school cannot reach a police case.",
+          "isCorrect": false,
+          "explanation": "Staff can be asked what you said, and a school report can travel with it.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        }
+      ],
+      "hint": "How many places is this happening in?",
+      "principle": "One thing you said turned into two problems, and they do not travel together. The school runs its own process on its own rules and it usually moves fast. A police matter runs on different rules and takes much longer. Winning one does not end the other. That matters most for what you say, because an explanation you give to settle the school part can show up in the other one. This is where you ask for a parent even if the school part feels small.",
+      "keyPhrase": {
+        "quote": "This is two problems, not one.",
+        "gloss": "Two systems, side by side, on different clocks."
+      },
+      "scenario": {
+        "setup": "The school office. Somebody from outside the building is waiting.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "We'll handle our side today."
+          },
+          {
+            "label": "YOU",
+            "text": "Is somebody else handling another side?"
+          },
+          {
+            "label": "STAFF",
+            "text": "That's not up to us."
+          },
+          {
+            "label": "YOU",
+            "text": "Then I'd rather wait for my mom before I say anything."
+          },
+          {
+            "label": "YES",
+            "text": "You stop at the point where the second system shows up."
+          },
+          {
+            "label": "NO",
+            "text": "One explanation gets used twice, in two places, on two sets of rules."
+          }
+        ],
+        "note": "Be polite about the school part and quiet about the rest. Those are not the same thing."
+      }
+    },
+    {
+      "id": "juvenile.03.020",
+      "version": 1,
+      "q": "You think a school rule is wrong and you want it changed. How do you get that process started?",
+      "options": [
+        {
+          "id": "juvenile.03.020.a",
+          "text": "Ask for the rule in writing, then ask who can change it and when they meet.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.020.b",
+          "text": "Post about it, since enough attention makes them move.",
+          "isCorrect": false,
+          "explanation": "Attention is not a process. The people who can change a rule get reached a different way.",
+          "misconceptionCode": "posting_counts_as_telling"
+        },
+        {
+          "id": "juvenile.03.020.c",
+          "text": "Argue it out with the teacher who enforces it.",
+          "isCorrect": false,
+          "explanation": "The person enforcing a rule usually cannot change it. That argument goes nowhere by design.",
+          "misconceptionCode": "being_right_helps_now"
+        },
+        {
+          "id": "juvenile.03.020.d",
+          "text": "Nothing. Students do not get a say in school rules.",
+          "isCorrect": false,
+          "explanation": "Students get a say more often than they use it. Board meetings are usually open to anybody.",
+          "misconceptionCode": "students_cannot_disagree"
+        }
+      ],
+      "hint": "Who wrote the rule, and who is only enforcing it?",
+      "principle": "Rules come from somewhere, and it is almost never the person telling you about one. Most school rules live in a district policy that a school board adopted, and board meetings have to be open. Michigan's Open Meetings Act says a person gets to speak at one, under whatever rules the board sets, and there is no age limit in it. So the order is short. Get the rule in writing. Find out who adopted it. Find out when they meet. Bring the rule with you and say what you would change.",
+      "keyPhrase": {
+        "quote": "Who can actually change this rule?",
+        "gloss": "Take it to whoever wrote it, not whoever said it."
+      },
+      "scenario": {
+        "setup": "The school office at lunch, asking for a copy of the policy.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Can I get the phone policy in writing?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It's in the handbook."
+          },
+          {
+            "label": "YOU",
+            "text": "Who decided it? I want to ask them about it."
+          },
+          {
+            "label": "STAFF",
+            "text": "That would be the board."
+          },
+          {
+            "label": "YES",
+            "text": "You end up in front of the people who can actually change it."
+          },
+          {
+            "label": "NO",
+            "text": "You spend a year arguing with people who could never have changed it."
+          }
+        ],
+        "note": "Bring the rule and one clear change. Arguing without either one goes nowhere."
+      }
+    },
+    {
+      "id": "juvenile.03.027",
+      "version": 1,
+      "q": "The suspension seems wrong to you. What actually starts a review of it?",
+      "options": [
+        {
+          "id": "juvenile.03.027.a",
+          "text": "Somebody asking, in writing, before the deadline. A parent usually files it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.027.b",
+          "text": "Nothing. It gets reviewed on its own if it was wrong.",
+          "isCorrect": false,
+          "explanation": "Nothing reviews itself. A decision nobody challenges just stands.",
+          "misconceptionCode": "bad_search_undoes_discipline"
+        },
+        {
+          "id": "juvenile.03.027.c",
+          "text": "A lawyer, since a review is a court thing.",
+          "isCorrect": false,
+          "explanation": "The first review happens inside the school. A parent can start it without a lawyer.",
+          "misconceptionCode": "school_discipline_is_a_trial"
+        },
+        {
+          "id": "juvenile.03.027.d",
+          "text": "Only you, and only in person on the day.",
+          "isCorrect": false,
+          "explanation": "A parent or guardian can file it, and it is usually in writing rather than in person.",
+          "misconceptionCode": "only_the_student_can_appeal"
+        }
+      ],
+      "hint": "Who has to move first for anything to happen?",
+      "principle": "Nothing in school discipline reviews itself. A decision nobody challenges just stands. Who can ask matters. A parent or guardian usually files it, and an adult student can file for themselves. Where it goes is set by your district, and it is often the superintendent or the school board. Ask two things while it is fresh. What the appeal is called here, and when it is due.",
+      "keyPhrase": {
+        "quote": "What is the appeal, and when is it due?",
+        "gloss": "Somebody has to ask, or it just stands."
+      },
+      "scenario": {
+        "setup": "Your kitchen table with the letter between you and your mom.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "Do we just take this?"
+          },
+          {
+            "label": "YOU",
+            "text": "There's an appeal. I asked what it's called."
+          },
+          {
+            "label": "MOM",
+            "text": "Is there a date on it?"
+          },
+          {
+            "label": "YOU",
+            "text": "Five school days. I wrote it down."
+          },
+          {
+            "label": "YES",
+            "text": "Somebody moves before the deadline, which is the only thing that starts anything."
+          },
+          {
+            "label": "NO",
+            "text": "The date passes and the decision becomes the final version by default."
+          }
+        ],
+        "note": "Get the deadline the same day you get the decision. Deadlines here are short."
+      }
+    },
+    {
+      "id": "juvenile.03.028",
+      "version": 1,
+      "q": "The suspension is over and you are back. What follows you afterward?",
+      "options": [
+        {
+          "id": "juvenile.03.028.a",
+          "text": "A school record, not a criminal one. Those are two different files.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.028.b",
+          "text": "A criminal record, since the police were told about it.",
+          "isCorrect": false,
+          "explanation": "School discipline is not a conviction. If there is a police matter, it is a separate record.",
+          "misconceptionCode": "discipline_is_a_criminal_record"
+        },
+        {
+          "id": "juvenile.03.028.c",
+          "text": "Nothing at all. The days are served, so it is over.",
+          "isCorrect": false,
+          "explanation": "The days ending does not empty the file. Something is written down and it stays written down.",
+          "misconceptionCode": "serving_it_erases_it"
+        },
+        {
+          "id": "juvenile.03.028.d",
+          "text": "Everything forever, since schools never take anything off.",
+          "isCorrect": false,
+          "explanation": "Not everything is permanent, and what is depends on what happened. It is a fair question to ask.",
+          "misconceptionCode": "nothing_ever_comes_off"
+        }
+      ],
+      "hint": "Two offices, two folders, two sets of rules.",
+      "principle": "School discipline lives in your school file. A police case, if there ever is one, is a separate record with its own rules, and a suspension is not a conviction. Some things are permanent by law. An expulsion for certain weapon offenses goes on the permanent record. Most of it is smaller than people think. Ask what went in the file, who can see it, and what comes off later.",
+      "keyPhrase": {
+        "quote": "What went in my file, and who sees it?",
+        "gloss": "A school file is not a criminal record."
+      },
+      "scenario": {
+        "setup": "The school office on the morning you come back.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "What went in my file about this?"
+          },
+          {
+            "label": "STAFF",
+            "text": "The suspension and the reason."
+          },
+          {
+            "label": "YOU",
+            "text": "Who sees that?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Depends who asks."
+          },
+          {
+            "label": "YES",
+            "text": "You find out what exists while you can still ask about it calmly."
+          },
+          {
+            "label": "NO",
+            "text": "You learn what is in the file the first time it matters to somebody else."
+          }
+        ],
+        "note": "Ask on a normal day. Nobody minds the question when nothing is happening."
+      }
+    },
+    {
+      "id": "juvenile.03.029",
+      "version": 1,
+      "q": "Staff say you agreed to the suspension rules when you signed the handbook in September. Is that right?",
+      "options": [
+        {
+          "id": "juvenile.03.029.a",
+          "text": "Only partly. A handbook cannot hand the school more than the law allows.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.029.b",
+          "text": "Yes. Signing it is what makes the rules apply to you.",
+          "isCorrect": false,
+          "explanation": "School rules apply whether or not you signed. The signature is a receipt, not the source.",
+          "misconceptionCode": "the_handbook_is_the_law"
+        },
+        {
+          "id": "juvenile.03.029.c",
+          "text": "No. A handbook is a suggestion and nothing more than that.",
+          "isCorrect": false,
+          "explanation": "It is more than a suggestion. It sets out what your district will do, and that is worth reading.",
+          "misconceptionCode": "the_handbook_is_only_advice"
+        },
+        {
+          "id": "juvenile.03.029.d",
+          "text": "Yes, and it is why the seven factors do not apply here.",
+          "isCorrect": false,
+          "explanation": "Nothing anybody signs takes the seven factors away. Those come from state law.",
+          "misconceptionCode": "factors_are_optional"
+        }
+      ],
+      "hint": "Can a piece of paper hand out powers the law did not?",
+      "principle": "A handbook matters, and it has a ceiling. It tells you what your district plans to do, which you cannot get anywhere else. What it cannot do is hand the school powers the law did not. It also cannot take away what the law requires: the seven factors, the notice, the chance to answer. Signing is not what makes school rules apply. It is still worth reading. A district can promise more than the law asks, and then it has to keep that promise.",
+      "keyPhrase": {
+        "quote": "The handbook can add rules. It cannot remove the law.",
+        "gloss": "It fills in the district's part, not the state's."
+      },
+      "scenario": {
+        "setup": "The school office with a signature page pulled up on a screen.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "You signed this in September."
+          },
+          {
+            "label": "YOU",
+            "text": "Does that change what the state law says?"
+          },
+          {
+            "label": "STAFF",
+            "text": "That's a bigger conversation."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. My mom is going to want to have it."
+          },
+          {
+            "label": "YES",
+            "text": "The claim gets tested instead of ending the conversation."
+          },
+          {
+            "label": "NO",
+            "text": "One signature in September answers everything that happens after it."
+          }
+        ],
+        "note": "You do not have to win this in the room. Get the sentence they said and take it home."
+      }
+    },
+    {
+      "id": "juvenile.03.030",
+      "version": 1,
+      "q": "Your mom is coming to the school about the suspension. What can she do that you cannot?",
+      "options": [
+        {
+          "id": "juvenile.03.030.a",
+          "text": "Ask for the file, ask for the written reason, and start the appeal.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.030.b",
+          "text": "Overrule the suspension, since she is your parent.",
+          "isCorrect": false,
+          "explanation": "A parent cannot cancel a school's decision. What she can do is make it get explained and reviewed.",
+          "misconceptionCode": "parent_decides_for_me"
+        },
+        {
+          "id": "juvenile.03.030.c",
+          "text": "Very little, since the decision has already been made.",
+          "isCorrect": false,
+          "explanation": "Made is not the same as final. Most of what changes a decision happens after it is made.",
+          "misconceptionCode": "no_process_is_owed"
+        },
+        {
+          "id": "juvenile.03.030.d",
+          "text": "Nothing, since this is between you and the school.",
+          "isCorrect": false,
+          "explanation": "A parent is part of this by design. Records and appeals both run through them, not through you.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        }
+      ],
+      "hint": "What can an adult ask for that a student cannot?",
+      "principle": "A parent can get things a student usually cannot. Your file. The written reason. A meeting. The appeal. She can also ask whether the seven factors were gone through, which is the question that puts the work back on the school. What she cannot do is cancel the decision. If any of it turns into a police matter, she is not your lawyer, so that part goes to one.",
+      "keyPhrase": {
+        "quote": "Ask them whether they went through the seven factors.",
+        "gloss": "A parent can ask for things a student cannot."
+      },
+      "scenario": {
+        "setup": "The school office with your mom in the chair next to you.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "What do I even ask for?"
+          },
+          {
+            "label": "YOU",
+            "text": "The file, the reason in writing, and the appeal."
+          },
+          {
+            "label": "MOM",
+            "text": "And the seven things you told me about?"
+          },
+          {
+            "label": "YOU",
+            "text": "Ask whether they went through them."
+          },
+          {
+            "label": "YES",
+            "text": "The meeting produces paper, and paper is the thing that can be appealed."
+          },
+          {
+            "label": "NO",
+            "text": "It becomes a conversation about what happened, and nothing leaves the room."
+          }
+        ],
+        "note": "Give a parent the three things to ask for before the meeting, not during it."
+      }
+    }
+  ]
+}

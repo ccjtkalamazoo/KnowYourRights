@@ -1,0 +1,81 @@
+{
+  "chapterId": "sentencing.loved-one-inside.phone-calls-and-costs",
+  "districtId": "sentencing",
+  "name": "Phone calls and costs",
+  "safetyNote": "Using this right is legal, but a stop can still get tense. Stay calm, keep your hands where the officer can see them, and do not run or argue. If an officer tells you to do something, do it, and then say your words again. Getting home safe comes first. You fight an unfair stop later, in court, with a lawyer.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.01.018",
+      "version": 1,
+      "q": "You are held at a facility and call your friend from the phone there. What is true about that call?",
+      "options": [
+        {
+          "id": "juvenile.01.018.a",
+          "text": "It is generally recorded and could be listened to later.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.018.b",
+          "text": "It is private, since nobody is questioning you.",
+          "isCorrect": false,
+          "explanation": "It is not about who you call. Calls from these places get recorded either way.",
+          "misconceptionCode": "private_recording_is_always_ok"
+        },
+        {
+          "id": "juvenile.01.018.c",
+          "text": "It is private as long as you do not talk about the case directly.",
+          "isCorrect": false,
+          "explanation": "The recording happens no matter what you say. Talking around it still leaves a recording someone can read into.",
+          "misconceptionCode": "holding_phone_means_reading_it"
+        },
+        {
+          "id": "juvenile.01.018.d",
+          "text": "It is recorded, but a recorded call cannot be used as evidence.",
+          "isCorrect": false,
+          "explanation": "Recorded calls have been used as proof in court. Being recorded is what makes them usable.",
+          "misconceptionCode": "talking_at_open_door_is_safe"
+        }
+      ],
+      "hint": "The question is about the phone, not about what you say into it.",
+      "principle": "Phone calls from a jail are almost always recorded. Those recordings can be used later. This surprises people. Calling a friend feels private in a way a small room does not. It is not. A notice usually plays at the start, but people stop hearing it. There is one exception. Calls with your lawyer are meant to be private. Treat every other call as one someone may hear. If you want to talk about what happened, save it for your lawyer.",
+      "keyPhrase": {
+        "quote": "I can't get into it on this phone.",
+        "gloss": "Only lawyer calls are private."
+      },
+      "scenario": {
+        "setup": "A phone on the wall. Your friend picks up.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "are you okay?? what happened"
+          },
+          {
+            "label": "YOU",
+            "text": "I can't get into it on this phone."
+          },
+          {
+            "label": "FRIEND",
+            "text": "why not"
+          },
+          {
+            "label": "YOU",
+            "text": "it's recorded. I'll tell you later."
+          },
+          {
+            "label": "YES",
+            "text": "The recording exists, but there is nothing on it about the case."
+          },
+          {
+            "label": "NO",
+            "text": "Your account is now a recording that other people can listen to."
+          }
+        ],
+        "note": "Calls with your lawyer are different. Those are meant to be private."
+      }
+    }
+  ]
+}

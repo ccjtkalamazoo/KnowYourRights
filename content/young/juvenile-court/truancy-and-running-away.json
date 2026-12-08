@@ -1,0 +1,578 @@
+{
+  "chapterId": "young.juvenile-court.truancy-and-running-away",
+  "districtId": "young",
+  "name": "Truancy and running away",
+  "safetyNote": "The law changes when you turn 18. That does not mean it leaves you alone until then. Do what an officer tells you to do, the same as an adult would, and sort the rest out later. Being under 18 does not get you out of anything. What it changes is the process: who has to be called, which court hears it, and what happens after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.04.008",
+      "version": 1,
+      "q": "Missing enough school can put a 15-year-old in front of the family court. What is the adult version of that rule?",
+      "options": [
+        {
+          "id": "juvenile.04.008.a",
+          "text": "There is not one. Truancy only exists because somebody is a minor.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.008.b",
+          "text": "Missing work, which an employer can take to court the same way.",
+          "isCorrect": false,
+          "explanation": "An employer can fire somebody. No court hears a case about an adult not turning up.",
+          "misconceptionCode": "truancy_applies_to_everyone"
+        },
+        {
+          "id": "juvenile.04.008.c",
+          "text": "For adults it is missing a court date instead.",
+          "isCorrect": false,
+          "explanation": "Missing a court date is its own thing, at any age. It is not the grown-up version of truancy.",
+          "misconceptionCode": "adults_have_the_same_duty"
+        },
+        {
+          "id": "juvenile.04.008.d",
+          "text": "None of it is a court matter, for adults or for anybody.",
+          "isCorrect": false,
+          "explanation": "For a minor it can reach the family court. That is what makes it more than a school matter.",
+          "misconceptionCode": "truancy_stays_at_school"
+        }
+      ],
+      "hint": "Try to name the grown-up version of it.",
+      "principle": "Truancy is one of the clearest rules that exists only because somebody is a minor. There is no adult version. Nobody is taken to court for not showing up to a job. For a young person it can reach the family court, which makes it more than a school matter. It has a catch worth knowing too. The missing has to be willful, and findings have been thrown out where nobody dealt with that. Being sick, being kept home, or having nowhere to sleep is not the same as choosing not to go.",
+      "keyPhrase": {
+        "quote": "There is no grown-up version of this.",
+        "gloss": "A rule that only exists while you are a minor."
+      },
+      "scenario": {
+        "setup": "The office at school, being handed a letter about attendance.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "This is going further if it keeps up."
+          },
+          {
+            "label": "YOU",
+            "text": "Further how?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It can go to the court."
+          },
+          {
+            "label": "YOU",
+            "text": "Then I want to explain why I missed those days."
+          },
+          {
+            "label": "YES",
+            "text": "The reason for missing becomes part of the record instead of a blank space."
+          },
+          {
+            "label": "NO",
+            "text": "The days get counted and nobody ever asks what was behind them."
+          }
+        ],
+        "note": "If the days were not your choice, say so early and say it to somebody who writes it down."
+      }
+    },
+    {
+      "id": "juvenile.04.009",
+      "version": 1,
+      "q": "A parent tells a 13-year-old she will take him to court for not listening. What is she talking about?",
+      "options": [
+        {
+          "id": "juvenile.04.009.a",
+          "text": "A case a parent can ask the family court to open about a minor.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.009.b",
+          "text": "Nothing real. A parent cannot bring a case about their own child.",
+          "isCorrect": false,
+          "explanation": "In Michigan a parent can. It is one of the things that exists only because somebody is a minor.",
+          "misconceptionCode": "parents_cannot_start_a_case"
+        },
+        {
+          "id": "juvenile.04.009.c",
+          "text": "A criminal charge, which is what refusing a parent counts as.",
+          "isCorrect": false,
+          "explanation": "It is not a crime and not a misdemeanor. It is its own thing, on the family side.",
+          "misconceptionCode": "disobedience_is_a_crime"
+        },
+        {
+          "id": "juvenile.04.009.d",
+          "text": "A case the judge has to grant the moment it gets filed.",
+          "isCorrect": false,
+          "explanation": "Filing is not deciding. The court has to find its help is really needed, by a high standard.",
+          "misconceptionCode": "filing_it_means_its_decided"
+        }
+      ],
+      "hint": "Is this a threat, or is it a form?",
+      "principle": "Michigan lets a parent ask the family court to open a case about a kid who keeps refusing reasonable, lawful instructions. It runs from age 10 through 17. It is not a crime and not a misdemeanor. Filing it does not decide it. The court has to find, by a high standard, that help only the court can reach is really needed. It is real, it is rare, and it only exists because somebody is under 18.",
+      "keyPhrase": {
+        "quote": "That is a real form, not just a threat.",
+        "gloss": "Exists only because you are a minor. Runs 10 to 17."
+      },
+      "scenario": {
+        "setup": "The living room, at the end of a very bad week.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "I will take you to court over this."
+          },
+          {
+            "label": "YOU",
+            "text": "Can you actually do that?"
+          },
+          {
+            "label": "MOM",
+            "text": "I can."
+          },
+          {
+            "label": "YOU",
+            "text": "Then can we talk about it before you do?"
+          },
+          {
+            "label": "YES",
+            "text": "You find out it is real while there is still time to do something about it."
+          },
+          {
+            "label": "NO",
+            "text": "You treat it as noise until a letter arrives with a date on it."
+          }
+        ],
+        "note": "If this is being said in your house, a counselor or an advocate is worth calling first."
+      }
+    },
+    {
+      "id": "juvenile.04.019",
+      "version": 1,
+      "q": "Michigan requires kids to be in school from age 6 until 18. Who does the law put that duty on?",
+      "options": [
+        {
+          "id": "juvenile.04.019.a",
+          "text": "Your parent, or whoever else has charge of you.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.019.b",
+          "text": "You, since you are the one who has to walk in the door.",
+          "isCorrect": false,
+          "explanation": "There is a separate path for the student, but the attendance statute itself is not written at you.",
+          "misconceptionCode": "duty_is_on_the_student"
+        },
+        {
+          "id": "juvenile.04.019.c",
+          "text": "The school district, which has to come and get you.",
+          "isCorrect": false,
+          "explanation": "A district has to investigate and follow up. It does not carry the duty to get you there.",
+          "misconceptionCode": "school_must_retrieve_you"
+        },
+        {
+          "id": "juvenile.04.019.d",
+          "text": "Nobody in particular, since there is no penalty attached.",
+          "isCorrect": false,
+          "explanation": "There is a penalty. It is a misdemeanor for the adult who does not comply.",
+          "misconceptionCode": "attendance_has_no_penalty"
+        }
+      ],
+      "hint": "Somebody can be charged over this. Who does the statute name?",
+      "principle": "The compulsory attendance law is written at the adult. It says a parent, guardian, or other person with charge of a child shall send that child to school from age 6 until the child turns 18. A parent who does not comply is guilty of a misdemeanor. There is a second, separate path that runs at the student through the family court, and both can be moving at once over the same absences. Knowing the duty sits on the adult explains why a school calls your house long before anything else happens.",
+      "keyPhrase": {
+        "quote": "The attendance law is written at the parent.",
+        "gloss": "There is a second path aimed at you."
+      },
+      "scenario": {
+        "setup": "The kitchen table, a letter from the district lying face up.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "This says I could be charged."
+          },
+          {
+            "label": "YOU",
+            "text": "For me not going?"
+          },
+          {
+            "label": "MOM",
+            "text": "That's what it says."
+          },
+          {
+            "label": "YOU",
+            "text": "I didn't know it worked that way."
+          },
+          {
+            "label": "YES",
+            "text": "You understand why the school keeps calling home instead of dealing with you."
+          },
+          {
+            "label": "NO",
+            "text": "You treat missing school as only your problem to carry."
+          }
+        ],
+        "note": "Missing school for a real reason is not skipping. Whatever the reason is, somebody at the school needs to hear it."
+      }
+    },
+    {
+      "id": "juvenile.04.020",
+      "version": 1,
+      "q": "A school notices a student has missed a lot of days. Who looks into it first?",
+      "options": [
+        {
+          "id": "juvenile.04.020.a",
+          "text": "An attendance officer, whose actual job is investigating absences.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.020.b",
+          "text": "A police officer assigned to the building.",
+          "isCorrect": false,
+          "explanation": "This does not start as a police matter. It starts inside the school system.",
+          "misconceptionCode": "truancy_is_police_work"
+        },
+        {
+          "id": "juvenile.04.020.c",
+          "text": "The principal, as part of ordinary discipline.",
+          "isCorrect": false,
+          "explanation": "Attendance runs on its own track, not the discipline one. A principal can be involved without owning it.",
+          "misconceptionCode": "truancy_is_discipline"
+        },
+        {
+          "id": "juvenile.04.020.d",
+          "text": "Nobody, until the year ends and the totals are added up.",
+          "isCorrect": false,
+          "explanation": "It is looked into while it is happening. Waiting for a total is not how it works.",
+          "misconceptionCode": "nothing_happens_until_year_end"
+        }
+      ],
+      "hint": "There is a specific job for this, and somebody holds it.",
+      "principle": "Michigan districts have attendance officers, and investigating absences is the job. When a teacher or administrator reports a student who is not showing up, the attendance officer looks into it, talks to the parent, and can take it further if nothing changes. It is not police work and it is not ordinary discipline. It is its own track that starts inside the school and can end at the family court. Most cases stop long before that, which is the whole reason the job exists.",
+      "keyPhrase": {
+        "quote": "Somebody's whole job is absences.",
+        "gloss": "It starts with a phone call, not a police car."
+      },
+      "scenario": {
+        "setup": "The hallway outside the front office, pulled out of second hour.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I'm the attendance officer. Can we talk about last month?"
+          },
+          {
+            "label": "YOU",
+            "text": "Am I in trouble?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Not yet. That's why I'm asking now."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay."
+          },
+          {
+            "label": "YES",
+            "text": "You are talking to the person whose job is keeping this from going further."
+          },
+          {
+            "label": "NO",
+            "text": "The track keeps moving and your side of it is not in it."
+          }
+        ],
+        "note": "If something at home or at school is keeping you out, that is the thing to say out loud."
+      }
+    },
+    {
+      "id": "juvenile.04.021",
+      "version": 1,
+      "q": "A truancy case reaches the family court. Who can end up answering for it?",
+      "options": [
+        {
+          "id": "juvenile.04.021.a",
+          "text": "The student and the parent, on two separate tracks.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.021.b",
+          "text": "Only the parent, because the attendance duty is theirs.",
+          "isCorrect": false,
+          "explanation": "The duty being theirs does not close the door on your side. Both doors are open.",
+          "misconceptionCode": "only_the_adult_answers"
+        },
+        {
+          "id": "juvenile.04.021.c",
+          "text": "Only the student, because the missed days are his.",
+          "isCorrect": false,
+          "explanation": "The adult side is a real case with a real penalty. It does not disappear because you are the one who stayed home.",
+          "misconceptionCode": "only_the_kid_answers"
+        },
+        {
+          "id": "juvenile.04.021.d",
+          "text": "The school, for failing to keep him enrolled.",
+          "isCorrect": false,
+          "explanation": "The school reports and investigates. It is not the one answering.",
+          "misconceptionCode": "school_is_liable_for_absences"
+        }
+      ],
+      "hint": "There is more than one door into that courtroom.",
+      "principle": "Two things can happen over the same absences. A parent can be charged with a misdemeanor under the school code for not sending the child. The student can be brought under the family court's jurisdiction as a truant, which Michigan treats as a status offense. Different laws, different tracks, one set of missed days. This is one of the clearest examples of the age thing in the whole chapter: a case exists here that could not exist for an adult who stopped going.",
+      "keyPhrase": {
+        "quote": "Two tracks, same absences.",
+        "gloss": "One aimed at the adult, one aimed at you."
+      },
+      "scenario": {
+        "setup": "A courthouse waiting area, two appointment slips with different times.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "Mine is at nine. Yours is at ten."
+          },
+          {
+            "label": "YOU",
+            "text": "They split it up?"
+          },
+          {
+            "label": "MOM",
+            "text": "Different cases, apparently."
+          },
+          {
+            "label": "YOU",
+            "text": "Over the same days."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing about that morning catches you off guard."
+          },
+          {
+            "label": "NO",
+            "text": "You show up thinking you came to watch."
+          }
+        ],
+        "note": "Ask about a lawyer for your side of it. Your parent's lawyer is not yours."
+      }
+    },
+    {
+      "id": "juvenile.04.022",
+      "version": 1,
+      "q": "In Michigan a parent can ask the family court to open a case about a child who will not follow rules at home. What does that take?",
+      "options": [
+        {
+          "id": "juvenile.04.022.a",
+          "text": "A pattern of refusing reasonable instructions, not one argument.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.022.b",
+          "text": "Any single incident the parent decides to report.",
+          "isCorrect": false,
+          "explanation": "One incident is not the standard. The statute is built around repetition.",
+          "misconceptionCode": "one_fight_is_enough"
+        },
+        {
+          "id": "juvenile.04.022.c",
+          "text": "Proof that the child broke an actual law at some point.",
+          "isCorrect": false,
+          "explanation": "No crime is needed for this one. That is what makes it a different kind of case.",
+          "misconceptionCode": "must_be_a_crime"
+        },
+        {
+          "id": "juvenile.04.022.d",
+          "text": "Agreement from the child's other parent.",
+          "isCorrect": false,
+          "explanation": "One parent can start it. The other one agreeing is not part of the test.",
+          "misconceptionCode": "both_parents_must_agree"
+        }
+      ],
+      "hint": "Courts here look at how often, not how loud.",
+      "principle": "Michigan calls this incorrigibility. The family court can take jurisdiction over a juvenile who is repeatedly disobedient to the reasonable and lawful commands of a parent or guardian. Repeatedly is the word doing the work. It is not one fight and it does not require a crime, though courts have read it broadly enough to take in things like getting suspended or breaking rules elsewhere. Most counties expect a family to have tried counseling or other help before a petition like this gets filed.",
+      "keyPhrase": {
+        "quote": "Repeatedly is the word that matters.",
+        "gloss": "A pattern, not a bad night."
+      },
+      "scenario": {
+        "setup": "The car in the driveway, right after the worst argument in months.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "I could take you to court over this."
+          },
+          {
+            "label": "YOU",
+            "text": "For one fight?"
+          },
+          {
+            "label": "MOM",
+            "text": "I don't know. Maybe."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't think it works that way."
+          },
+          {
+            "label": "YES",
+            "text": "You can tell a threat made in anger apart from an actual case."
+          },
+          {
+            "label": "NO",
+            "text": "A sentence said in a bad moment feels like something already decided."
+          }
+        ],
+        "note": "If things at home are that bad, an adult you trust outside the house is worth finding."
+      }
+    },
+    {
+      "id": "juvenile.04.023",
+      "version": 1,
+      "q": "Skipping school and refusing to follow parents both go to the family court. How is that different from being accused of a crime?",
+      "options": [
+        {
+          "id": "juvenile.04.023.a",
+          "text": "It is not a criminal charge, but a court still gets involved.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.023.b",
+          "text": "It is a criminal charge, only a smaller one.",
+          "isCorrect": false,
+          "explanation": "It is not a smaller version of a crime. It is a different category that a crime is not part of.",
+          "misconceptionCode": "status_offense_is_a_crime"
+        },
+        {
+          "id": "juvenile.04.023.c",
+          "text": "It is not a court matter at all, only a family one.",
+          "isCorrect": false,
+          "explanation": "A judge, a hearing and orders are all involved. That is a court.",
+          "misconceptionCode": "family_court_is_not_a_real_court"
+        },
+        {
+          "id": "juvenile.04.023.d",
+          "text": "It is handled with the same charges an adult would face.",
+          "isCorrect": false,
+          "explanation": "An adult faces nothing for these. That is the entire reason the category exists.",
+          "misconceptionCode": "same_as_adult_charges"
+        }
+      ],
+      "hint": "Not a crime and not serious are two different claims.",
+      "principle": "Michigan calls these status offenses. The name means the only reason they are anything at all is your status as a minor. An adult who stops going to school has broken no law. A juvenile who does can end up under the family court's jurisdiction. It is not a criminal charge and it is not a conviction. It is still a court, it can order things, and it can bring you back to ask whether you did them. Not a crime does not mean nothing happens.",
+      "keyPhrase": {
+        "quote": "Only an offense because you are a minor.",
+        "gloss": "Not a crime. Still a court."
+      },
+      "scenario": {
+        "setup": "A friend's porch, comparing two very different court dates.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "So you got charged."
+          },
+          {
+            "label": "YOU",
+            "text": "Not exactly. It isn't a criminal thing."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Then why is there a hearing?"
+          },
+          {
+            "label": "YOU",
+            "text": "Because it's still a court. Just a different kind of case."
+          },
+          {
+            "label": "YES",
+            "text": "You can hear the difference between a criminal case and this one."
+          },
+          {
+            "label": "NO",
+            "text": "You either panic over a crime nobody charged you with or skip a hearing you have to attend."
+          }
+        ],
+        "note": "Go either way. Missing the hearing becomes its own problem."
+      }
+    },
+    {
+      "id": "juvenile.04.030",
+      "version": 1,
+      "q": "A student is told a truancy case cannot really do anything because it is not a crime. What can that court actually do?",
+      "options": [
+        {
+          "id": "juvenile.04.030.a",
+          "text": "Order things he has to do, and check whether he did them.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.030.b",
+          "text": "Nothing at all, since no crime was committed.",
+          "isCorrect": false,
+          "explanation": "Taking the case is what gives the court authority. A crime is not what unlocks it.",
+          "misconceptionCode": "no_crime_no_consequence"
+        },
+        {
+          "id": "juvenile.04.030.c",
+          "text": "Send him to an adult jail if the absences keep up.",
+          "isCorrect": false,
+          "explanation": "Adult jail is not where a case like this goes. That is a different system entirely.",
+          "misconceptionCode": "status_offense_means_jail"
+        },
+        {
+          "id": "juvenile.04.030.d",
+          "text": "Move the case to adult court once he turns 18.",
+          "isCorrect": false,
+          "explanation": "There is no adult version of this to move it to. An adult who stops going to school has broken no law.",
+          "misconceptionCode": "cases_move_at_18"
+        }
+      ],
+      "hint": "A court that takes a case usually has something it can order.",
+      "principle": "Once the family court takes jurisdiction, it can order things. Counseling, a schedule, check ins, conditions at home, supervision. Then it can bring you back and ask whether you did them. None of that needs a crime, because a status offense case was never built on one. What it means practically is that ignoring a truancy case does not make it smaller. The fastest way through is usually doing the thing the court asked for and showing up to say you did it.",
+      "keyPhrase": {
+        "quote": "Not a crime, still an order.",
+        "gloss": "A court that takes your case can tell you to do things."
+      },
+      "scenario": {
+        "setup": "A hallway after a hearing, holding a paper with dates on it.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "So nothing happened?"
+          },
+          {
+            "label": "YOU",
+            "text": "I have to do a program and come back in six weeks."
+          },
+          {
+            "label": "FRIEND",
+            "text": "That's nothing?"
+          },
+          {
+            "label": "YOU",
+            "text": "It's not nothing. It's just not a criminal case."
+          },
+          {
+            "label": "YES",
+            "text": "The case closes on the schedule it was supposed to close on."
+          },
+          {
+            "label": "NO",
+            "text": "The court asks why, and that conversation is worse than the first one."
+          }
+        ],
+        "note": "Whatever the paper says, keep it. The dates on it are yours to track."
+      }
+    }
+  ]
+}

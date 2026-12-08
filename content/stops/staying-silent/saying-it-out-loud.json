@@ -1,0 +1,570 @@
+{
+  "chapterId": "stops.staying-silent.saying-it-out-loud",
+  "districtId": "stops",
+  "name": "Saying it out loud",
+  "safetyNote": "Using this right is legal, but a stop can still get tense. Stay calm, keep your hands where the officer can see them, and do not run or argue. If an officer tells you to do something, do it, and then say your words again. Getting home safe comes first. You fight an unfair stop later, in court, with a lawyer.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.01.001",
+      "version": 1,
+      "q": "What is the best way to use your right to remain silent?",
+      "options": [
+        {
+          "id": "juvenile.01.001.a",
+          "text": "Say the words out loud: \"I am using my right to remain silent.\" Then stay quiet.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.001.b",
+          "text": "Just stay quiet. Not answering is the same thing as using the right.",
+          "isCorrect": false,
+          "explanation": "This feels true but it is not. The Supreme Court says staying quiet by itself does not turn the right on. You have to say it. If you only stay quiet, police can keep asking questions for hours, and if you crack and answer even one, that answer counts.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.001.c",
+          "text": "Answer the easy questions and skip the ones that could get you in trouble.",
+          "isCorrect": false,
+          "explanation": "There are no easy questions. Everything you say can be used, including the answers that feel harmless. Answering some questions also keeps the conversation going, and it can look like you chose to talk.",
+          "misconceptionCode": "partial_answers_are_safe"
+        },
+        {
+          "id": "juvenile.01.001.d",
+          "text": "Stay quiet, but only if you really did nothing wrong. Going silent when you were there makes you look guilty.",
+          "isCorrect": false,
+          "explanation": "Using your right cannot be used against you. A prosecutor is not allowed to tell a jury that staying silent means you did it. Innocent people use this right all the time, because talking is how you accidentally say something wrong even when you did nothing.",
+          "misconceptionCode": "nothing_to_hide"
+        }
+      ],
+      "hint": "Rights are like a light switch. Does this one turn on by itself, or do you have to flip it?",
+      "principle": "Here is the strange part of this right: staying silent is not enough to use your right to stay silent. You have to say it out loud. The Supreme Court decided this in a case called Berghuis v. Thompkins in 2010. A man named Van Chester Thompkins sat through almost three hours of questions and said almost nothing. Near the end, an officer asked if he prayed to God for forgiveness for the shooting. He said \"yes.\" That one word helped convict him, because he never said he was using his right. Once you clearly say you are staying silent, the questions about the case have to stop. The words turn the right on. Silence alone does not.",
+      "keyPhrase": {
+        "quote": "I am using my right to remain silent.",
+        "gloss": "Say it clearly, then stop talking. These words are what make the questions stop."
+      },
+      "scenario": {
+        "setup": "You are on the sidewalk outside the park. An officer walks up.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Were you at the park earlier? I just need to know who was there."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent."
+          },
+          {
+            "label": "OFFICER",
+            "text": "I am not accusing you. Just tell me who else was around."
+          },
+          {
+            "label": "YOU",
+            "text": "I am using my right to remain silent. I want a lawyer."
+          },
+          {
+            "label": "YES",
+            "text": "You said the words and repeated them. Questions about the case have to stop. Nothing you said can hurt you, because you never said anything about the case."
+          },
+          {
+            "label": "NO",
+            "text": "You stayed quiet but never said the words. He keeps asking for an hour. You finally say \"I was there but I didn't do anything.\" That sentence puts you at the park, and it counts."
+          }
+        ],
+        "note": "Saying it twice is not rude. Officers are trained to keep asking, and repeating it is how you show you meant it."
+      }
+    },
+    {
+      "id": "juvenile.01.002",
+      "version": 1,
+      "q": "Which of these actually turns on your right to a lawyer?",
+      "options": [
+        {
+          "id": "juvenile.01.002.a",
+          "text": "\"I want a lawyer.\"",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.002.b",
+          "text": "\"Maybe I should talk to a lawyer?\"",
+          "isCorrect": false,
+          "explanation": "A maybe is not a request. The Supreme Court decided that a hedge like this does not count, and police do not even have to stop and ask what you meant. They can keep questioning you.",
+          "misconceptionCode": "unclear_request_counts"
+        },
+        {
+          "id": "juvenile.01.002.c",
+          "text": "\"I'd want a lawyer, but we can't pay for one.\"",
+          "isCorrect": false,
+          "explanation": "You get a lawyer for free if your family cannot afford one. That is true in juvenile court too. Ask first and let the court sort out who pays.",
+          "misconceptionCode": "no_money_no_lawyer"
+        },
+        {
+          "id": "juvenile.01.002.d",
+          "text": "\"I want a lawyer, but I'll keep answering until they get here.\"",
+          "isCorrect": false,
+          "explanation": "Asking for a lawyer only helps if you also stop talking. Once you ask, questioning has to stop, but if you keep talking anyway, those answers still count.",
+          "misconceptionCode": "partial_answers_are_safe"
+        }
+      ],
+      "hint": "One of these is a question, one is a guess, and one is a request. Which one leaves nothing to interpret?",
+      "principle": "Asking for a lawyer only works if you say it clearly. In 1994 the Supreme Court decided a case called Davis v. United States. A man being questioned said \"Maybe I should talk to a lawyer.\" The agents did not stop. They were not even required to ask him what he meant. He kept talking, and what he said was used against him. Later he said clearly that he wanted a lawyer, and only then did questioning stop. The rule is that a maybe, a question, or a hint does not count. Say it flat: \"I want a lawyer.\" Then stop talking and wait.",
+      "keyPhrase": {
+        "quote": "I want a lawyer. Not maybe. Not I think.",
+        "gloss": "Say it flat. A hedge does not count."
+      },
+      "scenario": {
+        "setup": "You are in a small room at the station. You are nervous and not sure what to say.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "So walk me through your night."
+          },
+          {
+            "label": "YOU",
+            "text": "Maybe I should talk to a lawyer?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "That's up to you. So anyway, where were you around nine?"
+          },
+          {
+            "label": "YOU",
+            "text": "I want a lawyer. I am not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "The second time, there was nothing to guess about. Questions have to stop."
+          },
+          {
+            "label": "NO",
+            "text": "You only ever said maybe. That is not clear enough, so the officer keeps going, and everything you say next counts."
+          }
+        ],
+        "note": "Do not soften it. This is the one moment where being blunt protects you."
+      }
+    },
+    {
+      "id": "juvenile.01.004",
+      "version": 1,
+      "q": "You have been answering an officer's questions for ten minutes. Can you stop now?",
+      "options": [
+        {
+          "id": "juvenile.01.004.a",
+          "text": "Yes. You can stop at any point, even in the middle of a conversation.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.004.b",
+          "text": "No. Once you start answering, you have to finish the conversation.",
+          "isCorrect": false,
+          "explanation": "There is no rule that makes you finish. You can stop at any moment. The answers you already gave still count, but everything after you stop is protected.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.004.c",
+          "text": "Only if you have not said anything important yet.",
+          "isCorrect": false,
+          "explanation": "It does not matter what you already said. Stopping is always available, and it is more useful the deeper in you are, not less.",
+          "misconceptionCode": "partial_answers_are_safe"
+        },
+        {
+          "id": "juvenile.01.004.d",
+          "text": "Yes, but the officer has to agree to stop first.",
+          "isCorrect": false,
+          "explanation": "You do not need permission. Once you clearly say you are done and want a lawyer, questioning has to stop.",
+          "misconceptionCode": "unclear_request_counts"
+        }
+      ],
+      "hint": "Think about whether this is a door that locks behind you, or one you can walk back through.",
+      "principle": "You can stop talking at any time, even if you have already been answering for a while. There is no point where you have talked so much that stopping stops mattering. This matters because of how questioning usually goes. Almost nobody refuses from the very first second. People answer a few easy questions, then a few more, and by the time it turns serious they feel locked in. You are not locked in. Say that you are done answering and that you want a lawyer, and the questions have to stop. What you already said still counts, but you can stop it from getting worse.",
+      "keyPhrase": {
+        "quote": "I am done answering questions. I want a lawyer.",
+        "gloss": "You can say this at minute one or minute forty. It works the same."
+      },
+      "scenario": {
+        "setup": "You have been talking for ten minutes. It started friendly. The questions just got sharper.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "So you were at the store around six. Who was with you?"
+          },
+          {
+            "label": "YOU",
+            "text": "I am done answering questions. I want a lawyer."
+          },
+          {
+            "label": "OFFICER",
+            "text": "You've been talking this whole time. Why stop now?"
+          },
+          {
+            "label": "YOU",
+            "text": "I am done answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "The last ten minutes still count, but the next hour never happens. That is the part that usually does the damage."
+          },
+          {
+            "label": "NO",
+            "text": "You answer the harder questions too. Those are the ones most likely to be used as evidence, and they are the ones you could have skipped."
+          }
+        ],
+        "note": "Feeling rude is not a legal problem. You are allowed to stop a conversation you agreed to start."
+      }
+    },
+    {
+      "id": "juvenile.01.005",
+      "version": 1,
+      "q": "You are being questioned and you ask for your mom. Does that stop the questioning?",
+      "options": [
+        {
+          "id": "juvenile.01.005.a",
+          "text": "No. Asking for a parent is not the same as asking for a lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.005.b",
+          "text": "Yes. Asking for a parent works the same as asking for a lawyer.",
+          "isCorrect": false,
+          "explanation": "They are different requests. Asking for a lawyer is what makes questioning stop. Asking for a parent might get your parent called, but on its own it does not turn your rights on.",
+          "misconceptionCode": "unclear_request_counts"
+        },
+        {
+          "id": "juvenile.01.005.c",
+          "text": "Yes, because police cannot question anyone under 18 without a parent there.",
+          "isCorrect": false,
+          "explanation": "There is no rule that a parent has to be in the room. A parent may be notified, but questioning can happen without one present.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.005.d",
+          "text": "No, and once a parent arrives they can decide whether you talk.",
+          "isCorrect": false,
+          "explanation": "The rights are yours, not your parent's. A parent cannot give up your right to stay silent for you, and they cannot make you talk.",
+          "misconceptionCode": "parent_decides_for_me"
+        }
+      ],
+      "hint": "Two different people, two different jobs. Which one is trained to protect you legally?",
+      "principle": "Asking for a parent and asking for a lawyer are not the same request, and only one of them makes questioning stop. This is one of the most common mistakes young people make, because asking for a parent is the natural thing to do. Your parent may be called, and having them there can help. But a parent is not a lawyer, cannot give legal advice, and cannot turn your rights on for you. It also works the other way: your parent cannot give up your rights for you either. Those rights are yours. If you want the questions to stop, the words that do it are \"I want a lawyer.\" You can ask for both.",
+      "keyPhrase": {
+        "quote": "I want my mom, and I want a lawyer.",
+        "gloss": "Ask for both. Only one of them stops the questions."
+      },
+      "scenario": {
+        "setup": "You are sixteen, in a room at the station, and you want your mom.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Can you call my mom?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "We'll get to that. First, tell me about the car."
+          },
+          {
+            "label": "YOU",
+            "text": "I want my mom, and I want a lawyer. I am not answering questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Okay."
+          },
+          {
+            "label": "YES",
+            "text": "The lawyer request is what stops the questions. The parent request still gets your mom involved."
+          },
+          {
+            "label": "NO",
+            "text": "Questioning can continue while you wait, and answers you give in that time count."
+          }
+        ],
+        "note": "Even after a parent arrives, the rights are still yours. If your parent tells you to just explain, you can still say you want a lawyer."
+      }
+    },
+    {
+      "id": "juvenile.01.015",
+      "version": 1,
+      "q": "You say you want a lawyer. What actually happens next?",
+      "options": [
+        {
+          "id": "juvenile.01.015.a",
+          "text": "Questions about the case stop, but you may still be held.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.015.b",
+          "text": "You get released and go home.",
+          "isCorrect": false,
+          "explanation": "Asking for a lawyer stops the questioning. It does not decide whether you are held or let go, which is a separate decision.",
+          "misconceptionCode": "talking_earns_leniency"
+        },
+        {
+          "id": "juvenile.01.015.c",
+          "text": "A lawyer shows up in the room within a few minutes.",
+          "isCorrect": false,
+          "explanation": "It usually takes longer than that. The important part is that questioning has to stop in the meantime.",
+          "misconceptionCode": "no_money_no_lawyer"
+        },
+        {
+          "id": "juvenile.01.015.d",
+          "text": "Nothing happens unless you have already been charged.",
+          "isCorrect": false,
+          "explanation": "You do not have to wait for charges. Asking works during questioning, which is usually before any charge exists.",
+          "misconceptionCode": "rights_start_at_charges"
+        }
+      ],
+      "hint": "One thing stops right away. A lot of other things keep moving.",
+      "principle": "Here is the honest version, because not knowing is a big reason people never ask. When you clearly say you want a lawyer, questions about the case have to stop. That is the part that happens right away. What does not happen is everything else. You are not automatically released, a lawyer does not appear in seconds, and the case does not end. You might still be held while decisions get made by other people. That can feel like asking did not work. It did work. The point of asking is not to end the day faster. It is to make sure nothing else gets added to the case while you wait.",
+      "keyPhrase": {
+        "quote": "I want a lawyer.",
+        "gloss": "The questions stop. Everything else takes the time it takes."
+      },
+      "scenario": {
+        "setup": "A small office at school. An officer and an administrator are both there.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "I want a lawyer. I am not answering questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Alright. We'll stop there."
+          },
+          {
+            "label": "YOU",
+            "text": "Nothing else is happening. Did that even work?"
+          },
+          {
+            "label": "YES",
+            "text": "It worked. Questioning stopped. The waiting is normal and it is not a sign you did the wrong thing."
+          },
+          {
+            "label": "NO",
+            "text": "You might give up and start talking again because it felt like nothing changed, which undoes the protection you just got."
+          }
+        ],
+        "note": "Asking for a lawyer protects the case, not the schedule."
+      }
+    },
+    {
+      "id": "juvenile.01.027",
+      "version": 1,
+      "q": "You already said you were not answering questions, but the officer keeps asking. What should you do?",
+      "options": [
+        {
+          "id": "juvenile.01.027.a",
+          "text": "Say it again, calmly, as many times as you need to.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.027.b",
+          "text": "Answer this one, since you already made your point.",
+          "isCorrect": false,
+          "explanation": "One answer restarts the conversation. Everything after it counts, no matter what you said earlier.",
+          "misconceptionCode": "talking_earns_leniency"
+        },
+        {
+          "id": "juvenile.01.027.c",
+          "text": "Say nothing at all now, since you already said it once.",
+          "isCorrect": false,
+          "explanation": "Staying quiet is safer than talking. Saying it out loud again is better, because then nobody can argue you meant something else.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.027.d",
+          "text": "Tell them they are not allowed to keep asking and that you will report it.",
+          "isCorrect": false,
+          "explanation": "Threats tend to heat things up without helping. Saying the same calm words does more.",
+          "misconceptionCode": "being_right_helps_now"
+        }
+      ],
+      "hint": "What is the least dramatic thing that keeps working?",
+      "principle": "Saying it once is enough under the law. In real life, people get asked again anyway. Sometimes in different words. Sometimes after a break. The best answer is to repeat yourself calmly. That is not rude and it does not weaken you. What weakens you is answering one more question because you are worn down. That one answer can count as choosing to talk again. Saying the same words the same way also removes any argument later.",
+      "keyPhrase": {
+        "quote": "Same answer, every time.",
+        "gloss": "Repeat it calmly. That is the whole technique."
+      },
+      "scenario": {
+        "setup": "Twenty minutes in. Same room, same questions in a different order.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Let's try this again. Where were you?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm still not answering questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "You know this looks bad, right?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm still not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing new comes from you, and there is no argument later about whether you meant it."
+          },
+          {
+            "label": "NO",
+            "text": "That one counts, and it can be treated as deciding to talk again."
+          }
+        ],
+        "note": "Repeating yourself is not being difficult. It is the whole technique."
+      }
+    },
+    {
+      "id": "juvenile.01.028",
+      "version": 2,
+      "q": "An officer says you can go home as soon as you answer one more question. What is the problem with that trade?",
+      "options": [
+        {
+          "id": "juvenile.01.028.a",
+          "text": "The officer questioning you does not decide whether you go home.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.028.b",
+          "text": "There is no problem. One question is not much, and then it is over.",
+          "isCorrect": false,
+          "explanation": "One more question is rarely one more question, and the last answer is often the one that matters most.",
+          "misconceptionCode": "talking_earns_leniency"
+        },
+        {
+          "id": "juvenile.01.028.c",
+          "text": "One short answer cannot hurt, so keeping it brief is enough.",
+          "isCorrect": false,
+          "explanation": "Short answers still count. A single sentence can place you somewhere or confirm something.",
+          "misconceptionCode": "partial_consent_is_safe"
+        },
+        {
+          "id": "juvenile.01.028.d",
+          "text": "The only problem is that the promise is not in writing.",
+          "isCorrect": false,
+          "explanation": "A promise like that would not bind a prosecutor or a judge anyway, so a written version does not fix anything.",
+          "misconceptionCode": "being_right_helps_now"
+        }
+      ],
+      "hint": "Look at who is offering the deal and ask whether they own the thing being offered.",
+      "principle": "\"Just one more question and you can go\" is a hard thing to hear when you want to go home. Here is why it is not a trade worth taking. The officer in the room does not decide whether charges get filed, and often does not decide when you leave. Those decisions belong to other people, later. Meanwhile the answer you give is permanent. Research shows the wish to get out of the room is one of the biggest reasons young people give up their rights. Wanting to go home is completely normal. It is just not something you can buy with an answer.",
+      "keyPhrase": {
+        "quote": "Not one more question.",
+        "gloss": "Not a short one either."
+      },
+      "scenario": {
+        "setup": "Late. You are tired and you want to go home.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "One question and we're done. Were you there or not?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering any questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "That's all I need and you can walk out."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering any questions."
+          },
+          {
+            "label": "YES",
+            "text": "Whether you go home gets decided by other people, and nothing was added to the case."
+          },
+          {
+            "label": "NO",
+            "text": "You may not go home anyway, and now the answer exists."
+          }
+        ],
+        "note": "If it really is one question, it will still be there tomorrow with a lawyer next to you."
+      }
+    },
+    {
+      "id": "juvenile.01.029",
+      "version": 1,
+      "q": "You asked for a lawyer and one is coming. What is a lawyer actually there to do?",
+      "options": [
+        {
+          "id": "juvenile.01.029.a",
+          "text": "Give you advice about what to say and make sure the rules are followed.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.029.b",
+          "text": "Prove you are innocent right there in the room.",
+          "isCorrect": false,
+          "explanation": "That is not what happens in a questioning room. A lawyer protects your position now and argues the case later.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.01.029.c",
+          "text": "Speak for you so you can go home faster.",
+          "isCorrect": false,
+          "explanation": "A lawyer is not a shortcut home. Whether you are released is decided separately.",
+          "misconceptionCode": "talking_earns_leniency"
+        },
+        {
+          "id": "juvenile.01.029.d",
+          "text": "Tell the officers they cannot use anything they already have.",
+          "isCorrect": false,
+          "explanation": "A lawyer can argue later that certain evidence should not be allowed, but that is a court argument, not something declared in the room.",
+          "misconceptionCode": "being_right_helps_now"
+        }
+      ],
+      "hint": "Is a lawyer there to end the day, or to protect what happens next?",
+      "principle": "A lawyer is not a magic word. Knowing what they do makes it easier to ask. Their job is to tell you what is safe to say. They make sure the rules are followed. They speak for you later. They are also the only person you can talk to with real privacy. Not a friend, not a group chat, not a recorded call. What they are not is a fast way home. They do not end the case on the spot. Asking for one is not admitting anything.",
+      "keyPhrase": {
+        "quote": "I'd rather wait for my lawyer.",
+        "gloss": "Their job starts before court, not at it."
+      },
+      "scenario": {
+        "setup": "Waiting. Your parent is next to you and nobody has said much.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "Do you really need a lawyer? It makes it seem like you did something."
+          },
+          {
+            "label": "YOU",
+            "text": "It doesn't. Everyone gets one."
+          },
+          {
+            "label": "MOM",
+            "text": "Okay. We'll wait then."
+          },
+          {
+            "label": "YES",
+            "text": "You get advice before you say anything, which is the point."
+          },
+          {
+            "label": "NO",
+            "text": "You give up the one protection that works before court."
+          }
+        ],
+        "note": "Asking for a lawyer is not an admission. It is what the process expects you to do."
+      }
+    }
+  ]
+}

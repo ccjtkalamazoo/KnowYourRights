@@ -1,0 +1,578 @@
+{
+  "chapterId": "young.school-rights.free-speech-at-school",
+  "districtId": "young",
+  "name": "Free speech at school",
+  "safetyNote": "Most things at school feel like a big deal and turn out not to be. Safety is the exception. If you are worried that somebody could get hurt, tell an adult. Do not wait until you are sure. Being asked about something you did is the other kind of moment. That is when you slow down and ask for a parent first.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.03.011",
+      "version": 1,
+      "q": "A teacher says the armband you are wearing for a cause is not allowed. What is the actual test?",
+      "options": [
+        {
+          "id": "juvenile.03.011.a",
+          "text": "Whether it would really disrupt school, not whether an adult dislikes it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.011.b",
+          "text": "Whether the school agrees with what it says.",
+          "isCorrect": false,
+          "explanation": "Agreement is not the test. A school cannot ban a message just because it does not like the message.",
+          "misconceptionCode": "school_can_ban_any_message"
+        },
+        {
+          "id": "juvenile.03.011.c",
+          "text": "Whether anybody was bothered by seeing it.",
+          "isCorrect": false,
+          "explanation": "Somebody being annoyed is not a disruption. The bar is real interference with school.",
+          "misconceptionCode": "disruption_means_upset"
+        },
+        {
+          "id": "juvenile.03.011.d",
+          "text": "Nothing at all. A school cannot limit what you wear.",
+          "isCorrect": false,
+          "explanation": "Schools can act when speech would really disrupt school or trample somebody else's rights.",
+          "misconceptionCode": "free_speech_covers_everything"
+        }
+      ],
+      "hint": "Two different things could be true: they hate it, and it changes nothing.",
+      "principle": "Students do not lose free speech at the school door. The Supreme Court said so in 1969, in a case about students who wore black armbands to protest a war, and the rule from that case is still the test. A school can step in when speech would really disrupt school or trample somebody else's rights. Not liking the message is not enough. Somebody being annoyed is not enough either. In 2003 a Dearborn student was told to turn a political t-shirt inside out or go home. He went home, and a judge ordered the school to let him wear it.",
+      "keyPhrase": {
+        "quote": "Being disliked is not the same as being disruptive.",
+        "gloss": "The test is real disruption, not how adults feel."
+      },
+      "scenario": {
+        "setup": "First hour. A teacher stops at your desk and points at your sleeve.",
+        "lines": [
+          {
+            "label": "TEACHER",
+            "text": "That's going to have to come off."
+          },
+          {
+            "label": "YOU",
+            "text": "Has it caused a problem?"
+          },
+          {
+            "label": "TEACHER",
+            "text": "It might."
+          },
+          {
+            "label": "YOU",
+            "text": "I'll ask the office which rule it breaks."
+          },
+          {
+            "label": "YES",
+            "text": "The question gets asked where somebody has to answer it in writing."
+          },
+          {
+            "label": "NO",
+            "text": "It comes off, and nobody ever names the rule."
+          }
+        ],
+        "note": "Take it off if you are told to. Ask which rule afterward, not in front of the class."
+      }
+    },
+    {
+      "id": "juvenile.03.012",
+      "version": 1,
+      "q": "You give a speech at a school assembly and fill it with crude jokes. Can the school do anything?",
+      "options": [
+        {
+          "id": "juvenile.03.012.a",
+          "text": "Yes. Lewd talk at a school event is one of the clear exceptions.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.012.b",
+          "text": "No. Crude is not the same as disruptive, so it is covered.",
+          "isCorrect": false,
+          "explanation": "Lewd speech at a school event is its own exception. It does not have to disrupt anything.",
+          "misconceptionCode": "free_speech_covers_everything"
+        },
+        {
+          "id": "juvenile.03.012.c",
+          "text": "No, unless the school warned you about that in advance.",
+          "isCorrect": false,
+          "explanation": "This one does not depend on a handbook. It is a rule from the Supreme Court, not the district.",
+          "misconceptionCode": "the_handbook_is_the_law"
+        },
+        {
+          "id": "juvenile.03.012.d",
+          "text": "Yes, but only if somebody actually complained about it.",
+          "isCorrect": false,
+          "explanation": "Nobody has to complain. The school's own event is the school's own audience.",
+          "misconceptionCode": "disruption_means_upset"
+        }
+      ],
+      "hint": "Whose stage were you standing on?",
+      "principle": "Two exceptions here are settled. A school can act on crude or lewd talk at a school event. The Supreme Court decided that in 1986, after a student gave a speech full of crude jokes at an assembly. A school can also act on speech at a school event that pushes illegal drug use. That was decided in 2007. Both are narrower than they sound. They are about the school's own events, not about everything you ever say.",
+      "keyPhrase": {
+        "quote": "A school event is the school's own audience.",
+        "gloss": "Crude at an assembly is its own exception."
+      },
+      "scenario": {
+        "setup": "The school assembly, right after you sit back down.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "We need to talk about that speech."
+          },
+          {
+            "label": "YOU",
+            "text": "People laughed."
+          },
+          {
+            "label": "STAFF",
+            "text": "That isn't the standard."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. What is the rule, so I know for next time?"
+          },
+          {
+            "label": "YES",
+            "text": "You find out where the line actually is instead of guessing at it."
+          },
+          {
+            "label": "NO",
+            "text": "You argue the wrong point and never learn the right one."
+          }
+        ],
+        "note": "This is not the moment to test it. Ask what the rule is when nobody is watching."
+      }
+    },
+    {
+      "id": "juvenile.03.013",
+      "version": 1,
+      "q": "The principal cuts your article from the school paper. What makes that different from your own post?",
+      "options": [
+        {
+          "id": "juvenile.03.013.a",
+          "text": "The paper carries the school's name and your own post does not.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.013.b",
+          "text": "Nothing at all, since your writing is your writing either way.",
+          "isCorrect": false,
+          "explanation": "Whose name is on the publication changes the rule. School-sponsored work follows school rules.",
+          "misconceptionCode": "school_paper_is_my_paper"
+        },
+        {
+          "id": "juvenile.03.013.c",
+          "text": "The format, since a newspaper gets more protection than a post.",
+          "isCorrect": false,
+          "explanation": "It runs the other way here. A school paper carries the school's name and your own post does not.",
+          "misconceptionCode": "free_speech_covers_everything"
+        },
+        {
+          "id": "juvenile.03.013.d",
+          "text": "The topic, since a school can only cut something that is untrue.",
+          "isCorrect": false,
+          "explanation": "True and false is not the test. School-sponsored work can be cut for reasons tied to teaching.",
+          "misconceptionCode": "only_falsehood_can_be_cut"
+        }
+      ],
+      "hint": "Whose name is printed at the top of the page?",
+      "principle": "Work the school puts its name on is treated differently. In 1988 the Supreme Court let a principal pull pages from a student newspaper. The paper was part of a class and it carried the school's name. Schools can control school-sponsored work for reasons tied to teaching. That is a real limit on the paper. It says nothing about what you write on your own time, which is a different question with a different answer.",
+      "keyPhrase": {
+        "quote": "Whose name is on it changes the rule.",
+        "gloss": "School-sponsored work follows school rules."
+      },
+      "scenario": {
+        "setup": "The journalism room after school. The layout is up on the screen.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "This one isn't running."
+          },
+          {
+            "label": "YOU",
+            "text": "Can you tell me why?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It's the school's paper."
+          },
+          {
+            "label": "YOU",
+            "text": "Then can I run it somewhere that isn't?"
+          },
+          {
+            "label": "YES",
+            "text": "The piece exists somewhere, and the rule got named out loud."
+          },
+          {
+            "label": "NO",
+            "text": "It comes out of the layout and that is the end of it."
+          }
+        ],
+        "note": "Arguing in the room rarely changes the layout. Ask where else it could run."
+      }
+    },
+    {
+      "id": "juvenile.03.014",
+      "version": 1,
+      "q": "You post something on a Saturday, from home, about a teacher. How far does the school's reach go?",
+      "options": [
+        {
+          "id": "juvenile.03.014.a",
+          "text": "Not very far. Off campus and on your own time is mostly outside it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.014.b",
+          "text": "All the way. You are a student everywhere, all of the time.",
+          "isCorrect": false,
+          "explanation": "Being a student does not follow you into every hour of your life. Off campus, the school's reason to act is much weaker.",
+          "misconceptionCode": "always_a_student"
+        },
+        {
+          "id": "juvenile.03.014.c",
+          "text": "Nowhere at all. Off campus, a school is just another adult.",
+          "isCorrect": false,
+          "explanation": "Less reach is not no reach. Threats, harassment aimed at somebody, and cheating still get in.",
+          "misconceptionCode": "off_campus_ends_school_rules"
+        },
+        {
+          "id": "juvenile.03.014.d",
+          "text": "As far as it wants, unless you take the post down first.",
+          "isCorrect": false,
+          "explanation": "Taking it down does not unsend it. Screenshots are why that plan almost never works.",
+          "misconceptionCode": "deleting_it_ends_it"
+        }
+      ],
+      "hint": "Two things are true at once, and neither one is all or nothing.",
+      "principle": "In 2021 the Supreme Court ruled for a student who posted an angry message on a weekend, away from school, after she did not make a team. The Court said schools have much less reason to police speech that happens off campus and outside school hours. Less is not none. Threats, harassment aimed at a person, and cheating still reach into school. But the ordinary rule is that your own time is your own.",
+      "keyPhrase": {
+        "quote": "Off campus and off hours is mostly not theirs.",
+        "gloss": "Less reach is not no reach."
+      },
+      "scenario": {
+        "setup": "Your kitchen on Saturday. The post is up and the phone will not stop.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "Take it down."
+          },
+          {
+            "label": "YOU",
+            "text": "It's Saturday and I'm not at school."
+          },
+          {
+            "label": "MOM",
+            "text": "Take it down anyway."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I still want to know which rule they'd use."
+          },
+          {
+            "label": "YES",
+            "text": "You find out what they are actually claiming before you agree it applies."
+          },
+          {
+            "label": "NO",
+            "text": "You assume they can do anything, and act like it."
+          }
+        ],
+        "note": "Threats and harassment are the exceptions. Off campus does not cover those."
+      }
+    },
+    {
+      "id": "juvenile.03.015",
+      "version": 1,
+      "q": "A staff member says she can read your messages because you sent them on the school Chromebook. What is true?",
+      "options": [
+        {
+          "id": "juvenile.03.015.a",
+          "text": "A school laptop and a school account belong to the school, so mostly she can.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.015.b",
+          "text": "She would need the same reason she needs to read your own phone.",
+          "isCorrect": false,
+          "explanation": "Your phone is yours and the Chromebook is not. They are not the same question.",
+          "misconceptionCode": "school_device_is_like_my_phone"
+        },
+        {
+          "id": "juvenile.03.015.c",
+          "text": "The same rule would cover your own phone on the school wifi.",
+          "isCorrect": false,
+          "explanation": "Using their wifi does not hand them your phone. The device is what changes it.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.03.015.d",
+          "text": "She has to warn you first before she reads anything you wrote.",
+          "isCorrect": false,
+          "explanation": "There is no warning rule. The handbook usually says it once, at the start of the year.",
+          "misconceptionCode": "they_have_to_tell_me_first"
+        }
+      ],
+      "hint": "Whose machine did you type it on?",
+      "principle": "A school Chromebook and a school email account belong to the school, the same way a locker does. Districts usually spell this out in the handbook: no privacy on district devices or district accounts. Your own phone is a different question and stays yours. The practical version is short. If you would not want it read, do not type it on their machine or send it from their account. It is not a hidden rule. It is a question of whose equipment it is.",
+      "keyPhrase": {
+        "quote": "Their laptop, their account, their rules.",
+        "gloss": "Your own phone is a different question."
+      },
+      "scenario": {
+        "setup": "The computer lab. Your school account is open on the screen.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I can see everything that goes through that account."
+          },
+          {
+            "label": "YOU",
+            "text": "Is that in the handbook?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It is."
+          },
+          {
+            "label": "YOU",
+            "text": "Then I'll keep the rest on my own phone."
+          },
+          {
+            "label": "YES",
+            "text": "You learn where the line is while nothing is happening, which is the cheap time to learn it."
+          },
+          {
+            "label": "NO",
+            "text": "You find out what was readable after somebody has read it."
+          }
+        ],
+        "note": "Assume anything on a school device can be read. That is the safe default, not a punishment."
+      }
+    },
+    {
+      "id": "juvenile.03.016",
+      "version": 1,
+      "q": "An assistant principal tells you to delete a post you made at home. What is worth doing before it is gone?",
+      "options": [
+        {
+          "id": "juvenile.03.016.a",
+          "text": "Screenshot it, so there is a copy of what it actually said.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.016.b",
+          "text": "Nothing. Once it is deleted the whole thing is over.",
+          "isCorrect": false,
+          "explanation": "Other people already have copies. Deleting takes away yours and leaves theirs alone.",
+          "misconceptionCode": "deleting_it_ends_it"
+        },
+        {
+          "id": "juvenile.03.016.c",
+          "text": "Post an explanation, so everybody knows your side of it.",
+          "isCorrect": false,
+          "explanation": "A second post is a second thing to answer for. It does not settle the first one.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.03.016.d",
+          "text": "Not much, since a post from home was never theirs to ask about.",
+          "isCorrect": false,
+          "explanation": "Mostly it is not theirs, and there are exceptions. Either way the copy is what you will want later.",
+          "misconceptionCode": "off_campus_ends_school_rules"
+        }
+      ],
+      "hint": "What disappears along with the post?",
+      "principle": "What you post from home, on your own time, is mostly outside what a school can act on. Mostly is not always, and that is a question for later. What matters right now is that deleting it does not undo it. Other people have screenshots and you will not. So take your own copy first. Then take it down if you are told to, ask which rule they say it breaks, and tell a parent that night.",
+      "keyPhrase": {
+        "quote": "I want a copy of it before it comes down.",
+        "gloss": "Deleting removes your copy, not theirs."
+      },
+      "scenario": {
+        "setup": "The school office, second hour. A laptop is turned toward you.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I need that taken down today."
+          },
+          {
+            "label": "YOU",
+            "text": "Can I screenshot it first?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Why would you need that?"
+          },
+          {
+            "label": "YOU",
+            "text": "So there's a copy of what it actually said."
+          },
+          {
+            "label": "YES",
+            "text": "What was really posted still exists, and it is not only in somebody's memory."
+          },
+          {
+            "label": "NO",
+            "text": "It is gone, and the only description left is whoever describes it next."
+          }
+        ],
+        "note": "Take it down if you are told to. The copy is the part worth asking about."
+      }
+    },
+    {
+      "id": "juvenile.03.017",
+      "version": 1,
+      "q": "You leave class for a protest walkout. What can the school do about it?",
+      "options": [
+        {
+          "id": "juvenile.03.017.a",
+          "text": "Treat it as an unexcused absence, the same as any other class you missed.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.017.b",
+          "text": "Nothing, since a protest is protected speech.",
+          "isCorrect": false,
+          "explanation": "The speech is protected. Being in class is a separate rule, and leaving it is still leaving it.",
+          "misconceptionCode": "free_speech_covers_everything"
+        },
+        {
+          "id": "juvenile.03.017.c",
+          "text": "Punish it harder than a normal skip, because of what you were protesting.",
+          "isCorrect": false,
+          "explanation": "The message is the one thing they cannot add punishment for. The absence is the part they can act on.",
+          "misconceptionCode": "school_can_ban_any_message"
+        },
+        {
+          "id": "juvenile.03.017.d",
+          "text": "Cancel the absence, since a protest is not the same as skipping.",
+          "isCorrect": false,
+          "explanation": "It counts as a missed class. The reason for missing it does not erase the missing.",
+          "misconceptionCode": "a_protest_excuses_the_absence"
+        }
+      ],
+      "hint": "Two separate things happened. Which one is the school's?",
+      "principle": "A walkout is two things at once. One is speech, and the school does not get to punish you for what you were walking out about. The other is that you were not in class, and that is an ordinary absence with ordinary consequences. So expect what any skipped class gets, and no more. If the punishment is heavier than the usual one, the difference is the part worth asking about, in writing, with a parent.",
+      "keyPhrase": {
+        "quote": "Missing class is the part they can act on.",
+        "gloss": "The absence counts. The message does not."
+      },
+      "scenario": {
+        "setup": "The school steps during fourth hour, with sixty other students.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Everybody out here is getting marked absent."
+          },
+          {
+            "label": "YOU",
+            "text": "Same as any other absence?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Same as any other."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. That's what I expected."
+          },
+          {
+            "label": "YES",
+            "text": "You know what you are paying for it, and you can check that the price does not change."
+          },
+          {
+            "label": "NO",
+            "text": "Anything they add on top of the absence goes unnoticed and unasked about."
+          }
+        ],
+        "note": "Expect the absence. Ask about anything beyond it, afterward, with a parent."
+      }
+    },
+    {
+      "id": "juvenile.03.018",
+      "version": 1,
+      "q": "A teacher says your shirt is a distraction and has to go. What does distraction have to mean here?",
+      "options": [
+        {
+          "id": "juvenile.03.018.a",
+          "text": "Real interference with school, not an adult disliking the message.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.018.b",
+          "text": "Whatever a teacher says it means on the day.",
+          "isCorrect": false,
+          "explanation": "Somebody being bothered is not the test. Real interference with school is.",
+          "misconceptionCode": "disruption_means_upset"
+        },
+        {
+          "id": "juvenile.03.018.c",
+          "text": "Anything the dress code lists, and nothing beyond that.",
+          "isCorrect": false,
+          "explanation": "A dress code is real, and it still cannot be used to reach a message the school dislikes.",
+          "misconceptionCode": "the_handbook_is_the_law"
+        },
+        {
+          "id": "juvenile.03.018.d",
+          "text": "The principal's call, since only a principal enforces it.",
+          "isCorrect": false,
+          "explanation": "Any staff member enforces a dress code. Who says it is not what makes it right or wrong.",
+          "misconceptionCode": "one_person_decides_it_all"
+        }
+      ],
+      "hint": "Is it the shirt, or is it what the shirt says?",
+      "principle": "Schools can have a dress code, and most of it has nothing to do with speech. The question is what the word distraction is doing. If it means real interference with school, it is the actual test. If it means an adult does not like the message, it is not, and that is the version courts have thrown out. You are not going to settle that in a hallway. Ask which line of the dress code it breaks, write down the answer, and take it home.",
+      "keyPhrase": {
+        "quote": "Which part of the dress code is that?",
+        "gloss": "Ask for the rule, not the opinion."
+      },
+      "scenario": {
+        "setup": "The hallway between second and third hour.",
+        "lines": [
+          {
+            "label": "TEACHER",
+            "text": "That shirt is a distraction. Turn it inside out."
+          },
+          {
+            "label": "YOU",
+            "text": "Which part of the dress code is it?"
+          },
+          {
+            "label": "TEACHER",
+            "text": "We can look it up later."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay, I'll turn it around. I'd still like to know."
+          },
+          {
+            "label": "YES",
+            "text": "Somebody has to find the rule, and now there is a record that you asked."
+          },
+          {
+            "label": "NO",
+            "text": "The word does the work, and nobody ever has to point at a rule."
+          }
+        ],
+        "note": "Turn it inside out if you are told to. The rule question is for the office, not the hallway."
+      }
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "chapterId": "court.trials.the-judge",
+  "districtId": "court",
+  "name": "The Judge",
+  "safetyNote": "Nothing here is legal advice, and nothing here tells you what to do. It tells you who does what in a courtroom. Six of these questions say \"in Michigan\" because those rules are Michigan's own choice and other states do it differently. The rest are the same everywhere in the country.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.01.001",
+      "version": 2,
+      "q": "A jury in Michigan just found your uncle guilty. Who decides how long your uncle goes to jail?",
+      "options": [
+        {
+          "id": "court.01.001.a",
+          "text": "The judge.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.001.b",
+          "text": "The jury.",
+          "isCorrect": false,
+          "explanation": "The jury's job ended when it decided whether the person on trial did it. Picking the punishment is a separate job at a separate hearing.",
+          "misconceptionCode": "jury_sets_the_sentence"
+        },
+        {
+          "id": "court.01.001.c",
+          "text": "The prosecutor.",
+          "isCorrect": false,
+          "explanation": "The prosecutor can ask for a sentence. Asking for one and deciding it are two different things.",
+          "misconceptionCode": "prosecutor_sets_the_sentence"
+        },
+        {
+          "id": "court.01.001.d",
+          "text": "The two lawyers together.",
+          "isCorrect": false,
+          "explanation": "The two sides can agree on what to ask for. The judge still decides what the sentence actually is.",
+          "misconceptionCode": "sentence_is_negotiated_by_lawyers"
+        }
+      ],
+      "hint": "The jury is done. Somebody else does the next part.",
+      "principle": "In Michigan the judge picks the sentence. The jury does not. Six states let a jury do it, and Texas is one. Michigan is not.",
+      "keyPhrase": {
+        "quote": "The jury says whether. The judge says how long.",
+        "gloss": "Two jobs, two people."
+      },
+      "scenario": {
+        "setup": "Your neighbor's trial finished this morning. The jury said guilty. His family is in the hallway.",
+        "lines": [
+          {
+            "label": "NEIGHBOR",
+            "text": "So that's it? It's over?"
+          },
+          {
+            "label": "YOU",
+            "text": "No. The judge does the sentence at a separate hearing."
+          },
+          {
+            "label": "YES",
+            "text": "The family is in the room on the day it actually gets decided."
+          },
+          {
+            "label": "NO",
+            "text": "Everybody goes home thinking it is finished, and nobody turns up."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.002",
+      "version": 2,
+      "q": "You are on a jury and the room cannot agree on what the law means. What are jurors supposed to do?",
+      "options": [
+        {
+          "id": "court.01.002.a",
+          "text": "Send the judge a written question.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.002.b",
+          "text": "Go with whichever lawyer explained it better.",
+          "isCorrect": false,
+          "explanation": "Lawyers argue. What a lawyer says about the law is an argument, not the rule the jury has to follow.",
+          "misconceptionCode": "lawyers_instruct_the_jury"
+        },
+        {
+          "id": "court.01.002.c",
+          "text": "Vote on what the room thinks it means.",
+          "isCorrect": false,
+          "explanation": "A jury applies the law to the facts. Deciding what the law means is not the jury's job.",
+          "misconceptionCode": "jury_interprets_the_law"
+        },
+        {
+          "id": "court.01.002.d",
+          "text": "Ask the bailiff to explain it.",
+          "isCorrect": false,
+          "explanation": "A bailiff can carry the jury's note to the judge. Explaining the law is not a bailiff's job.",
+          "misconceptionCode": "bailiff_explains_the_law"
+        }
+      ],
+      "hint": "Only one person in the building is allowed to answer that.",
+      "principle": "The judge hands the jury written instructions. Those explain the law. Jurors decide what happened. The judge decides what the law is. A stuck jury sends the judge a note.",
+      "keyPhrase": {
+        "quote": "Jurors decide facts, not law.",
+        "gloss": "A stuck jury asks the judge, in writing."
+      },
+      "scenario": {
+        "setup": "Your aunt is on a jury and the room cannot agree what the law means.",
+        "lines": [
+          {
+            "label": "AUNT",
+            "text": "Half of them think it means one thing, half the other."
+          },
+          {
+            "label": "YOU",
+            "text": "Can't you just ask the judge?"
+          },
+          {
+            "label": "YES",
+            "text": "A written question goes out and the same answer comes back to everybody."
+          },
+          {
+            "label": "NO",
+            "text": "The room settles it themselves and the verdict rests on a guess about the law."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.003",
+      "version": 2,
+      "q": "You are watching a case from the seats and there is no jury in the room. What is a trial like that called?",
+      "options": [
+        {
+          "id": "court.01.003.a",
+          "text": "A bench trial.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.003.b",
+          "text": "A hearing, not a trial.",
+          "isCorrect": false,
+          "explanation": "A trial without a jury is a real trial with a real verdict. No jury is coming.",
+          "misconceptionCode": "no_jury_no_trial"
+        },
+        {
+          "id": "court.01.003.c",
+          "text": "A preliminary trial.",
+          "isCorrect": false,
+          "explanation": "A trial with no jury is the real trial, not a practice round before one.",
+          "misconceptionCode": "real_trials_are_elsewhere"
+        },
+        {
+          "id": "court.01.003.d",
+          "text": "A closed trial.",
+          "isCorrect": false,
+          "explanation": "A trial with no jury is still open to the public. No jury does not mean closed doors.",
+          "misconceptionCode": "no_jury_means_closed"
+        }
+      ],
+      "hint": "The judge is sitting on something called the bench.",
+      "principle": "A trial with no jury is called a bench trial. The judge does both jobs. The judge decides what happened, and what the law is. Most cases never reach a trial at all.",
+      "keyPhrase": {
+        "quote": "No jury means the judge does both jobs.",
+        "gloss": "It is called a bench trial."
+      },
+      "scenario": {
+        "setup": "Back row of a courtroom with your mom. There is no jury.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Where's the jury? I thought there'd be twelve people."
+          },
+          {
+            "label": "MOM",
+            "text": "There isn't one. The man on trial picked a bench trial, so the judge decides it."
+          },
+          {
+            "label": "YES",
+            "text": "You stay and follow it through to the verdict."
+          },
+          {
+            "label": "NO",
+            "text": "You go looking for the real trial and miss the end of this one."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.005",
+      "version": 2,
+      "q": "Your cousin has a hearing next week and wants to explain things to the judge before then. When can the judge listen?",
+      "options": [
+        {
+          "id": "court.01.005.a",
+          "text": "In court, with both sides there.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.005.b",
+          "text": "Any time, in the judge's office.",
+          "isCorrect": false,
+          "explanation": "A private word with the judge about a case is exactly what the rule does not allow.",
+          "misconceptionCode": "private_word_with_the_judge"
+        },
+        {
+          "id": "court.01.005.c",
+          "text": "Privately, through your cousin's lawyer.",
+          "isCorrect": false,
+          "explanation": "Going through a lawyer does not make a one-sided conversation allowed. The rule is about who is present, not who is speaking.",
+          "misconceptionCode": "lawyer_has_private_access"
+        },
+        {
+          "id": "court.01.005.d",
+          "text": "After the case is over.",
+          "isCorrect": false,
+          "explanation": "The judge does listen. It just has to happen in the open, with both sides there.",
+          "misconceptionCode": "judge_cannot_hear_you_at_all"
+        }
+      ],
+      "hint": "The rule is not about when. It is about who else is there.",
+      "principle": "A judge cannot hear one side alone. It is called ex parte, and it is not allowed. The rule is there so nothing gets decided in secret. You do get heard. It happens in the courtroom.",
+      "keyPhrase": {
+        "quote": "Both sides, or neither.",
+        "gloss": "A judge cannot listen to one person alone."
+      },
+      "scenario": {
+        "setup": "A hearing you are watching. Somebody in the gallery stands up to speak.",
+        "lines": [
+          {
+            "label": "JUDGE",
+            "text": "Anything you want me to hear has to be said in here, with both sides present."
+          },
+          {
+            "label": "YOU",
+            "text": "So he has to wait?"
+          },
+          {
+            "label": "YES",
+            "text": "It gets said in the hearing, on the record, where it counts."
+          },
+          {
+            "label": "NO",
+            "text": "He keeps trying to catch the judge outside and it never reaches anybody."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.006",
+      "version": 2,
+      "q": "On the first day of your trial, you realize the judge knows your family from church. What is the judge supposed to do?",
+      "options": [
+        {
+          "id": "court.01.006.a",
+          "text": "Tell both sides.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.006.b",
+          "text": "Step aside without saying why.",
+          "isCorrect": false,
+          "explanation": "Quietly stepping off hides the reason from the people who needed to hear it.",
+          "misconceptionCode": "quiet_recusal_is_enough"
+        },
+        {
+          "id": "court.01.006.c",
+          "text": "Nothing, since nothing improper happened.",
+          "isCorrect": false,
+          "explanation": "The point is not whether anything went wrong. It is that both sides get to know and can say whether it is a worry.",
+          "misconceptionCode": "no_harm_means_no_duty"
+        },
+        {
+          "id": "court.01.006.d",
+          "text": "Ask your family to stay out of the courtroom.",
+          "isCorrect": false,
+          "explanation": "The connection is what matters, not who is sitting in the seats.",
+          "misconceptionCode": "keeping_family_away_solves_it"
+        }
+      ],
+      "hint": "The fix for a judge knowing somebody is not secrecy.",
+      "principle": "A judge who knows somebody in a case has to say so out loud. Then both sides can object. Sometimes the judge steps aside. Sometimes both sides are fine with it. Either way it happens in the open.",
+      "keyPhrase": {
+        "quote": "A judge says it out loud.",
+        "gloss": "Connections get disclosed, not hidden."
+      },
+      "scenario": {
+        "setup": "A hearing that has not started yet.",
+        "lines": [
+          {
+            "label": "JUDGE",
+            "text": "For the record, I know this family from church. Either side may object."
+          },
+          {
+            "label": "LAWYER",
+            "text": "No objection."
+          },
+          {
+            "label": "YES",
+            "text": "Both sides heard it at the start and the hearing stands."
+          },
+          {
+            "label": "NO",
+            "text": "It surfaces months later and the whole hearing gets challenged."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.007",
+      "version": 2,
+      "q": "Your class is watching a trial on a school trip. Which of these is the judge's job?",
+      "options": [
+        {
+          "id": "court.01.007.a",
+          "text": "Making sure the rules get followed.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.007.b",
+          "text": "Finding out what really happened.",
+          "isCorrect": false,
+          "explanation": "A judge does not investigate. Each side builds and brings its own case.",
+          "misconceptionCode": "judge_investigates"
+        },
+        {
+          "id": "court.01.007.c",
+          "text": "Making sure guilty people get convicted.",
+          "isCorrect": false,
+          "explanation": "That would make the judge a second prosecutor, which is not what the job is.",
+          "misconceptionCode": "judge_serves_the_state"
+        },
+        {
+          "id": "court.01.007.d",
+          "text": "Making sure the prosecutor is fair to the person on trial.",
+          "isCorrect": false,
+          "explanation": "That would make the judge the defense lawyer. The person on trial already has one.",
+          "misconceptionCode": "judge_serves_the_defendant"
+        }
+      ],
+      "hint": "Everybody else in the room has a side. What is left?",
+      "principle": "A judge runs the process and applies the law. Not on your side. Not on the state's side. Each side builds its own case. One person makes sure it is done by the rules.",
+      "keyPhrase": {
+        "quote": "The judge runs the rules, not a side.",
+        "gloss": "Everybody else in the room has one."
+      },
+      "scenario": {
+        "setup": "School trip. The class is watching a hearing.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "The judge hasn't asked one question about what actually happened."
+          },
+          {
+            "label": "TEACHER",
+            "text": "That's not the judge's job. Both lawyers do that part."
+          }
+        ],
+        "note": "The judge runs the rules. The arguing is somebody else's job."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

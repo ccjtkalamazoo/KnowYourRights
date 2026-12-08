@@ -1,0 +1,223 @@
+{
+  "chapterId": "young.juvenile-court.held-after-a-pickup",
+  "districtId": "young",
+  "name": "Held after a pickup",
+  "safetyNote": "The law changes when you turn 18. That does not mean it leaves you alone until then. Do what an officer tells you to do, the same as an adult would, and sort the rest out later. Being under 18 does not get you out of anything. What it changes is the process: who has to be called, which court hears it, and what happens after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.04.024",
+      "version": 1,
+      "q": "A 15-year-old is taken into custody and her mother comes to the station. What does Michigan law say usually happens next?",
+      "options": [
+        {
+          "id": "juvenile.04.024.a",
+          "text": "Her mother signs a promise to bring her to court, and she goes home.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.024.b",
+          "text": "She stays until a judge sees her, whoever shows up for her.",
+          "isCorrect": false,
+          "explanation": "Being held until a hearing is the exception, not the rule. Release is the default.",
+          "misconceptionCode": "custody_lasts_until_court"
+        },
+        {
+          "id": "juvenile.04.024.c",
+          "text": "Her mother decides whether she is released or held.",
+          "isCorrect": false,
+          "explanation": "A parent signs and takes her home. The decision to hold is not the parent's to make.",
+          "misconceptionCode": "parent_decides_release"
+        },
+        {
+          "id": "juvenile.04.024.d",
+          "text": "She goes home only once she answers questions.",
+          "isCorrect": false,
+          "explanation": "Release is not a trade for talking. Anybody who describes it that way is describing something the law does not say.",
+          "misconceptionCode": "release_is_a_trade"
+        }
+      ],
+      "hint": "Somebody signs something. Who, and what does it promise?",
+      "principle": "The default in Michigan is release. Unless the situation is one where the law says a juvenile has to be detained, the officer is supposed to accept a written promise from a parent or guardian to bring the child to court at a fixed time, and then release the child to them. That is the ordinary outcome, not a favour anybody did you. It is not a reward for cooperating and it is not the parent's call. Going home was already the plan.",
+      "keyPhrase": {
+        "quote": "The promise is a signature, not a deal.",
+        "gloss": "Going home is the default, not a prize."
+      },
+      "scenario": {
+        "setup": "A station lobby near eleven at night, a clipboard on the counter.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "I need your mom to sign this."
+          },
+          {
+            "label": "MOM",
+            "text": "What is it?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "A promise to bring her to court on the date."
+          },
+          {
+            "label": "YOU",
+            "text": "And then we go home?"
+          },
+          {
+            "label": "YES",
+            "text": "You are not tempted to talk your way out of a room you were leaving anyway."
+          },
+          {
+            "label": "NO",
+            "text": "Somebody hints that cooperating speeds this up, and it sounds true."
+          }
+        ],
+        "note": "Getting home safe comes first. A parent signing a form is not you agreeing to anything."
+      }
+    },
+    {
+      "id": "juvenile.04.025",
+      "version": 1,
+      "q": "Police cannot reach anybody at a 14-year-old's home after taking him in. How does that change things for him?",
+      "options": [
+        {
+          "id": "juvenile.04.025.a",
+          "text": "He is more likely to be held, since there is nobody to release him to.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.025.b",
+          "text": "It changes nothing about whether he is held.",
+          "isCorrect": false,
+          "explanation": "Who can come for you is one of the things that decides it. It changes a lot.",
+          "misconceptionCode": "no_parent_no_effect"
+        },
+        {
+          "id": "juvenile.04.025.c",
+          "text": "He has to be released on his own once enough hours pass.",
+          "isCorrect": false,
+          "explanation": "There is no clock that opens the door by itself for somebody his age.",
+          "misconceptionCode": "time_forces_release"
+        },
+        {
+          "id": "juvenile.04.025.d",
+          "text": "He is handed over to whichever adult relative turns up.",
+          "isCorrect": false,
+          "explanation": "It is not any adult. It is a parent, guardian or custodian.",
+          "misconceptionCode": "any_adult_can_collect"
+        }
+      ],
+      "hint": "If the ordinary way home is an adult, what happens when there is not one?",
+      "principle": "Michigan's rules allow a juvenile to be detained before a hearing when no parent, guardian or custodian can be located, or when one refuses to take custody. That is a hard thing to read and it is worth reading anyway. The usual way home is an adult who comes and signs. When there is no such adult, the fallback is waiting until the court can hold a hearing. It is not extra punishment for what you are accused of. It is the system having nowhere else to put you.",
+      "keyPhrase": {
+        "quote": "The way home is usually an adult.",
+        "gloss": "When there is not one, waiting is the fallback."
+      },
+      "scenario": {
+        "setup": "A station desk, a phone ringing out for the third time.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Is there another number?"
+          },
+          {
+            "label": "YOU",
+            "text": "My aunt might pick up."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Anybody with legal custody?"
+          },
+          {
+            "label": "YOU",
+            "text": "My mom works nights. Try again after six."
+          },
+          {
+            "label": "YES",
+            "text": "There is a real chance of going home instead of waiting it out."
+          },
+          {
+            "label": "NO",
+            "text": "The night gets much longer for a reason that has nothing to do with what you are accused of."
+          }
+        ],
+        "note": "Know one phone number by heart. Not saved in your phone. In your head."
+      }
+    },
+    {
+      "id": "juvenile.04.026",
+      "version": 1,
+      "q": "A 13-year-old is waiting at a police station for a parent to arrive. What does the law say about where he waits?",
+      "options": [
+        {
+          "id": "juvenile.04.026.a",
+          "text": "Apart from any adults being held, with no contact between them.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.026.b",
+          "text": "In the same holding area, as long as it is not for long.",
+          "isCorrect": false,
+          "explanation": "A short wait is not an exception. The separation is the rule the whole time.",
+          "misconceptionCode": "short_stays_dont_count"
+        },
+        {
+          "id": "juvenile.04.026.c",
+          "text": "Anywhere in the building, since nobody has charged him yet.",
+          "isCorrect": false,
+          "explanation": "This protection does not wait on a charge. It applies while he is there.",
+          "misconceptionCode": "no_charge_no_rules"
+        },
+        {
+          "id": "juvenile.04.026.d",
+          "text": "At home, because a minor cannot be held at a station at all.",
+          "isCorrect": false,
+          "explanation": "A minor can be held somewhere. Where, and next to whom, is what the law controls.",
+          "misconceptionCode": "minors_are_never_held"
+        }
+      ],
+      "hint": "There is a rule about who else is in the room.",
+      "principle": "Michigan law says a child under 18 waiting for a parent to arrive cannot be held in a jail or other detention facility unless the child is kept away from adults being held, with no talking, no seeing and no contact. It is one of the older protections in juvenile law and the reason for it is obvious. It does not mean a minor is never held anywhere. It means a minor is not put in with adults.",
+      "keyPhrase": {
+        "quote": "Not in with the adults.",
+        "gloss": "Separated by law, not by somebody's kindness."
+      },
+      "scenario": {
+        "setup": "A back hallway with a bench, waiting on somebody to answer a phone.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "How long do I sit here?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "Until somebody comes for you."
+          },
+          {
+            "label": "YOU",
+            "text": "Back there with everybody else?"
+          },
+          {
+            "label": "OFFICER",
+            "text": "No. You wait here."
+          },
+          {
+            "label": "YES",
+            "text": "The wait is less frightening, because you know what is supposed to happen."
+          },
+          {
+            "label": "NO",
+            "text": "Every sound from the next room sounds like where you are headed."
+          }
+        ],
+        "note": "Sitting quietly and waiting is not the same as answering questions. You can do one without the other."
+      }
+    }
+  ]
+}

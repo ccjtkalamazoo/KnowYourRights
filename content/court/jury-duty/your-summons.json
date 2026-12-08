@@ -1,0 +1,311 @@
+{
+  "chapterId": "court.jury-duty.your-summons",
+  "districtId": "court",
+  "name": "Your summons",
+  "safetyNote": "Only adults 18 and older serve on juries. Real jury letters come from a court in the mail. A call or text that demands money for missed jury duty is a scam.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.03.008",
+      "version": 1,
+      "q": "You are 19, and a jury summons arrives with your name on it. What is a jury summons?",
+      "options": [
+        {
+          "id": "court.03.008.a",
+          "text": "An official court order to show up.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.008.b",
+          "text": "An invitation you can ignore if busy.",
+          "isCorrect": false,
+          "explanation": "A summons is not optional. Being busy is a reason to ask for a new date, not to ignore it.",
+          "misconceptionCode": "summons_is_optional"
+        },
+        {
+          "id": "court.03.008.c",
+          "text": "A notice that you are being sued.",
+          "isCorrect": false,
+          "explanation": "A jury summons calls you to help decide a case, not to be part of one.",
+          "misconceptionCode": "summons_means_sued"
+        },
+        {
+          "id": "court.03.008.d",
+          "text": "A bill for court fees you owe.",
+          "isCorrect": false,
+          "explanation": "Jurors do not pay the court. The court pays jurors a small amount.",
+          "misconceptionCode": "summons_is_a_bill"
+        }
+      ],
+      "hint": "Courts can punish people who ignore one.",
+      "principle": "A jury summons is an official court order. Kalamazoo County says anyone who gets one must follow it. Being busy does not cancel it, but people can ask to move the date.",
+      "keyPhrase": {
+        "quote": "A jury summons is a court order, not an invitation.",
+        "gloss": "Being busy does not cancel a summons, but the date can be moved."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.009",
+      "version": 1,
+      "q": "In Michigan, your cousin got a jury summons, threw it away, and never went. What can the court do?",
+      "options": [
+        {
+          "id": "court.03.009.a",
+          "text": "Fine your cousin or send your cousin to jail.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.009.b",
+          "text": "Nothing, since jury service is voluntary.",
+          "isCorrect": false,
+          "explanation": "Jury service is required. Skipping it without an excuse breaks a court order.",
+          "misconceptionCode": "summons_is_optional"
+        },
+        {
+          "id": "court.03.009.c",
+          "text": "Charge your cousin with a felony.",
+          "isCorrect": false,
+          "explanation": "Skipping jury duty is handled as contempt of court, not as a felony charge.",
+          "misconceptionCode": "skipping_jury_is_felony"
+        },
+        {
+          "id": "court.03.009.d",
+          "text": "Take away your cousin's right to vote.",
+          "isCorrect": false,
+          "explanation": "Missing jury duty has nothing to do with voting rights.",
+          "misconceptionCode": "skipping_jury_costs_vote"
+        }
+      ],
+      "hint": "The court has its own power to punish this.",
+      "principle": "Michigan law lists missing jury service without being excused as contempt of court. The court can fine a person, jail a person, or both. A phone call demanding payment for missed jury duty is a scam, not the court.",
+      "keyPhrase": {
+        "quote": "Ignoring a jury summons is contempt of court.",
+        "gloss": "The court can fine a person, jail a person, or both."
+      },
+      "setting": "home",
+      "questionType": "afterward"
+    },
+    {
+      "id": "court.03.011",
+      "version": 1,
+      "q": "You got a jury summons, but the reporting date on it lands on a family trip planned months ago. What does the court expect you to do?",
+      "options": [
+        {
+          "id": "court.03.011.a",
+          "text": "Contact the jury office before your reporting date to ask for a new one.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.011.b",
+          "text": "Skip your reporting date and explain after the trip.",
+          "isCorrect": false,
+          "explanation": "Courts expect people to appear unless an excuse or new date was approved first.",
+          "misconceptionCode": "excuse_after_the_fact"
+        },
+        {
+          "id": "court.03.011.c",
+          "text": "Do nothing, since a planned trip excuses you on its own.",
+          "isCorrect": false,
+          "explanation": "No plan excuses anyone automatically. The request has to go to the court.",
+          "misconceptionCode": "plans_excuse_automatically"
+        },
+        {
+          "id": "court.03.011.d",
+          "text": "Wait for the court to call you with a new reporting date.",
+          "isCorrect": false,
+          "explanation": "The court does not know about the trip. Asking for a new date is the juror's job.",
+          "misconceptionCode": "court_will_reach_out"
+        }
+      ],
+      "hint": "Jury offices reschedule reporting dates all the time.",
+      "principle": "Courts let people move a jury reporting date, but the request comes first. Kalamazoo County lets people reschedule online the first time; after that, a call to the jury office decides it. Allegan County says a person must appear unless an excuse was approved. Rules differ by county.",
+      "keyPhrase": {
+        "quote": "Ask for a new reporting date before the one on your summons.",
+        "gloss": "Courts move dates when asked ahead of time. Rules differ by county."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.012",
+      "version": 1,
+      "q": "Your grandma just turned 71. What changes about jury duty for people over 70 in Michigan?",
+      "options": [
+        {
+          "id": "court.03.012.a",
+          "text": "A person can ask to skip it, and the court must agree.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.012.b",
+          "text": "A person can no longer serve on a jury at all.",
+          "isCorrect": false,
+          "explanation": "Age never disqualifies anyone. People over 70 can still choose to serve.",
+          "misconceptionCode": "seniors_barred_from_juries"
+        },
+        {
+          "id": "court.03.012.c",
+          "text": "Jury pay goes up for older jurors.",
+          "isCorrect": false,
+          "explanation": "Juror pay is the same at every age. The change is that people over 70 can ask to be excused.",
+          "misconceptionCode": "age_raises_juror_pay"
+        },
+        {
+          "id": "court.03.012.d",
+          "text": "A person can skip it only with a doctor's note.",
+          "isCorrect": false,
+          "explanation": "The age exemption needs no note. Asking is enough.",
+          "misconceptionCode": "excuse_needs_doctor_note"
+        }
+      ],
+      "hint": "Kalamazoo County still lets people over 70 serve.",
+      "principle": "A Michigan resident over 70 can ask to be exempt from jury service, and the court must say yes. The choice belongs to the person. Kalamazoo County lets people over 70 serve by choice.",
+      "keyPhrase": {
+        "quote": "Over 70? Serving is a choice.",
+        "gloss": "The court must agree when a person over 70 asks. Serving is still allowed."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.013",
+      "version": 1,
+      "q": "In Michigan, your mom owns a small bakery and gets a jury summons during a busy month. What does owning a business change about your mom's jury duty?",
+      "options": [
+        {
+          "id": "court.03.013.a",
+          "text": "Nothing, since no job excuses anyone from serving.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.013.b",
+          "text": "Business owners are always excused.",
+          "isCorrect": false,
+          "explanation": "Michigan has no exemption for business owners.",
+          "misconceptionCode": "owners_are_exempt"
+        },
+        {
+          "id": "court.03.013.c",
+          "text": "Owners with fewer than 10 workers are excused.",
+          "isCorrect": false,
+          "explanation": "Business size does not matter. No job category is excused in Michigan courts.",
+          "misconceptionCode": "small_business_exempt"
+        },
+        {
+          "id": "court.03.013.d",
+          "text": "Full-time workers like your mom are excused.",
+          "isCorrect": false,
+          "explanation": "Working full-time does not excuse anyone. A person with a hard month can ask for a new date.",
+          "misconceptionCode": "full_time_workers_exempt"
+        }
+      ],
+      "hint": "Almost every adult has a job, and courts still need jurors.",
+      "principle": "Michigan's exemptions are narrow: people over 70, nursing mothers, active-duty service members and some military spouses, and people in the state's address confidentiality program. No job is on that list. Federal court is different and exempts police officers, firefighters, and elected officials.",
+      "keyPhrase": {
+        "quote": "A job is not an exemption.",
+        "gloss": "No job is on Michigan's exemption list, but the date can be moved."
+      },
+      "setting": "work",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.014",
+      "version": 1,
+      "q": "Your cousin is on active duty in the Army and gets a jury summons. What does Michigan law say about that summons?",
+      "options": [
+        {
+          "id": "court.03.014.a",
+          "text": "Your cousin can ask to be excused by sending a copy of the orders.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.014.b",
+          "text": "Your cousin has no way out and must come home to serve.",
+          "isCorrect": false,
+          "explanation": "There is a way out. Active-duty service members can claim an exemption, though serving is still allowed.",
+          "misconceptionCode": "military_must_serve"
+        },
+        {
+          "id": "court.03.014.c",
+          "text": "Your cousin is skipped automatically without asking.",
+          "isCorrect": false,
+          "explanation": "The exemption is not automatic. The service member has to ask and send the orders.",
+          "misconceptionCode": "military_auto_exempt"
+        },
+        {
+          "id": "court.03.014.d",
+          "text": "Your cousin's commander has to cancel it with the court.",
+          "isCorrect": false,
+          "explanation": "The request comes from the service member, with a copy of the orders.",
+          "misconceptionCode": "commander_handles_summons"
+        }
+      ],
+      "hint": "The law treats active duty differently from other jobs.",
+      "principle": "A service member on active duty can claim an exemption from Michigan jury service. The court must grant it once the person asks and sends a copy of the orders. Kalamazoo County takes the orders through its online juror portal, by fax, or by email.",
+      "keyPhrase": {
+        "quote": "Active duty plus a copy of the orders means exempt.",
+        "gloss": "The exemption is not automatic. Serving is still allowed."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.015",
+      "version": 1,
+      "q": "The court agrees to postpone your jury service. What does postponed mean for you?",
+      "options": [
+        {
+          "id": "court.03.015.a",
+          "text": "You still serve, just on a later date.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.015.b",
+          "text": "You are done with jury service for good.",
+          "isCorrect": false,
+          "explanation": "A postponement moves the date. It does not cancel the service.",
+          "misconceptionCode": "postponed_means_excused"
+        },
+        {
+          "id": "court.03.015.c",
+          "text": "You are off the jury list for five years.",
+          "isCorrect": false,
+          "explanation": "A postponement is a new date, not years off the list.",
+          "misconceptionCode": "postponed_means_long_break"
+        },
+        {
+          "id": "court.03.015.d",
+          "text": "You pay a fee to get the new date.",
+          "isCorrect": false,
+          "explanation": "Moving a jury date does not cost anything.",
+          "misconceptionCode": "rescheduling_costs_money"
+        }
+      ],
+      "hint": "A postponement and an excuse are two different things.",
+      "principle": "A postponement moves jury service to a later date. Kalamazoo County lets people move service to a time after returning to town. College students are not exempt, but Kalamazoo County lets students move service to a school break.",
+      "keyPhrase": {
+        "quote": "Postponed means later, not never.",
+        "gloss": "A postponement moves the date. It does not cancel the service."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    }
+  ]
+}

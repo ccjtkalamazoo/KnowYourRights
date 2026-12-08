@@ -1,0 +1,269 @@
+{
+  "districtId": "chances",
+  "name": "SECOND CHANCES",
+  "blurb": "Diversion, clearing a record, and life and rights after a conviction.",
+  "color": "#e6cf7a",
+  "order": "any",
+  "live": false,
+  "covers": [
+    "Diversion",
+    "Treatment Courts",
+    "Youthful Trainee",
+    "Expungement",
+    "Life With a Record",
+    "Housing and Jobs",
+    "License Suspension",
+    "Restoring Rights",
+    "Voting With a Record",
+    "Wrongful Convictions"
+  ],
+  "chapters": [
+    {
+      "id": "chances.diversion",
+      "name": "DIVERSION",
+      "micro": [
+        {
+          "id": "chances.diversion.what-diversion-is",
+          "name": "What diversion is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.diversion.who-can-get-it",
+          "name": "Who can get it",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.diversion.finishing-the-program",
+          "name": "Finishing the program",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.treatment-courts",
+      "name": "TREATMENT COURTS",
+      "micro": [
+        {
+          "id": "chances.treatment-courts.drug-court",
+          "name": "Drug court",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.treatment-courts.mental-health-court",
+          "name": "Mental health court",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.treatment-courts.veterans-court",
+          "name": "Veterans court",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.youthful-trainee",
+      "name": "YOUTHFUL TRAINEE",
+      "micro": [
+        {
+          "id": "chances.youthful-trainee.who-qualifies-ages-18-to-26",
+          "name": "Who qualifies (ages 18 to 26)",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.youthful-trainee.what-it-does-for-your-record",
+          "name": "What it does for your record",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.youthful-trainee.how-you-can-lose-it",
+          "name": "How you can lose it",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.expungement",
+      "name": "EXPUNGEMENT",
+      "micro": [
+        {
+          "id": "chances.expungement.automatic-expungement-clean-slate",
+          "name": "Automatic expungement (Clean Slate)",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.expungement.applying-to-expunge",
+          "name": "Applying to expunge",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.expungement.who-can-still-see-it",
+          "name": "Who can still see it",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.expungement.old-marijuana-convictions",
+          "name": "Old marijuana convictions",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.life-with-a-record",
+      "name": "LIFE WITH A RECORD",
+      "micro": [
+        {
+          "id": "chances.life-with-a-record.background-checks",
+          "name": "Background checks",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.life-with-a-record.talking-about-your-record",
+          "name": "Talking about your record",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.life-with-a-record.job-applications",
+          "name": "Job applications",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.housing-and-jobs",
+      "name": "HOUSING AND JOBS",
+      "micro": [
+        {
+          "id": "chances.housing-and-jobs.renting-with-a-record",
+          "name": "Renting with a record",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.housing-and-jobs.work-licenses",
+          "name": "Work licenses",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.housing-and-jobs.getting-turned-down",
+          "name": "Getting turned down",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.license-suspension",
+      "name": "LICENSE SUSPENSION",
+      "micro": [
+        {
+          "id": "chances.license-suspension.why-licenses-get-suspended-now",
+          "name": "Why licenses get suspended now",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.license-suspension.getting-your-license-back",
+          "name": "Getting your license back",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.license-suspension.child-support-and-your-license",
+          "name": "Child support and your license",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.restoring-rights",
+      "name": "RESTORING RIGHTS",
+      "micro": [
+        {
+          "id": "chances.restoring-rights.guns-after-a-felony",
+          "name": "Guns after a felony",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.restoring-rights.jury-service-after-a-felony",
+          "name": "Jury service after a felony",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.restoring-rights.running-for-office",
+          "name": "Running for office",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.voting-with-a-record",
+      "name": "VOTING WITH A RECORD",
+      "micro": [
+        {
+          "id": "chances.voting-with-a-record.who-can-vote",
+          "name": "Who can vote",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.voting-with-a-record.voting-from-jail",
+          "name": "Voting from jail",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.voting-with-a-record.registering-after-release",
+          "name": "Registering after release",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "chances.wrongful-convictions",
+      "name": "WRONGFUL CONVICTIONS",
+      "micro": [
+        {
+          "id": "chances.wrongful-convictions.how-it-happens",
+          "name": "How it happens",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.wrongful-convictions.getting-a-case-looked-at-again",
+          "name": "Getting a case looked at again",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "chances.wrongful-convictions.money-for-the-wrongly-convicted",
+          "name": "Money for the wrongly convicted",
+          "file": null,
+          "live": false
+        }
+      ],
+      "care": true
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "chapterId": "young.school-rights.when-police-get-involved",
+  "districtId": "young",
+  "name": "When police get involved",
+  "safetyNote": "Never try to stop a search yourself. Do not grab your bag back, block a door, or run. That turns a school problem into a much bigger one, and it can add a charge that had nothing to do with what they were looking for. Say you do not agree, let it happen, and tell a parent right after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.02.009",
+      "version": 2,
+      "q": "An officer at school asks a staff member to search your bag for him. Why does that matter?",
+      "options": [
+        {
+          "id": "juvenile.02.009.a",
+          "text": "It can raise the bar to the one police work from, instead of the school one.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.009.b",
+          "text": "It makes no difference, because he is at school and not out on the street.",
+          "isCorrect": false,
+          "explanation": "The same officer has the same job in both places. Being inside a school does not make it a smaller thing.",
+          "misconceptionCode": "sro_is_off_the_record"
+        },
+        {
+          "id": "juvenile.02.009.c",
+          "text": "It means a warrant is needed now, because police are the ones asking.",
+          "isCorrect": false,
+          "explanation": "It does not go straight to a warrant. What can change is the level of reason needed, not the paperwork.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        },
+        {
+          "id": "juvenile.02.009.d",
+          "text": "Whatever turns up can then only be used by police, not by the school.",
+          "isCorrect": false,
+          "explanation": "Both can act on it. School discipline and a case run on their own rules and neither waits for the other.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        }
+      ],
+      "hint": "Ask whose search it really is when someone else asked for it.",
+      "principle": "Who is really running a search matters. School staff work from a lower bar than police do. When an officer asks staff to search for him, courts have said that can change which rules apply, because the school is doing police work. It is not automatic, and it is not settled the same way everywhere. What you do is the same either way. Say you do not agree, do not physically stop it, and tell a parent right after. Whether the bar shifted is a question for a lawyer, later.",
+      "keyPhrase": {
+        "quote": "I don't agree to this search, and I want my mom called.",
+        "gloss": "Say it the same way, whoever is doing the asking."
+      },
+      "scenario": {
+        "setup": "A small room off the school office. An officer waits by the door.",
+        "lines": [
+          {
+            "label": "SRO",
+            "text": "Go ahead and check the bag for me."
+          },
+          {
+            "label": "STAFF",
+            "text": "Empty it out on the table."
+          },
+          {
+            "label": "YOU",
+            "text": "Can someone call my mom before this starts?"
+          },
+          {
+            "label": "STAFF",
+            "text": "We'll get to that."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm not going to stop you."
+          },
+          {
+            "label": "YES",
+            "text": "Who asked for the search is now part of the story, and a lawyer can use that."
+          },
+          {
+            "label": "NO",
+            "text": "It reads as a school search you were fine with, and the officer never appears in it."
+          }
+        ],
+        "note": "Ask who is asking, then say the same words. Do not argue about which rules apply."
+      }
+    },
+    {
+      "id": "juvenile.02.012",
+      "version": 1,
+      "q": "Staff find something in your bag and ask you to explain it. What happens if you do?",
+      "options": [
+        {
+          "id": "juvenile.02.012.a",
+          "text": "What you say can travel to a case, even though a teacher is the one asking.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.012.b",
+          "text": "Not much, since being honest early clears things up.",
+          "isCorrect": false,
+          "explanation": "Sometimes it does. Sometimes it fills in the part nobody could prove, and you cannot tell which from inside the room.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.02.012.c",
+          "text": "It helps you, since you did nothing wrong and it will show.",
+          "isCorrect": false,
+          "explanation": "Being innocent does not make explaining safe. People who did nothing wrong still say things that get used.",
+          "misconceptionCode": "innocence_makes_talking_safe"
+        },
+        {
+          "id": "juvenile.02.012.d",
+          "text": "It stays at school, since a teacher is not the police.",
+          "isCorrect": false,
+          "explanation": "A staff member can be asked later what you told them, and a school report can be part of a case.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        }
+      ],
+      "hint": "Ask who else could end up reading it.",
+      "principle": "A teacher asking you to explain is not a police interview, and it can still reach one. Staff can be asked later what you told them, and school reports can become part of a case. That does not make the teacher your enemy. It makes the moment worth slowing down. You can be polite, say you would rather not explain right now, and ask to call a parent. If it turns out to be nothing, you lost nothing. If it turns out to be something, you did not hand over the one thing nobody else could give them.",
+      "keyPhrase": {
+        "quote": "I'd rather not explain it until my mom is here.",
+        "gloss": "Polite and quiet are not opposites."
+      },
+      "scenario": {
+        "setup": "A back room off the gym. What they found is on the table.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "So what is this?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'd rather not explain it until my mom is here."
+          },
+          {
+            "label": "STAFF",
+            "text": "It's easier if you just tell me now."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I'd still like to wait for her."
+          },
+          {
+            "label": "YES",
+            "text": "The thing is still there, and your account of it is not."
+          },
+          {
+            "label": "NO",
+            "text": "Your explanation exists now, and it can be repeated by someone else later."
+          }
+        ],
+        "note": "You can answer where the bathroom is and still not answer this."
+      }
+    },
+    {
+      "id": "juvenile.02.020",
+      "version": 1,
+      "q": "The school officer asks you questions while staff go through your bag. What is true about his questions?",
+      "options": [
+        {
+          "id": "juvenile.02.020.a",
+          "text": "You can say you are not answering, whoever is doing the asking.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.020.b",
+          "text": "You have to answer him, since he works at the school every day.",
+          "isCorrect": false,
+          "explanation": "Where he works does not change what you can do. You can decline to answer anyone at school.",
+          "misconceptionCode": "sro_is_off_the_record"
+        },
+        {
+          "id": "juvenile.02.020.c",
+          "text": "They do not count, because nobody read you any rights.",
+          "isCorrect": false,
+          "explanation": "A warning is only required in certain situations, and what you say can matter with or without one.",
+          "misconceptionCode": "miranda_at_arrest"
+        },
+        {
+          "id": "juvenile.02.020.d",
+          "text": "They help you, since explaining now keeps it out of court.",
+          "isCorrect": false,
+          "explanation": "Explaining now is how things get into court. Nobody in the room decides what happens next.",
+          "misconceptionCode": "my_side_helps"
+        }
+      ],
+      "hint": "The uniform did not change jobs when it walked inside.",
+      "principle": "You can decline to answer questions at school, whether it is a teacher, an administrator, or the officer who works in the building. That part is not complicated. What is less settled is which rules apply to an officer inside a school, and courts have gone different ways on it. You do not have to sort that out while it is happening. Let staff look if they are going to look, say you are not answering questions, and ask for a parent. The rest is a lawyer's problem later.",
+      "keyPhrase": {
+        "quote": "I'm not answering questions. Please call my mom.",
+        "gloss": "A school officer is still an officer."
+      },
+      "scenario": {
+        "setup": "The locker room, second period. Your bag is open on the bench.",
+        "lines": [
+          {
+            "label": "SRO",
+            "text": "Just tell me what I'm going to find."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering questions."
+          },
+          {
+            "label": "SRO",
+            "text": "It is easier if you say it now."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not answering questions. Can someone call my mom?"
+          },
+          {
+            "label": "YES",
+            "text": "The bag is searched and nothing you said is part of it."
+          },
+          {
+            "label": "NO",
+            "text": "The search finds what it finds, and your words are attached to all of it."
+          }
+        ],
+        "note": "The search and the questions are two different things. You can allow one and refuse the other."
+      }
+    },
+    {
+      "id": "juvenile.02.024",
+      "version": 1,
+      "q": "A staff member says the conversation will stay between the two of you. How much can that promise cover?",
+      "options": [
+        {
+          "id": "juvenile.02.024.a",
+          "text": "Not much. She can be asked later what you told her.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.024.b",
+          "text": "Everything, because school talk never leaves the school.",
+          "isCorrect": false,
+          "explanation": "A teacher can be asked by an administrator, by police, or in court, and has to answer.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        },
+        {
+          "id": "juvenile.02.024.c",
+          "text": "All of it, because calling it off the record makes it so.",
+          "isCorrect": false,
+          "explanation": "Naming it does not change it. What she can be asked about later is the same either way.",
+          "misconceptionCode": "the_label_decides_the_rule"
+        },
+        {
+          "id": "juvenile.02.024.d",
+          "text": "Whatever she does not write down stays between you.",
+          "isCorrect": false,
+          "explanation": "Nothing has to be written down for someone to be asked about it and remember it.",
+          "misconceptionCode": "sro_is_off_the_record"
+        }
+      ],
+      "hint": "Can she promise something that is not hers to promise?",
+      "principle": "Nobody at school can promise that a talk disappears. A staff member can be asked later what you said. It can be an administrator, the police, or a court, and she has to answer. That is not about her being dishonest. It is about what she can control, which is less than the promise sounds like. If this could turn into more than a school matter, talk to a parent and a lawyer. Those talks have protection this one does not.",
+      "keyPhrase": {
+        "quote": "Who else could be asked about this later?",
+        "gloss": "Nobody here can promise a talk goes away."
+      },
+      "scenario": {
+        "setup": "An empty classroom after the bell. The door is half closed.",
+        "lines": [
+          {
+            "label": "TEACHER",
+            "text": "This stays between us."
+          },
+          {
+            "label": "YOU",
+            "text": "Who else could be asked about this later?"
+          },
+          {
+            "label": "TEACHER",
+            "text": "Nobody, if you tell me now."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd still rather wait for my mom."
+          },
+          {
+            "label": "YES",
+            "text": "Whatever happens next, you did not build it out of your own words."
+          },
+          {
+            "label": "NO",
+            "text": "The promise cannot be kept, and by then the words are already out."
+          }
+        ],
+        "note": "You can believe she means it and still not answer. Both things fit."
+      }
+    },
+    {
+      "id": "juvenile.02.025",
+      "version": 1,
+      "q": "The school suspends you over what the search turned up. What does an unfair search do to that?",
+      "options": [
+        {
+          "id": "juvenile.02.025.a",
+          "text": "It can matter, but only if somebody raises it in the school process.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.025.b",
+          "text": "It cancels the suspension on its own, without anyone doing anything.",
+          "isCorrect": false,
+          "explanation": "School discipline does not undo itself. In most places the court rule about bad searches does not reach it.",
+          "misconceptionCode": "bad_search_undoes_discipline"
+        },
+        {
+          "id": "juvenile.02.025.c",
+          "text": "It does nothing, since only a police search can be called unfair.",
+          "isCorrect": false,
+          "explanation": "A school search can be improper too. It is argued in a different place, with different rules.",
+          "misconceptionCode": "only_police_really_search"
+        },
+        {
+          "id": "juvenile.02.025.d",
+          "text": "It throws out everything they found, everywhere it might come up.",
+          "isCorrect": false,
+          "explanation": "Nothing is thrown out automatically, and school discipline and a court case do not follow the same rules.",
+          "misconceptionCode": "a_violation_throws_it_out"
+        }
+      ],
+      "hint": "Who has to say something for it to count?",
+      "principle": "School discipline and a court case run on different rules. In court, a lawyer can argue that an improper search means the evidence should not be used. School discipline does not work that way on its own, and in most places that rule does not reach it at all. What can happen is that somebody raises it: a parent at a meeting, a written appeal, an advocate. That only happens if someone says it, in writing, on time. Ask for the decision and the reason for it in writing.",
+      "keyPhrase": {
+        "quote": "I want the decision and the reason in writing.",
+        "gloss": "If nobody says it, nothing happens."
+      },
+      "scenario": {
+        "setup": "The school office. A suspension letter is on the counter.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Three days, starting tomorrow."
+          },
+          {
+            "label": "YOU",
+            "text": "Can I get the reason in writing?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It will be in the letter."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. My mom is going to want to ask about the search."
+          },
+          {
+            "label": "YES",
+            "text": "There is a letter to point at, and somebody at home who can point at it."
+          },
+          {
+            "label": "NO",
+            "text": "The days pass and the search never comes up anywhere."
+          }
+        ],
+        "note": "Ask for paper. It is the one request nobody can talk you out of."
+      }
+    },
+    {
+      "id": "juvenile.02.026",
+      "version": 1,
+      "q": "A school search is starting and you have about five seconds. What is the order that protects you best?",
+      "options": [
+        {
+          "id": "juvenile.02.026.a",
+          "text": "Ask what they are looking for, say you do not agree, then let it happen.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.026.b",
+          "text": "Refuse to hand anything over until they explain themselves.",
+          "isCorrect": false,
+          "explanation": "That rarely stops a search. It adds a second problem on top of the first one.",
+          "misconceptionCode": "saying_no_stops_it_at_school"
+        },
+        {
+          "id": "juvenile.02.026.c",
+          "text": "Say nothing, then explain everything once they are finished.",
+          "isCorrect": false,
+          "explanation": "Saying nothing reads as agreeing. Explaining later adds your words to what they found.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        },
+        {
+          "id": "juvenile.02.026.d",
+          "text": "Agree to it, then tell a parent it was unfair afterward.",
+          "isCorrect": false,
+          "explanation": "Once you agree, nobody has to explain their reason. There is less left to raise.",
+          "misconceptionCode": "nothing_to_hide"
+        }
+      ],
+      "hint": "Three things in order, and only one of them is about your hands.",
+      "principle": "The whole chapter fits in three moves. Ask what they are looking for, because the answer sets how far they can go. Say you do not agree, once, out loud, so nobody can say later that you offered. Then let it happen, because your hands are the part that can turn a school problem into a much bigger one. Tell a parent the same day. You do not have to know which rule applies or whether the reason was good enough. Somebody else can argue that later, and only if you did these three things.",
+      "keyPhrase": {
+        "quote": "What are you looking for? I don't agree to this.",
+        "gloss": "Ask, object, allow. Then tell a parent."
+      },
+      "scenario": {
+        "setup": "Anywhere at school. A hallway, a classroom, the front doors.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I need to look in your bag."
+          },
+          {
+            "label": "YOU",
+            "text": "What are you looking for?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Just open it up."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't agree to this. I'm not going to stop you."
+          },
+          {
+            "label": "YES",
+            "text": "You know the size of it, you objected, and you got through it."
+          },
+          {
+            "label": "NO",
+            "text": "You improvise, and afterward there is nothing to point at."
+          }
+        ],
+        "note": "Three sentences and your hands stay still. That is the whole chapter."
+      }
+    },
+    {
+      "id": "juvenile.02.030",
+      "version": 1,
+      "q": "Staff hand what they found to the officer who works with the school. What is true now?",
+      "options": [
+        {
+          "id": "juvenile.02.030.a",
+          "text": "School discipline keeps running on its own, at the same time.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.030.b",
+          "text": "The school side stops as soon as police have it.",
+          "isCorrect": false,
+          "explanation": "They are two systems and they run at once. Neither one waits for the other to finish.",
+          "misconceptionCode": "one_track_replaces_the_other"
+        },
+        {
+          "id": "juvenile.02.030.c",
+          "text": "Nothing you said to staff can reach the police side.",
+          "isCorrect": false,
+          "explanation": "Staff can be asked what you said, and a school report can go with the thing itself.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        },
+        {
+          "id": "juvenile.02.030.d",
+          "text": "Whatever they found proves the search was fine to begin with.",
+          "isCorrect": false,
+          "explanation": "How it turned out does not settle whether it was allowed. That was decided before it started.",
+          "misconceptionCode": "finding_something_makes_it_legal"
+        }
+      ],
+      "hint": "How many places is this happening in now?",
+      "principle": "Once something is handed to police, there are two things running. The school can suspend you on its own rules and its own timeline. A case can start separately, on different rules, and take much longer. Neither waits for the other, and winning one does not end the other. That matters for what you say, because an explanation given to settle the school side can show up in the other one. This is the point to stop explaining and ask for a parent, even if the school part feels small.",
+      "keyPhrase": {
+        "quote": "Is this the school part or the other part?",
+        "gloss": "Two systems, running at the same time, on different clocks."
+      },
+      "scenario": {
+        "setup": "The hallway by the front doors after school. The bag is closed again.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I've passed it along."
+          },
+          {
+            "label": "YOU",
+            "text": "Is this the school part or the other part?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Both, probably."
+          },
+          {
+            "label": "YOU",
+            "text": "Then I'd rather wait for my mom."
+          },
+          {
+            "label": "YES",
+            "text": "You stopped at the moment the second system showed up."
+          },
+          {
+            "label": "NO",
+            "text": "You explain the school part, and the explanation goes wherever the thing goes."
+          }
+        ],
+        "note": "One conversation can land in two places. Ask which one you are in."
+      }
+    },
+    {
+      "id": "juvenile.01.026",
+      "version": 2,
+      "q": "A vice principal, not an officer, asks you to explain what happened. What is true about that conversation?",
+      "options": [
+        {
+          "id": "juvenile.01.026.a",
+          "text": "It is not a police interview, but what you say can still reach a case.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.026.b",
+          "text": "A vice principal cannot be asked about it later.",
+          "isCorrect": false,
+          "explanation": "School staff can be asked what you told them, and school reports can end up in a case.",
+          "misconceptionCode": "sro_is_off_the_record"
+        },
+        {
+          "id": "juvenile.01.026.c",
+          "text": "It is exactly the same as being questioned by police.",
+          "isCorrect": false,
+          "explanation": "It is not identical. School discipline runs on its own rules, and a warning is not required the way it can be with police.",
+          "misconceptionCode": "school_matches_street"
+        },
+        {
+          "id": "juvenile.01.026.d",
+          "text": "You are required to answer because school rules say to cooperate.",
+          "isCorrect": false,
+          "explanation": "School rules can lead to discipline, but they cannot make you give a statement that could be used against you in a case.",
+          "misconceptionCode": "must_always_give_name"
+        }
+      ],
+      "hint": "Two different systems can care about the same talk.",
+      "principle": "School rules and a court case are two systems. One talk can reach both. A vice principal asking what happened is usually about school rules. Saying no can lead to school consequences like detention. That is real. Also real: a staff member can be asked later what you told them. If it could become a case, ask to talk to your parents and a lawyer first. That is fair, even at school. You can be polite about everything except the details.",
+      "keyPhrase": {
+        "quote": "Can I talk to my parents before I answer?",
+        "gloss": "School rules and a court case are two systems. One conversation can reach both."
+      },
+      "scenario": {
+        "setup": "The vice principal's office. No officer, just her and the door closed.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I just need your side of what happened at lunch."
+          },
+          {
+            "label": "YOU",
+            "text": "Can I talk to my parents before I answer?"
+          },
+          {
+            "label": "STAFF",
+            "text": "This is a school matter, not a police thing."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I'd still like to talk to them first."
+          },
+          {
+            "label": "YES",
+            "text": "You may still face school consequences, but nothing you said can travel into a case."
+          },
+          {
+            "label": "NO",
+            "text": "Your account exists, and a staff member can be asked about it later."
+          }
+        ],
+        "note": "Asking for your parents is not refusing to cooperate. Say it politely and stick to it."
+      }
+    }
+  ]
+}

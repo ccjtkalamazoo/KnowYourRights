@@ -1,0 +1,436 @@
+{
+  "chapterId": "young.school-rights.getting-suspended",
+  "districtId": "young",
+  "name": "Getting suspended",
+  "safetyNote": "Most things at school feel like a big deal and turn out not to be. Safety is the exception. If you are worried that somebody could get hurt, tell an adult. Do not wait until you are sure. Being asked about something you did is the other kind of moment. That is when you slow down and ask for a parent first.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.03.021",
+      "version": 1,
+      "q": "Before a school suspends you for a few days, what are you owed?",
+      "options": [
+        {
+          "id": "juvenile.03.021.a",
+          "text": "Being told what you are accused of, and a chance to give your side.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.021.b",
+          "text": "A full hearing with a lawyer before you can be sent home.",
+          "isCorrect": false,
+          "explanation": "A short suspension is not a courtroom. What it takes is notice and a chance to answer.",
+          "misconceptionCode": "school_discipline_is_a_trial"
+        },
+        {
+          "id": "juvenile.03.021.c",
+          "text": "Nothing. A school can send you home and explain afterward.",
+          "isCorrect": false,
+          "explanation": "Even a short suspension takes notice and a chance to respond first, in almost every case.",
+          "misconceptionCode": "no_process_is_owed"
+        },
+        {
+          "id": "juvenile.03.021.d",
+          "text": "A written decision first, since nothing counts until it is on paper.",
+          "isCorrect": false,
+          "explanation": "It can be a conversation in an office. Paper is worth asking for, but it is not what makes it real.",
+          "misconceptionCode": "nothing_counts_until_its_written"
+        }
+      ],
+      "hint": "It is short, so it is small. Is small the same as nothing?",
+      "principle": "In 1975 the Supreme Court decided a case about students suspended for up to ten days with no hearing at all. The Court said even a short suspension takes two things. The school has to tell you what you are accused of, and it has to give you a chance to tell your side. That can be a conversation in an office rather than a hearing. If you are a danger to somebody right then, the school can remove you first and do that part as soon as it can afterward.",
+      "keyPhrase": {
+        "quote": "What am I accused of, and can I tell my side?",
+        "gloss": "Notice and a chance to answer. That is the floor."
+      },
+      "scenario": {
+        "setup": "The school office, first thing in the morning.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "You're out for three days."
+          },
+          {
+            "label": "YOU",
+            "text": "What am I accused of?"
+          },
+          {
+            "label": "STAFF",
+            "text": "You know what this is about."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd still like to hear it, and I want to tell you my side."
+          },
+          {
+            "label": "YES",
+            "text": "Both of the things you are owed happen, and somebody has to say what the accusation is."
+          },
+          {
+            "label": "NO",
+            "text": "You are out for three days and nobody ever had to name what for."
+          }
+        ],
+        "note": "Ask both questions calmly. This is the one part that is supposed to happen before you leave."
+      }
+    },
+    {
+      "id": "juvenile.03.022",
+      "version": 1,
+      "q": "The school is talking about a fifteen day suspension. What changes at that length?",
+      "options": [
+        {
+          "id": "juvenile.03.022.a",
+          "text": "Past ten days, the school has to show it went through the steps.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.022.b",
+          "text": "Nothing changes. Every suspension works about the same way.",
+          "isCorrect": false,
+          "explanation": "They do not. The law puts a heavier requirement on removals longer than ten days.",
+          "misconceptionCode": "any_length_is_the_same"
+        },
+        {
+          "id": "juvenile.03.022.c",
+          "text": "The rules only shift at expulsion, so not yet.",
+          "isCorrect": false,
+          "explanation": "The line sits at ten days, well before expulsion. Fifteen days is already past it.",
+          "misconceptionCode": "rights_start_at_charges"
+        },
+        {
+          "id": "juvenile.03.022.d",
+          "text": "You get a lawyer and a hearing, since fifteen days is serious.",
+          "isCorrect": false,
+          "explanation": "Longer does not turn it into a court case. What changes is what the school has to show, not who speaks for you.",
+          "misconceptionCode": "school_discipline_is_a_trial"
+        }
+      ],
+      "hint": "Count the days. Is that number over a line somewhere?",
+      "principle": "Michigan draws a line at ten days. For ten days or fewer, the school still has to go through seven set things before it decides. Past ten days, or for an expulsion, the law starts from the idea that it is not justified. The district has to show it went through each of the seven. That is the part worth knowing at fifteen days, because it puts the work on the school and not on you.",
+      "keyPhrase": {
+        "quote": "Is this more than ten days?",
+        "gloss": "Ten days is where the law gets heavier."
+      },
+      "scenario": {
+        "setup": "The school office with a letter on the desk between you.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "The suspension is fifteen days."
+          },
+          {
+            "label": "YOU",
+            "text": "That's more than ten."
+          },
+          {
+            "label": "STAFF",
+            "text": "It is."
+          },
+          {
+            "label": "YOU",
+            "text": "Then can we go through the seven factors?"
+          },
+          {
+            "label": "YES",
+            "text": "The number gets noticed out loud, and the number is what changes the rules."
+          },
+          {
+            "label": "NO",
+            "text": "Fifteen and five feel like the same kind of thing, and only one of them is."
+          }
+        ],
+        "note": "The number of days is the first thing to write down. Everything else follows from it."
+      }
+    },
+    {
+      "id": "juvenile.03.023",
+      "version": 1,
+      "q": "A principal decides to suspend you for three days. What does Michigan require before that?",
+      "options": [
+        {
+          "id": "juvenile.03.023.a",
+          "text": "Going through a set list of things the law names, every time.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.023.b",
+          "text": "Going through that list only when a parent asks for it.",
+          "isCorrect": false,
+          "explanation": "It is required whether or not anybody brings it up. You do not have to request it.",
+          "misconceptionCode": "factors_are_optional"
+        },
+        {
+          "id": "juvenile.03.023.c",
+          "text": "Going through none of it. Three days is too short to matter.",
+          "isCorrect": false,
+          "explanation": "The list applies to a three day suspension the same as to an expulsion. Short is not exempt.",
+          "misconceptionCode": "no_process_is_owed"
+        },
+        {
+          "id": "juvenile.03.023.d",
+          "text": "Going through a police report first, so something is on record.",
+          "isCorrect": false,
+          "explanation": "School discipline does not wait for police, and most of it never involves them.",
+          "misconceptionCode": "rights_start_at_charges"
+        }
+      ],
+      "hint": "Does a short one get a pass on this?",
+      "principle": "Michigan law names seven things a school has to weigh before it suspends or expels a student. Your age. Your record. Whether you have a disability. How bad it was. Whether it put anybody at risk. Whether the school will try restorative practices. Whether a smaller step would fix it. All seven are required, and three days counts the same as an expulsion.",
+      "keyPhrase": {
+        "quote": "Did you go through the seven factors?",
+        "gloss": "Required every time, not only for the long ones."
+      },
+      "scenario": {
+        "setup": "The school office. The decision has already been made.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Three days, starting tomorrow."
+          },
+          {
+            "label": "YOU",
+            "text": "Did you go through the seven factors?"
+          },
+          {
+            "label": "STAFF",
+            "text": "That's for the long ones."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't think it is. Can my mom ask about that?"
+          },
+          {
+            "label": "YES",
+            "text": "The question is on the record even if nobody answers it today."
+          },
+          {
+            "label": "NO",
+            "text": "Nobody ever has to say whether the required part happened."
+          }
+        ],
+        "note": "Ask the question once. Let a parent be the one who follows it up."
+      }
+    },
+    {
+      "id": "juvenile.03.024",
+      "version": 1,
+      "q": "The school sends you home the same morning, before anybody talks to you about it. When is that allowed?",
+      "options": [
+        {
+          "id": "juvenile.03.024.a",
+          "text": "When you are a danger right then. The talking has to happen soon after.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.024.b",
+          "text": "Whenever a principal decides that is the easier way to do it.",
+          "isCorrect": false,
+          "explanation": "Easier is not the test. Notice and a chance to answer come first in almost every case.",
+          "misconceptionCode": "no_process_is_owed"
+        },
+        {
+          "id": "juvenile.03.024.c",
+          "text": "Never. Nothing at all can happen before you get to answer.",
+          "isCorrect": false,
+          "explanation": "There is one exception, and it is for right now. Then the answering happens as soon as it can.",
+          "misconceptionCode": "school_discipline_is_a_trial"
+        },
+        {
+          "id": "juvenile.03.024.d",
+          "text": "Any time the police are involved in it too.",
+          "isCorrect": false,
+          "explanation": "Police being involved does not remove the school's own steps. The two run on their own rules.",
+          "misconceptionCode": "one_track_replaces_the_other"
+        }
+      ],
+      "hint": "What would make waiting the wrong call?",
+      "principle": "The ordinary order is that a school tells you what you are accused of and lets you answer before you go home. There is one exception. If you are a danger to somebody right then, the school can remove you first and do the rest as soon as it can afterward. That is meant for real danger, not for convenience. If you were sent home first, the question to ask later is when the school plans to do the part it skipped.",
+      "keyPhrase": {
+        "quote": "When do I get to tell my side of it?",
+        "gloss": "Removing you first is the exception, not the order."
+      },
+      "scenario": {
+        "setup": "The school office at 8:15, with your bag still on your shoulder.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "You need to go home. We will sort it out later."
+          },
+          {
+            "label": "YOU",
+            "text": "When do I get to tell my side?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Somebody will call you."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. Can my mom get that in writing?"
+          },
+          {
+            "label": "YES",
+            "text": "The skipped part becomes something somebody owes you instead of something forgotten."
+          },
+          {
+            "label": "NO",
+            "text": "The order gets reversed and nobody comes back for the missing half."
+          }
+        ],
+        "note": "Go when you are told to go. The question about the missing half is for later, in writing."
+      }
+    },
+    {
+      "id": "juvenile.03.025",
+      "version": 1,
+      "q": "You are being told you are suspended. What should you ask for before you leave the office?",
+      "options": [
+        {
+          "id": "juvenile.03.025.a",
+          "text": "The reason, the number of days, and both of those in writing.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.025.b",
+          "text": "Another chance, since asking right away is when that works.",
+          "isCorrect": false,
+          "explanation": "The person telling you often does not decide it, and asking trades away the questions that help.",
+          "misconceptionCode": "talking_earns_leniency"
+        },
+        {
+          "id": "juvenile.03.025.c",
+          "text": "A call to your parent, and nothing else for now.",
+          "isCorrect": false,
+          "explanation": "Ask for the call and the paper. A parent with nothing written down is starting from your memory.",
+          "misconceptionCode": "parent_decides_for_me"
+        },
+        {
+          "id": "juvenile.03.025.d",
+          "text": "A lawyer, since nothing should happen without one.",
+          "isCorrect": false,
+          "explanation": "A suspension is not a court case. A parent and a piece of paper do more here than a lawyer does.",
+          "misconceptionCode": "school_discipline_is_a_trial"
+        }
+      ],
+      "hint": "What will still be useful in a week?",
+      "principle": "This is the cheapest moment to get three things: what they say you did, how many days, and both of those in writing. Written is what a parent can act on, what an appeal points at, and what keeps the story from changing later. You do not have to argue any of it. Asking is not arguing, and a request for paper is hard for anybody to refuse.",
+      "keyPhrase": {
+        "quote": "Can I get the reason and the days in writing?",
+        "gloss": "Paper is the part you can use later."
+      },
+      "scenario": {
+        "setup": "The doorway of the school office on the way out.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Somebody will call your mom."
+          },
+          {
+            "label": "YOU",
+            "text": "Can I get the reason and the days in writing?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It'll be in the letter."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. Can I have a copy before I go?"
+          },
+          {
+            "label": "YES",
+            "text": "You leave with something a parent can read tonight instead of a memory of a hallway."
+          },
+          {
+            "label": "NO",
+            "text": "The only version of what happened is the one in somebody else's file."
+          }
+        ],
+        "note": "Ask, do not argue. If the answer is no, write down who you asked and when."
+      }
+    },
+    {
+      "id": "juvenile.03.026",
+      "version": 1,
+      "q": "Who actually decides how long you are out of school?",
+      "options": [
+        {
+          "id": "juvenile.03.026.a",
+          "text": "The school board, or whoever the board has handed that job to.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.03.026.b",
+          "text": "The teacher who sent you out, since that is where it started.",
+          "isCorrect": false,
+          "explanation": "A teacher can pull you out of one class for up to a day. How long you are out of school is a different call.",
+          "misconceptionCode": "one_person_decides_it_all"
+        },
+        {
+          "id": "juvenile.03.026.c",
+          "text": "The board for a suspension, and a principal for an expulsion.",
+          "isCorrect": false,
+          "explanation": "It runs the other way. The longer the removal, the higher up the decision sits.",
+          "misconceptionCode": "the_ladder_runs_backwards"
+        },
+        {
+          "id": "juvenile.03.026.d",
+          "text": "A judge, once the number of days gets high enough.",
+          "isCorrect": false,
+          "explanation": "No judge is involved in school discipline. It stays inside the school system.",
+          "misconceptionCode": "school_discipline_is_a_trial"
+        }
+      ],
+      "hint": "Does the same person handle one day and sixty?",
+      "principle": "The authority belongs to the school board. The board can hand it to a superintendent or a principal, and most districts do, which is why a principal is usually the one telling you. An expulsion is the biggest version and normally stays with the board. A teacher has a smaller power. A teacher can pull you out of that one class for up to a full school day, then has to send you to the principal. Ask who is deciding, and who you would ask next.",
+      "keyPhrase": {
+        "quote": "Who is making this decision?",
+        "gloss": "It is the board's power, handed down as far as the district chooses."
+      },
+      "scenario": {
+        "setup": "The hallway outside the school office, waiting to be called in.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Who decides how long it is?"
+          },
+          {
+            "label": "STAFF",
+            "text": "The principal, for something this length."
+          },
+          {
+            "label": "YOU",
+            "text": "And if it were longer?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Then it goes to the board."
+          },
+          {
+            "label": "YES",
+            "text": "You know who to ask and who to ask next, before you need either."
+          },
+          {
+            "label": "NO",
+            "text": "Everybody in the building looks like the person who decided it."
+          }
+        ],
+        "note": "Asking who decides is a normal question. It is not a challenge and nobody minds it."
+      }
+    }
+  ]
+}

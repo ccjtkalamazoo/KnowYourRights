@@ -1,0 +1,323 @@
+{
+  "chapterId": "court.trials.court-staff",
+  "districtId": "court",
+  "name": "Court staff",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.001",
+      "version": 2,
+      "q": "You need to turn in a court form or get a copy of a court file. Who handles that?",
+      "options": [
+        {
+          "id": "court.02.001.a",
+          "text": "The clerk's office.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.001.b",
+          "text": "The judge.",
+          "isCorrect": false,
+          "explanation": "A judge decides cases. The paperwork lives with the clerk.",
+          "misconceptionCode": "judge_handles_paperwork"
+        },
+        {
+          "id": "court.02.001.c",
+          "text": "A lawyer's office.",
+          "isCorrect": false,
+          "explanation": "A lawyer keeps a copy. The court's own file is at the clerk's office.",
+          "misconceptionCode": "lawyer_holds_court_file"
+        },
+        {
+          "id": "court.02.001.d",
+          "text": "The prosecutor.",
+          "isCorrect": false,
+          "explanation": "The prosecutor filed it and does not keep the court's copy of it.",
+          "misconceptionCode": "prosecutor_holds_the_file"
+        }
+      ],
+      "hint": "One office in that building does nothing but files.",
+      "principle": "The clerk's office keeps every court file. It takes every filing and collects fees. It is the front door of a courthouse. A clerk will tell you where a form goes, and what a deadline is. A clerk is not allowed to tell you what to put on it.",
+      "keyPhrase": {
+        "quote": "The clerk's office holds the paperwork.",
+        "gloss": "Every filing goes through there."
+      },
+      "scenario": {
+        "setup": "You need a copy of a relative's court file and you are in the building.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Who do I even ask for this?"
+          },
+          {
+            "label": "COUSIN",
+            "text": "First floor. Everything goes through the clerk."
+          },
+          {
+            "label": "YES",
+            "text": "You walk to the counter and leave with the copy."
+          },
+          {
+            "label": "NO",
+            "text": "You are sent from office to office and leave without the copy."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.002",
+      "version": 1,
+      "q": "A bailiff tells everybody to stand when the judge walks in. What is a bailiff's job?",
+      "options": [
+        {
+          "id": "court.02.002.a",
+          "text": "Keeping order in the courtroom.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.002.b",
+          "text": "Guarding the defendant.",
+          "isCorrect": false,
+          "explanation": "A bailiff is not assigned to one person. The job is the whole room.",
+          "misconceptionCode": "bailiff_guards_the_defendant"
+        },
+        {
+          "id": "court.02.002.c",
+          "text": "Helping the judge decide.",
+          "isCorrect": false,
+          "explanation": "A bailiff does not advise anybody about the case, including the judge.",
+          "misconceptionCode": "bailiff_advises_the_judge"
+        },
+        {
+          "id": "court.02.002.d",
+          "text": "Taking notes on what happens.",
+          "isCorrect": false,
+          "explanation": "The record is kept by the court reporter, not the bailiff.",
+          "misconceptionCode": "bailiff_keeps_the_record"
+        }
+      ],
+      "hint": "Watch what a bailiff actually does all day.",
+      "principle": "A bailiff keeps order, calls cases, and manages the room. Not on either side, and not advising anybody. The name changes from court to court. In some Michigan courtrooms a court officer does the same work.",
+      "keyPhrase": {
+        "quote": "A bailiff runs the room, not the case.",
+        "gloss": "Order, not sides."
+      },
+      "scenario": {
+        "setup": "Your family is in court for a relative's hearing. Everybody stands.",
+        "lines": [
+          {
+            "label": "BAILIFF",
+            "text": "All rise."
+          },
+          {
+            "label": "MOM",
+            "text": "Should I ask him how the case is looking?"
+          },
+          {
+            "label": "YES",
+            "text": "She asks the bailiff where to sit and the lawyer about the case."
+          },
+          {
+            "label": "NO",
+            "text": "She asks the person in uniform a question he is not allowed to answer."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.003",
+      "version": 1,
+      "q": "Somebody sitting near the front of the courtroom types everything that gets said. Why is that person there?",
+      "options": [
+        {
+          "id": "court.02.003.a",
+          "text": "To make a record of what happened.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.003.b",
+          "text": "To take notes for the judge.",
+          "isCorrect": false,
+          "explanation": "A court reporter does not work for either side, including the bench.",
+          "misconceptionCode": "reporter_works_for_the_judge"
+        },
+        {
+          "id": "court.02.003.c",
+          "text": "To catch anybody who lies.",
+          "isCorrect": false,
+          "explanation": "The record is a written account of what was said. It does not judge anything.",
+          "misconceptionCode": "record_catches_liars"
+        },
+        {
+          "id": "court.02.003.d",
+          "text": "To send updates to the lawyers.",
+          "isCorrect": false,
+          "explanation": "Nothing gets sent out during a hearing. The record is made for afterward.",
+          "misconceptionCode": "reporter_updates_lawyers"
+        }
+      ],
+      "hint": "Somebody might need to know exactly what was said, months from now.",
+      "principle": "A court reporter writes down every word said. That record is what an appeal is built on. Anybody arguing about what happened has to work from it. It is there so a hearing is not just whose memory is better.",
+      "keyPhrase": {
+        "quote": "It all gets written down.",
+        "gloss": "The record lasts longer than anybody's memory."
+      },
+      "scenario": {
+        "setup": "Back row of a courtroom with your cousin, twenty minutes in.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Why is that person typing the whole time?"
+          },
+          {
+            "label": "COUSIN",
+            "text": "So there's a record. If anybody appeals, that's what they use."
+          }
+        ],
+        "note": "Everything said gets written down, and that record is what an appeal is built from."
+      },
+      "setting": "facility",
+      "questionType": "judging_a_claim"
+    },
+    {
+      "id": "court.02.004",
+      "version": 2,
+      "q": "Your cousin is the defendant in a criminal case. The clerk, the bailiff and the court reporter all work at that courthouse. Which one is on your cousin's side?",
+      "options": [
+        {
+          "id": "court.02.004.a",
+          "text": "None of the three.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.004.b",
+          "text": "The clerk, since the clerk helps with filing.",
+          "isCorrect": false,
+          "explanation": "A clerk being helpful about a form is not the same as being on anybody's side.",
+          "misconceptionCode": "helping_means_taking_sides"
+        },
+        {
+          "id": "court.02.004.c",
+          "text": "The bailiff, since the bailiff keeps the defendant safe.",
+          "isCorrect": false,
+          "explanation": "A bailiff keeps order for the whole room, not safety for one person in it.",
+          "misconceptionCode": "bailiff_is_your_protector"
+        },
+        {
+          "id": "court.02.004.d",
+          "text": "All three, since court staff work for the court, not the state.",
+          "isCorrect": false,
+          "explanation": "Court staff work for the process, which means for neither side.",
+          "misconceptionCode": "court_staff_oppose_the_state"
+        }
+      ],
+      "hint": "Two people in a courtroom have sides. Neither one is staff.",
+      "principle": "Court staff work for the court. That means court staff work for the process, not for either side. Court staff are usually helpful. Being helpful is not the same as being on a side. Only the defense lawyer is on the defendant's side.",
+      "keyPhrase": {
+        "quote": "Helpful is not the same as on a side.",
+        "gloss": "Court staff work for the process."
+      },
+      "scenario": {
+        "setup": "At home afterwards, talking about who was in the room.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "I liked the clerk. Can I ring her and ask what we should do?"
+          },
+          {
+            "label": "AUNT",
+            "text": "She's not allowed to answer that. She works for the court."
+          },
+          {
+            "label": "YES",
+            "text": "The family brings the real questions to the lawyer instead."
+          },
+          {
+            "label": "NO",
+            "text": "The family takes direction from somebody who cannot give it."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.010",
+      "version": 2,
+      "q": "Your cousin was just charged with a crime and wants answers at the courthouse. Which of these people is allowed to give your cousin legal advice?",
+      "options": [
+        {
+          "id": "court.01.010.a",
+          "text": "A defense lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.010.b",
+          "text": "The prosecutor.",
+          "isCorrect": false,
+          "explanation": "The prosecutor is the other side of the case. The other side cannot give advice.",
+          "misconceptionCode": "prosecutor_can_advise_you"
+        },
+        {
+          "id": "court.01.010.c",
+          "text": "The judge.",
+          "isCorrect": false,
+          "explanation": "A judge decides the case. Giving advice would put the judge on one side.",
+          "misconceptionCode": "judge_can_advise_you"
+        },
+        {
+          "id": "court.01.010.d",
+          "text": "The clerk at the counter.",
+          "isCorrect": false,
+          "explanation": "Court staff can explain what a form is and where it goes. Telling anyone what to do is not allowed.",
+          "misconceptionCode": "clerk_can_advise_you"
+        }
+      ],
+      "hint": "Advice has to come from somebody whose job is the person charged.",
+      "principle": "Only your own lawyer can tell you what to do. Court clerks are not allowed to. A clerk will say what a form means. A clerk will not say what to put on it. Clerks work under that rule.",
+      "keyPhrase": {
+        "quote": "Advice comes from your side only.",
+        "gloss": "Everybody else can explain, not advise."
+      },
+      "scenario": {
+        "setup": "The clerk's counter on the first floor.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Should I check this box or not?"
+          },
+          {
+            "label": "CLERK",
+            "text": "I can tell you what the box means. I can't tell you what to pick."
+          },
+          {
+            "label": "YES",
+            "text": "You get an actual answer from somebody allowed to give one."
+          },
+          {
+            "label": "NO",
+            "text": "You guess, and the form comes back to be done again."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

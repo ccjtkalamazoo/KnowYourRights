@@ -1,0 +1,288 @@
+{
+  "districtId": "sentencing",
+  "name": "SENTENCING AND CUSTODY",
+  "blurb": "Sentences, fines, probation, parole, jail and getting out.",
+  "color": "#9ccfc4",
+  "order": "in-order",
+  "live": false,
+  "covers": [
+    "Sentencing",
+    "Fines and Fees",
+    "Restitution",
+    "Appeals",
+    "Probation",
+    "Probation Violations",
+    "Parole",
+    "Life in Custody",
+    "Loved One Inside",
+    "Getting Out"
+  ],
+  "chapters": [
+    {
+      "id": "sentencing.sentencing",
+      "name": "SENTENCING",
+      "micro": [
+        {
+          "id": "sentencing.sentencing.who-decides-your-sentence",
+          "name": "Who decides your sentence",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.sentencing.sentencing-guidelines",
+          "name": "Sentencing guidelines",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.sentencing.the-presentence-report",
+          "name": "The presentence report",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.sentencing.speaking-at-sentencing",
+          "name": "Speaking at sentencing",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.fines-and-fees",
+      "name": "FINES AND FEES",
+      "micro": [
+        {
+          "id": "sentencing.fines-and-fees.court-costs",
+          "name": "Court costs",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.fines-and-fees.when-you-cant-afford-to-pay",
+          "name": "When you can't afford to pay",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.fines-and-fees.payment-plans-and-community-service",
+          "name": "Payment plans and community service",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.restitution",
+      "name": "RESTITUTION",
+      "micro": [
+        {
+          "id": "sentencing.restitution.what-restitution-is",
+          "name": "What restitution is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.restitution.who-gets-paid",
+          "name": "Who gets paid",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.restitution.when-you-cant-pay-it",
+          "name": "When you can't pay it",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.appeals",
+      "name": "APPEALS",
+      "micro": [
+        {
+          "id": "sentencing.appeals.what-an-appeal-is",
+          "name": "What an appeal is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.appeals.appeal-deadlines",
+          "name": "Appeal deadlines",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.appeals.a-lawyer-for-your-appeal",
+          "name": "A lawyer for your appeal",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.probation",
+      "name": "PROBATION",
+      "micro": [
+        {
+          "id": "sentencing.probation.probation-officers",
+          "name": "Probation officers",
+          "file": "probation/probation-officers.json",
+          "live": false,
+          "questions": 4
+        },
+        {
+          "id": "sentencing.probation.probation-rules",
+          "name": "Probation rules",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.probation.ending-probation-early",
+          "name": "Ending probation early",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.probation-violations",
+      "name": "PROBATION VIOLATIONS",
+      "micro": [
+        {
+          "id": "sentencing.probation-violations.technical-or-new-crime",
+          "name": "Technical or new crime",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.probation-violations.violation-hearings",
+          "name": "Violation hearings",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.probation-violations.limits-on-jail-for-small-violations",
+          "name": "Limits on jail for small violations",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.parole",
+      "name": "PAROLE",
+      "micro": [
+        {
+          "id": "sentencing.parole.the-parole-board",
+          "name": "The parole board",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.parole.parole-rules",
+          "name": "Parole rules",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.parole.parole-or-probation",
+          "name": "Parole or probation",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.life-in-custody",
+      "name": "LIFE IN CUSTODY",
+      "micro": [
+        {
+          "id": "sentencing.life-in-custody.jail-or-prison",
+          "name": "Jail or prison",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.life-in-custody.medical-care-inside",
+          "name": "Medical care inside",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.life-in-custody.filing-a-grievance",
+          "name": "Filing a grievance",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.life-in-custody.religion-and-mail-rules",
+          "name": "Religion and mail rules",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.loved-one-inside",
+      "name": "LOVED ONE INSIDE",
+      "micro": [
+        {
+          "id": "sentencing.loved-one-inside.phone-calls-and-costs",
+          "name": "Phone calls and costs",
+          "file": "loved-one-inside/phone-calls-and-costs.json",
+          "live": false,
+          "questions": 1
+        },
+        {
+          "id": "sentencing.loved-one-inside.visits",
+          "name": "Visits",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.loved-one-inside.sending-money-and-mail",
+          "name": "Sending money and mail",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.loved-one-inside.finding-someone-in-jail",
+          "name": "Finding someone in jail",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "sentencing.getting-out",
+      "name": "GETTING OUT",
+      "micro": [
+        {
+          "id": "sentencing.getting-out.release-day",
+          "name": "Release day",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.getting-out.getting-your-id-back",
+          "name": "Getting your ID back",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.getting-out.refunds-on-phone-and-commissary-money",
+          "name": "Refunds on phone and commissary money",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "sentencing.getting-out.help-after-release",
+          "name": "Help after release",
+          "file": null,
+          "live": false
+        }
+      ]
+    }
+  ]
+}

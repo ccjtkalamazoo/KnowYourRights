@@ -1,0 +1,246 @@
+{
+  "chapterId": "court.jury-duty.reaching-a-verdict",
+  "districtId": "court",
+  "name": "Reaching a verdict",
+  "safetyNote": "Only adults 18 and older serve on juries. Real jury letters come from a court in the mail. A call or text that demands money for missed jury duty is a scam.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.03.027",
+      "version": 1,
+      "q": "You are on a jury, and the trial breaks for the night. What does the judge's rule say about looking up the case online at home?",
+      "options": [
+        {
+          "id": "court.03.027.a",
+          "text": "Research of any kind waits until jury service ends.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.027.b",
+          "text": "Research at home is fine, just not in court.",
+          "isCorrect": false,
+          "explanation": "The rule covers everywhere, including home, until jury service is over.",
+          "misconceptionCode": "home_research_allowed"
+        },
+        {
+          "id": "court.03.027.c",
+          "text": "Reading the news is fine, just not social media.",
+          "isCorrect": false,
+          "explanation": "News reports about the case are off limits too.",
+          "misconceptionCode": "news_is_ok_for_jurors"
+        },
+        {
+          "id": "court.03.027.d",
+          "text": "Looking things up is fine after the first day.",
+          "isCorrect": false,
+          "explanation": "The rule lasts the whole trial, not just the first day.",
+          "misconceptionCode": "research_ok_after_day_one"
+        }
+      ],
+      "hint": "Each side needs a chance to respond to every piece of evidence.",
+      "principle": "Michigan judges tell jurors not to research anything about the case, online or any other way, including the people, lawyers, and topics involved. Jurors also cannot talk about the case with anyone, even family, until jury service ends. Evidence has to come out in court, where both sides can answer it.",
+      "keyPhrase": {
+        "quote": "Jurors decide only on evidence heard in court.",
+        "gloss": "That includes the news, social media, and talking with family."
+      },
+      "setting": "home",
+      "questionType": "line"
+    },
+    {
+      "id": "court.03.028",
+      "version": 1,
+      "q": "Your cousin is on a jury and has a question for a witness. How can the question get asked?",
+      "options": [
+        {
+          "id": "court.03.028.a",
+          "text": "Your cousin can write it down, and the judge may ask it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.028.b",
+          "text": "Your cousin can call it out from the jury box.",
+          "isCorrect": false,
+          "explanation": "Jurors never speak to witnesses directly. Questions go through the judge.",
+          "misconceptionCode": "jurors_question_aloud"
+        },
+        {
+          "id": "court.03.028.c",
+          "text": "Your cousin can never ask a witness anything.",
+          "isCorrect": false,
+          "explanation": "Michigan judges may allow juror questions, as long as the judge asks them.",
+          "misconceptionCode": "jurors_never_ask"
+        },
+        {
+          "id": "court.03.028.d",
+          "text": "Your cousin can ask a lawyer to add it at the break.",
+          "isCorrect": false,
+          "explanation": "Jurors cannot talk with the lawyers about the case. Questions go through the judge.",
+          "misconceptionCode": "juror_can_talk_to_lawyers"
+        }
+      ],
+      "hint": "Jurors never speak directly to witnesses.",
+      "principle": "Michigan judges may let jurors ask witnesses questions. When allowed, jurors wait until both sides finish, write the question down, and the judge reads it after the lawyers get a chance to object. If a question is not asked, the judge decided the law did not allow it. Judges may also let jurors take notes.",
+      "keyPhrase": {
+        "quote": "Juror questions go through the judge.",
+        "gloss": "The lawyers get a chance to object before the judge asks."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.029",
+      "version": 1,
+      "q": "In Michigan, you are watching the end of a criminal trial with 12 jurors. How many jurors must agree on the verdict?",
+      "options": [
+        {
+          "id": "court.03.029.a",
+          "text": "All 12 of the jurors.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.029.b",
+          "text": "A majority, 7 of the 12.",
+          "isCorrect": false,
+          "explanation": "A simple majority is never enough for a criminal verdict in Michigan.",
+          "misconceptionCode": "majority_verdict"
+        },
+        {
+          "id": "court.03.029.c",
+          "text": "10 of the 12 jurors.",
+          "isCorrect": false,
+          "explanation": "Criminal verdicts must be unanimous. Split verdicts like 10 to 2 are not allowed.",
+          "misconceptionCode": "ten_of_twelve_verdict"
+        },
+        {
+          "id": "court.03.029.d",
+          "text": "Two thirds, 8 of the 12.",
+          "isCorrect": false,
+          "explanation": "Every juror has to agree, whether the verdict is guilty or not guilty.",
+          "misconceptionCode": "two_thirds_verdict"
+        }
+      ],
+      "hint": "Think about how sure a criminal jury has to be.",
+      "principle": "Michigan criminal verdicts must be unanimous, whether guilty or not guilty. Felony juries have 12 people and misdemeanor juries have 6. Civil cases work differently: 6 jurors, and 5 must agree.",
+      "keyPhrase": {
+        "quote": "Criminal verdicts need every juror.",
+        "gloss": "Felony juries have 12 people, and every one has to agree."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.030",
+      "version": 1,
+      "q": "The jury in a family friend's trial cannot agree on a verdict, no matter how long the jury talks. What happens next?",
+      "options": [
+        {
+          "id": "court.03.030.a",
+          "text": "The trial ends, and the case may be tried again.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.030.b",
+          "text": "A not guilty verdict, and the case ends.",
+          "isCorrect": false,
+          "explanation": "A jury that cannot agree has reached no verdict at all, guilty or not guilty.",
+          "misconceptionCode": "hung_jury_means_acquittal"
+        },
+        {
+          "id": "court.03.030.c",
+          "text": "A verdict decided by the judge alone.",
+          "isCorrect": false,
+          "explanation": "The judge does not take over the jury's decision. The judge can end the trial instead.",
+          "misconceptionCode": "judge_breaks_deadlock"
+        },
+        {
+          "id": "court.03.030.d",
+          "text": "A verdict for the side with more votes.",
+          "isCorrect": false,
+          "explanation": "Criminal verdicts must be unanimous, so more votes on one side does not decide anything.",
+          "misconceptionCode": "majority_wins_deadlock"
+        }
+      ],
+      "hint": "Think about what a criminal verdict needs from every juror.",
+      "principle": "A jury that cannot agree is called a hung jury. The judge can declare a mistrial, and the case can be tried again with a new jury. Michigan courts treat a hung jury as a clear reason for a mistrial, and a new trial after one does not count as being tried twice for the same crime.",
+      "keyPhrase": {
+        "quote": "A hung jury means no verdict, not a win.",
+        "gloss": "A new jury can hear the case again."
+      },
+      "setting": "facility",
+      "questionType": "afterward"
+    },
+    {
+      "id": "court.01.004",
+      "version": 2,
+      "q": "A shoplifting charge against you in Michigan is going to trial with a jury. Which of these does the jury decide?",
+      "options": [
+        {
+          "id": "court.01.004.a",
+          "text": "Whether you did it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.004.b",
+          "text": "How long you go to jail.",
+          "isCorrect": false,
+          "explanation": "In Michigan the judge sets the sentence at a separate hearing after the verdict.",
+          "misconceptionCode": "jury_sets_the_sentence"
+        },
+        {
+          "id": "court.01.004.c",
+          "text": "What the law means.",
+          "isCorrect": false,
+          "explanation": "The judge gives the jury the law in writing. The jury applies it.",
+          "misconceptionCode": "jury_interprets_the_law"
+        },
+        {
+          "id": "court.01.004.d",
+          "text": "Whether the charge was fair.",
+          "isCorrect": false,
+          "explanation": "A jury does not review the decision to charge. That was made long before by the prosecutor.",
+          "misconceptionCode": "jury_reviews_the_charge"
+        }
+      ],
+      "hint": "A jury answers one question, and it is a question about facts.",
+      "principle": "A jury decides one thing. Was the case proved. Not the sentence. Not what the law means. In Michigan a felony jury has 12 people. A misdemeanor jury has 6.",
+      "keyPhrase": {
+        "quote": "One question, and it is about facts.",
+        "gloss": "Did it happen, and did this person do it."
+      },
+      "scenario": {
+        "setup": "A jury summons came in the post for your uncle.",
+        "lines": [
+          {
+            "label": "UNCLE",
+            "text": "I'm not deciding how long somebody goes away for. I'll get out of it."
+          },
+          {
+            "label": "YOU",
+            "text": "That part isn't yours. The judge does that."
+          },
+          {
+            "label": "YES",
+            "text": "He turns up knowing what he is actually being asked to decide."
+          },
+          {
+            "label": "NO",
+            "text": "He tries to get excused over a job that was never his."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

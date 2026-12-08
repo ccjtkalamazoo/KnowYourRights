@@ -1,0 +1,515 @@
+{
+  "chapterId": "court.public-defenders.getting-a-free-lawyer",
+  "districtId": "court",
+  "name": "Getting a free lawyer",
+  "safetyNote": "Nothing here is legal advice, and nothing here tells you what to do. It tells you who does what in a courtroom. Six of these questions say \"in Michigan\" because those rules are Michigan's own choice and other states do it differently. The rest are the same everywhere in the country.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.01.012",
+      "version": 2,
+      "q": "The court gave your brother a lawyer because the family cannot pay. Whose side is that lawyer on?",
+      "options": [
+        {
+          "id": "court.01.012.a",
+          "text": "Your brother's.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.012.b",
+          "text": "The court's.",
+          "isCorrect": false,
+          "explanation": "Being appointed by the court does not make the court the client. The client is the person being defended.",
+          "misconceptionCode": "appointed_lawyer_serves_the_court"
+        },
+        {
+          "id": "court.01.012.c",
+          "text": "The county's, since the county pays.",
+          "isCorrect": false,
+          "explanation": "Who signs the check and who the client is are two different things.",
+          "misconceptionCode": "payer_is_the_client"
+        },
+        {
+          "id": "court.01.012.d",
+          "text": "Nobody's.",
+          "isCorrect": false,
+          "explanation": "An appointed lawyer has exactly one client, and it is the person being defended.",
+          "misconceptionCode": "appointed_lawyer_is_neutral"
+        }
+      ],
+      "hint": "Ask who the lawyer has to keep secrets for.",
+      "principle": "An appointed lawyer is paid by the county and works for the client. Those are two different things. The client gets the same duties as somebody who paid. Loyalty. Secrets kept. A lawyer's best work.",
+      "keyPhrase": {
+        "quote": "Paid by the county, working for the client.",
+        "gloss": "Who pays is not whose side the lawyer is on."
+      },
+      "scenario": {
+        "setup": "The kitchen. Your aunt is explaining the lawyer the court gave your cousin.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "If the county's paying, whose side is she really on?"
+          },
+          {
+            "label": "AUNT",
+            "text": "His. That part doesn't change."
+          },
+          {
+            "label": "YES",
+            "text": "The family starts telling the lawyer everything she needs."
+          },
+          {
+            "label": "NO",
+            "text": "Everybody treats her as an outsider and holds things back."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.013",
+      "version": 1,
+      "q": "A friend tells you a court-appointed lawyer is not a real lawyer. What is a court-appointed lawyer?",
+      "options": [
+        {
+          "id": "court.01.013.a",
+          "text": "A licensed lawyer, the same as any other.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.013.b",
+          "text": "A lawyer still in training.",
+          "isCorrect": false,
+          "explanation": "Appointed lawyers hold a license. Many have done more trials than one you could hire.",
+          "misconceptionCode": "appointed_means_trainee"
+        },
+        {
+          "id": "court.01.013.c",
+          "text": "Somebody from the court, not a lawyer.",
+          "isCorrect": false,
+          "explanation": "Appointed counsel is a lawyer with a license who works for you, not somebody employed by the court.",
+          "misconceptionCode": "appointed_counsel_is_staff"
+        },
+        {
+          "id": "court.01.013.d",
+          "text": "A lawyer you pick from a list.",
+          "isCorrect": false,
+          "explanation": "You get a lawyer. Michigan courts have said you do not get to pick which one.",
+          "misconceptionCode": "you_choose_appointed_counsel"
+        }
+      ],
+      "hint": "One of these is about the lawyer, not how the lawyer was assigned.",
+      "principle": "An appointed lawyer went to law school and passed the bar. Same license as any other lawyer. Michigan courts have said this: you get a lawyer, but you do not get to pick which one.",
+      "keyPhrase": {
+        "quote": "Appointed is how you were assigned, not a kind of lawyer.",
+        "gloss": "Same license."
+      },
+      "scenario": {
+        "setup": "The bus home from school.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "Public defenders aren't real lawyers though."
+          },
+          {
+            "label": "YOU",
+            "text": "They passed the same bar exam as everybody else."
+          },
+          {
+            "label": "IF HE LISTENS",
+            "text": "He works with the lawyer the court gives him."
+          },
+          {
+            "label": "IF HE DOESN'T",
+            "text": "He turns the lawyer down and speaks for himself."
+          }
+        ]
+      },
+      "setting": "school",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.014",
+      "version": 2,
+      "q": "You and your appointed lawyer keep disagreeing and you want a different one. What can you do?",
+      "options": [
+        {
+          "id": "court.01.014.a",
+          "text": "Ask the court, and explain why.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.014.b",
+          "text": "Pick a different one from the county's list.",
+          "isCorrect": false,
+          "explanation": "You do not get to pick an appointed lawyer from a list. The court assigns one.",
+          "misconceptionCode": "you_choose_appointed_counsel"
+        },
+        {
+          "id": "court.01.014.c",
+          "text": "Nothing. Appointed means stuck.",
+          "isCorrect": false,
+          "explanation": "You can ask the court for a different lawyer when there is a real problem.",
+          "misconceptionCode": "appointed_means_stuck"
+        },
+        {
+          "id": "court.01.014.d",
+          "text": "Fire your lawyer the way you would one you paid.",
+          "isCorrect": false,
+          "explanation": "An appointed lawyer is changed through the court, not fired the way a hired lawyer can be.",
+          "misconceptionCode": "appointed_can_be_fired_freely"
+        }
+      ],
+      "hint": "You can raise it. You cannot go shopping.",
+      "principle": "Michigan courts have said you get a lawyer, not the lawyer you want. You can ask the court for a different one. You have to give a reason. Not liking the advice is usually not enough. Not being able to work together at all is different.",
+      "keyPhrase": {
+        "quote": "You get a lawyer. You do not get to shop.",
+        "gloss": "A real problem is worth raising with the court."
+      },
+      "scenario": {
+        "setup": "A friend is fed up with the lawyer her family was given.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "We asked for a different one and they just said no."
+          },
+          {
+            "label": "YOU",
+            "text": "Did anybody tell the court why?"
+          },
+          {
+            "label": "YES",
+            "text": "The actual reason goes to the court and gets looked at."
+          },
+          {
+            "label": "NO",
+            "text": "The family stays unhappy and the judge never hears about it."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.015",
+      "version": 2,
+      "q": "Your class is watching a criminal trial. Which person in the courtroom argues for the defendant?",
+      "options": [
+        {
+          "id": "court.01.015.a",
+          "text": "The defense lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.015.b",
+          "text": "The judge.",
+          "isCorrect": false,
+          "explanation": "The judge runs the rules for both sides and argues for neither.",
+          "misconceptionCode": "judge_serves_the_defendant"
+        },
+        {
+          "id": "court.01.015.c",
+          "text": "Whoever the defendant brought along.",
+          "isCorrect": false,
+          "explanation": "Family can be there and can speak at sentencing. Family cannot argue the case.",
+          "misconceptionCode": "family_can_speak_for_you"
+        },
+        {
+          "id": "court.01.015.d",
+          "text": "Nobody but the defendant.",
+          "isCorrect": false,
+          "explanation": "A defendant can choose to go without one, but there is normally a lawyer whose whole job is this.",
+          "misconceptionCode": "no_advocate_without_paying"
+        }
+      ],
+      "hint": "Everybody in the room has one job. Which one is arguing for the defendant?",
+      "principle": "One person in that room argues for the defendant. That is the defense lawyer. The judge is neutral. The prosecutor is the other side. Everybody else works for the court.",
+      "keyPhrase": {
+        "quote": "One person argues for the defendant.",
+        "gloss": "Everybody else has a different job."
+      },
+      "scenario": {
+        "setup": "School trip. First time in a courtroom, looking around.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "There's like eight people up there. Which one's for him?"
+          },
+          {
+            "label": "TEACHER",
+            "text": "The one sitting next to him."
+          }
+        ],
+        "note": "One person in that room argues your side. Everybody else has a different job."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.016",
+      "version": 1,
+      "q": "In Michigan you are charged with a crime that could mean jail time, and there is no money for a lawyer. What happens?",
+      "options": [
+        {
+          "id": "court.01.016.a",
+          "text": "The court appoints one for you.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.016.b",
+          "text": "You go without one.",
+          "isCorrect": false,
+          "explanation": "Not being able to pay is the reason you get one. Not a reason to go without.",
+          "misconceptionCode": "no_money_no_lawyer"
+        },
+        {
+          "id": "court.01.016.c",
+          "text": "You get one only if it is a felony.",
+          "isCorrect": false,
+          "explanation": "In Michigan it turns on whether jail is possible, not on whether the charge is labelled a felony.",
+          "misconceptionCode": "only_felonies_get_counsel"
+        },
+        {
+          "id": "court.01.016.d",
+          "text": "Your family has to find the money.",
+          "isCorrect": false,
+          "explanation": "Nobody has to borrow money. That is the entire point of appointed counsel.",
+          "misconceptionCode": "family_must_find_the_money"
+        }
+      ],
+      "hint": "This is the criminal side of the courthouse.",
+      "principle": "Free lawyers are for criminal charges only. In Michigan you get one any time jail is possible. That is more than the law requires. The US Supreme Court set a lower floor. So a state can give less than Michigan does.",
+      "keyPhrase": {
+        "quote": "A free lawyer is a criminal-case thing.",
+        "gloss": "And only when jail is on the table."
+      },
+      "scenario": {
+        "setup": "Your neighbor has court next week and no money for a lawyer.",
+        "lines": [
+          {
+            "label": "NEIGHBOR",
+            "text": "I'll just explain it myself. I can't pay anybody."
+          },
+          {
+            "label": "YOU",
+            "text": "If jail's possible they have to appoint one. You have to ask."
+          },
+          {
+            "label": "IF HE ASKS",
+            "text": "He asks at the first hearing and somebody is appointed."
+          },
+          {
+            "label": "IF HE DOESN'T",
+            "text": "He goes in alone because he assumed no money meant no lawyer."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.017",
+      "version": 2,
+      "q": "Your uncle is facing a criminal charge in Michigan and asks the court for a lawyer. What does your uncle have to show?",
+      "options": [
+        {
+          "id": "court.01.017.a",
+          "text": "Being unable to afford one.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.017.b",
+          "text": "Being innocent.",
+          "isCorrect": false,
+          "explanation": "Whether the crime happened is the whole case. It has nothing to do with getting a lawyer.",
+          "misconceptionCode": "innocence_qualifies_you"
+        },
+        {
+          "id": "court.01.017.c",
+          "text": "A serious enough charge.",
+          "isCorrect": false,
+          "explanation": "The court works out whether jail is possible. Nobody has to argue the stakes.",
+          "misconceptionCode": "you_must_prove_seriousness"
+        },
+        {
+          "id": "court.01.017.d",
+          "text": "Trying to hire one first.",
+          "isCorrect": false,
+          "explanation": "Nobody has to try hiring a lawyer first. The only question is whether one is affordable.",
+          "misconceptionCode": "must_try_hiring_first"
+        }
+      ],
+      "hint": "The word is afford, not innocent.",
+      "principle": "The test is money. Michigan lists what a court looks at. What you earn. What you own. What you have to pay out. It is usually a short form. Nobody asks what happened.",
+      "keyPhrase": {
+        "quote": "The test is money, not guilt.",
+        "gloss": "Nobody is asking what happened."
+      },
+      "scenario": {
+        "setup": "Filling in a form at the counter before a hearing.",
+        "lines": [
+          {
+            "label": "NEIGHBOR",
+            "text": "Does it matter what I'm charged with?"
+          },
+          {
+            "label": "CLERK",
+            "text": "Not on this form. It's asking what you earn."
+          },
+          {
+            "label": "YES",
+            "text": "The money questions get answered and the lawyer gets appointed."
+          },
+          {
+            "label": "NO",
+            "text": "He writes about the case on a form nobody reads for that, and it goes back."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.018",
+      "version": 2,
+      "q": "In Michigan, your friend's mom is charged with a crime and cannot afford a lawyer. When is the first chance to ask for one?",
+      "options": [
+        {
+          "id": "court.01.018.a",
+          "text": "At the first court appearance.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.018.b",
+          "text": "Once a trial date is set.",
+          "isCorrect": false,
+          "explanation": "Most of what matters happens long before a trial date exists.",
+          "misconceptionCode": "counsel_is_for_trials"
+        },
+        {
+          "id": "court.01.018.c",
+          "text": "After you have been convicted.",
+          "isCorrect": false,
+          "explanation": "A lawyer helps most before choices get made, not after.",
+          "misconceptionCode": "counsel_comes_after_conviction"
+        },
+        {
+          "id": "court.01.018.d",
+          "text": "Whenever the court offers.",
+          "isCorrect": false,
+          "explanation": "The court is supposed to ask, and asking yourself is available whether or not anybody offers.",
+          "misconceptionCode": "wait_to_be_offered"
+        }
+      ],
+      "hint": "The earliest chance is a real answer here.",
+      "principle": "Michigan rules say the court has to ask at your first hearing. It has to ask if you want a lawyer and if you can pay. That first hearing is where the charge is read and bond is set. So it matters that somebody is on your side by then.",
+      "keyPhrase": {
+        "quote": "The first hearing is the time to ask.",
+        "gloss": "The court is supposed to ask you too."
+      },
+      "scenario": {
+        "setup": "Your cousin's first appearance. The family is watching.",
+        "lines": [
+          {
+            "label": "JUDGE",
+            "text": "Do you want a lawyer, and can you afford one?"
+          },
+          {
+            "label": "COUSIN",
+            "text": "I'll just handle it myself."
+          },
+          {
+            "label": "YES",
+            "text": "He says yes, and somebody is on his side before bond gets set."
+          },
+          {
+            "label": "NO",
+            "text": "The first decisions in the case happen with nobody arguing for him."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.019",
+      "version": 2,
+      "q": "Nobody is charged with a crime. A store is suing your mom over money it says is owed, and there is no money for a lawyer. What does the court give your mom?",
+      "options": [
+        {
+          "id": "court.01.019.a",
+          "text": "Nothing.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.019.b",
+          "text": "A free lawyer, the same as in a criminal case.",
+          "isCorrect": false,
+          "explanation": "A lawyer paid for by the court is for criminal charges, not money disputes. Anyone can still hire one.",
+          "misconceptionCode": "free_counsel_in_every_case"
+        },
+        {
+          "id": "court.01.019.c",
+          "text": "A free lawyer if the amount is big enough.",
+          "isCorrect": false,
+          "explanation": "The size of the claim does not switch on a right that is not there in the first place.",
+          "misconceptionCode": "counsel_turns_on_the_amount"
+        },
+        {
+          "id": "court.01.019.d",
+          "text": "Extra time to find one.",
+          "isCorrect": false,
+          "explanation": "The deadline to answer keeps running whether or not you have a lawyer.",
+          "misconceptionCode": "court_pauses_to_find_counsel"
+        }
+      ],
+      "hint": "Nobody is trying to put anyone in jail here.",
+      "principle": "There are two systems. A criminal charge means the state wants to punish you. If jail is possible, the court gives you a lawyer. Being sued means somebody wants money. No jail, so the court does not give you one. You can still hire a lawyer. Most people just cannot afford it. More than half of adults think a free one comes with any case. Michigan does appoint lawyers in a few civil cases, like when the state tries to take a child.",
+      "keyPhrase": {
+        "quote": "The court only appoints a lawyer for a crime.",
+        "gloss": "You can hire one for a money case. Nobody gives you one."
+      },
+      "scenario": {
+        "setup": "An envelope on the kitchen table. Somebody is suing your mom over money owed.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "It says 21 days. Do we get a lawyer for this?"
+          },
+          {
+            "label": "MOM",
+            "text": "Only if we pay for one. The court gives you a lawyer for a crime, not for money."
+          },
+          {
+            "label": "IF SHE ANSWERS",
+            "text": "She answers in time."
+          },
+          {
+            "label": "IF SHE DOESN'T",
+            "text": "The deadline passes and the other side wins without a hearing."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    }
+  ]
+}

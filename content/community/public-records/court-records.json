@@ -1,0 +1,266 @@
+{
+  "chapterId": "community.public-records.court-records",
+  "districtId": "community",
+  "name": "Court records",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.021",
+      "version": 1,
+      "q": "You want to look at the file on an adult criminal case. What do you have to show to see it?",
+      "options": [
+        {
+          "id": "court.02.021.a",
+          "text": "Nothing. Most of it is public.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.021.b",
+          "text": "That you are related to somebody in it.",
+          "isCorrect": false,
+          "explanation": "You do not have to be connected to a case to read the file.",
+          "misconceptionCode": "access_needs_a_connection"
+        },
+        {
+          "id": "court.02.021.c",
+          "text": "A reason the court accepts.",
+          "isCorrect": false,
+          "explanation": "No reason is required for an adult criminal file. Most of it is simply public.",
+          "misconceptionCode": "must_justify_looking"
+        },
+        {
+          "id": "court.02.021.d",
+          "text": "A lawyer's letter.",
+          "isCorrect": false,
+          "explanation": "You can ask at the counter yourself. No lawyer is involved.",
+          "misconceptionCode": "access_needs_a_lawyer"
+        }
+      ],
+      "hint": "Court is public, and so is most of the paperwork.",
+      "principle": "Adult criminal files are mostly public. You can go to the clerk's office and ask to see one. Some things inside a file are sealed. The file itself is open. It is the same idea as an open courtroom, put on paper.",
+      "keyPhrase": {
+        "quote": "Adult case files are mostly public.",
+        "gloss": "You do not need a reason."
+      },
+      "scenario": {
+        "setup": "The clerk's counter, with a case number on a scrap of paper.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Do I have to explain why I want it?"
+          },
+          {
+            "label": "CLERK",
+            "text": "No. Have a seat and I'll pull it."
+          },
+          {
+            "label": "YES",
+            "text": "You read it yourself instead of relying on what somebody told you."
+          },
+          {
+            "label": "NO",
+            "text": "You never ask, assuming you would have to justify it."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.022",
+      "version": 1,
+      "q": "In Michigan, who can look at a juvenile's court record?",
+      "options": [
+        {
+          "id": "court.02.022.a",
+          "text": "Only people with a real reason.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.022.b",
+          "text": "Anybody, the same as an adult case.",
+          "isCorrect": false,
+          "explanation": "Adult files are mostly public. Michigan juvenile files are not, and have not been since 2021.",
+          "misconceptionCode": "all_files_are_public"
+        },
+        {
+          "id": "court.02.022.c",
+          "text": "Only the kid and the parents.",
+          "isCorrect": false,
+          "explanation": "The list is wider than the family. It includes lawyers, police, the court and others.",
+          "misconceptionCode": "only_family_can_see_it"
+        },
+        {
+          "id": "court.02.022.d",
+          "text": "Nobody at all, ever.",
+          "isCorrect": false,
+          "explanation": "They are not sealed absolutely. People with a real reason can be allowed access.",
+          "misconceptionCode": "juvenile_records_are_sealed_absolutely"
+        }
+      ],
+      "hint": "Fewer than for an adult file. More than nobody.",
+      "principle": "Michigan juvenile records are open only to people the court says have a real reason. That list takes in the young person, a parent, a lawyer, the court, police, and a prosecutor. It is not a closed list. Anybody else has to ask the court.",
+      "keyPhrase": {
+        "quote": "Juvenile records need a real reason.",
+        "gloss": "Not open to all, not shut to all."
+      },
+      "scenario": {
+        "setup": "A form at school asking about court history.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Should I put down the juvenile thing? They'll find it anyway."
+          },
+          {
+            "label": "COUNSELOR",
+            "text": "Not in Michigan. Not a juvenile case."
+          },
+          {
+            "label": "YES",
+            "text": "You answer what is actually being asked."
+          },
+          {
+            "label": "NO",
+            "text": "You volunteer something nobody could have found."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.023",
+      "version": 2,
+      "q": "A friend says it is easy to look up a Michigan kid's juvenile case online. Is that true?",
+      "options": [
+        {
+          "id": "court.02.023.a",
+          "text": "No, not anymore.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.023.b",
+          "text": "Yes, juvenile cases are public here.",
+          "isCorrect": false,
+          "explanation": "Michigan closed juvenile records in 2021. Before that it was one of the few states where this was possible.",
+          "misconceptionCode": "juvenile_records_still_public"
+        },
+        {
+          "id": "court.02.023.c",
+          "text": "Only if the kid was charged as an adult.",
+          "isCorrect": false,
+          "explanation": "Being charged as an adult moves a case. It is not what makes an old juvenile record searchable.",
+          "misconceptionCode": "adult_charge_opens_the_record"
+        },
+        {
+          "id": "court.02.023.d",
+          "text": "Only after the case is finished.",
+          "isCorrect": false,
+          "explanation": "Finishing a case does not open the file to the public.",
+          "misconceptionCode": "closed_case_opens_the_file"
+        }
+      ],
+      "hint": "This changed recently, and a lot of adults have not caught up.",
+      "principle": "Michigan used to be one of a few states where juvenile records were public. A law signed in 2021 changed that. Now only people with a real reason can get them. Plenty of adults still think the old rule holds. So a person who says a juvenile case can be looked up may be describing a rule that is gone.",
+      "keyPhrase": {
+        "quote": "Michigan closed juvenile records in 2021.",
+        "gloss": "What was true before is not true now."
+      },
+      "scenario": {
+        "setup": "A group chat, somebody being confidently wrong.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "You can just search anybody's juvenile case, my cousin did it."
+          },
+          {
+            "label": "YOU",
+            "text": "Not since 2021 you can't."
+          },
+          {
+            "label": "IF IT STOPS THERE",
+            "text": "Nobody panics about something that is not findable."
+          },
+          {
+            "label": "IF IT DOESN'T",
+            "text": "A rumor about an old rule follows somebody around for years."
+          }
+        ]
+      },
+      "setting": "phone",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.024",
+      "version": 1,
+      "q": "You want a written copy of everything that was said at a hearing. What do you have to do?",
+      "options": [
+        {
+          "id": "court.02.024.a",
+          "text": "Order a transcript and pay for it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.024.b",
+          "text": "Ask the clerk for a printout.",
+          "isCorrect": false,
+          "explanation": "A clerk can pull a file. Making a written copy is separate work somebody gets paid for.",
+          "misconceptionCode": "record_prints_on_demand"
+        },
+        {
+          "id": "court.02.024.c",
+          "text": "Ask the court reporter for the file.",
+          "isCorrect": false,
+          "explanation": "The reporter produces a transcript when one is ordered and paid for, rather than handing over a file.",
+          "misconceptionCode": "reporter_hands_it_over"
+        },
+        {
+          "id": "court.02.024.d",
+          "text": "Nothing. Recordings are free online.",
+          "isCorrect": false,
+          "explanation": "Michigan hearings are not posted online for anybody to replay.",
+          "misconceptionCode": "hearings_are_online_free"
+        }
+      ],
+      "hint": "The record exists. Getting a copy is a separate thing.",
+      "principle": "Everything said gets recorded. Turning that into a written copy is work somebody has to be paid for. Michigan sets the price by law. It is up to $3.75 a page, with a $50 minimum. So a short hearing costs fifty dollars. A long one costs a lot more. The record is public. The copy is not free.",
+      "keyPhrase": {
+        "quote": "The record is public. The copy costs money.",
+        "gloss": "At least fifty dollars in Michigan."
+      },
+      "scenario": {
+        "setup": "An argument at home about exactly what the judge said last month.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "One of us is remembering it wrong. Is there a recording?"
+          },
+          {
+            "label": "AUNT",
+            "text": "There's a transcript. You order it and you pay for it."
+          },
+          {
+            "label": "YES",
+            "text": "Somebody orders it and the argument ends."
+          },
+          {
+            "label": "NO",
+            "text": "The family keeps arguing about something that was written down."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

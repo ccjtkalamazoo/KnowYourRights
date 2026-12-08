@@ -1,0 +1,487 @@
+{
+  "chapterId": "court.public-defenders.you-and-your-lawyer",
+  "districtId": "court",
+  "name": "You and your lawyer",
+  "safetyNote": "Nothing here is legal advice, and nothing here tells you what to do. It tells you who does what in a courtroom. Six of these questions say \"in Michigan\" because those rules are Michigan's own choice and other states do it differently. The rest are the same everywhere in the country.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.01.020",
+      "version": 2,
+      "q": "The prosecutor offers you a plea deal on a theft charge. Your lawyer says take it, and you do not want to. Who decides?",
+      "options": [
+        {
+          "id": "court.01.020.a",
+          "text": "You do.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.020.b",
+          "text": "Your lawyer.",
+          "isCorrect": false,
+          "explanation": "Advice is your lawyer's job. The choice is not.",
+          "misconceptionCode": "lawyer_decides_the_plea"
+        },
+        {
+          "id": "court.01.020.c",
+          "text": "The judge.",
+          "isCorrect": false,
+          "explanation": "The judge takes a plea. The judge does not choose it for you.",
+          "misconceptionCode": "judge_settles_it"
+        },
+        {
+          "id": "court.01.020.d",
+          "text": "Both of you, together.",
+          "isCorrect": false,
+          "explanation": "Your lawyer can disagree out loud and still has to enter what you decided.",
+          "misconceptionCode": "plea_needs_agreement"
+        }
+      ],
+      "hint": "Whose case is it?",
+      "principle": "Michigan rules for lawyers are clear. In a criminal case the lawyer must do what the client decides about three things. The plea. Giving up a jury. Whether to take the stand. Your lawyer's job is making sure you understand the choice.",
+      "keyPhrase": {
+        "quote": "The plea is your call.",
+        "gloss": "Your lawyer advises. You decide."
+      },
+      "scenario": {
+        "setup": "A courtroom drama is on. A lawyer just takes a deal for the client.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Can a lawyer even do that?"
+          },
+          {
+            "label": "AUNT",
+            "text": "Not in real life. That one's the client's call."
+          }
+        ],
+        "note": "The plea belongs to the client, even when the lawyer disagrees out loud."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.021",
+      "version": 2,
+      "q": "You are watching your cousin's trial, and the defense lawyer skips a question your cousin wanted asked. Who decides how the trial is run?",
+      "options": [
+        {
+          "id": "court.01.021.a",
+          "text": "The lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.021.b",
+          "text": "Your cousin.",
+          "isCorrect": false,
+          "explanation": "The big choices belong to the client. How to run the questioning is professional judgment.",
+          "misconceptionCode": "client_directs_the_trial"
+        },
+        {
+          "id": "court.01.021.c",
+          "text": "The judge.",
+          "isCorrect": false,
+          "explanation": "The judge rules on objections. The judge does not decide either side's questions.",
+          "misconceptionCode": "judge_runs_the_questioning"
+        },
+        {
+          "id": "court.01.021.d",
+          "text": "Whoever is paying.",
+          "isCorrect": false,
+          "explanation": "Paying buys a lawyer, not control of the tactics.",
+          "misconceptionCode": "payer_controls_strategy"
+        }
+      ],
+      "hint": "Some calls belong to the client. This is not one of the three.",
+      "principle": "Three choices belong to the client. The plea, the jury, and whether to take the stand. Which witnesses to call is the lawyer's call. So is what to ask. That split is written into the rules. A question left out may have been left out on purpose. Asking why is fair.",
+      "keyPhrase": {
+        "quote": "Three decisions are the client's. The tactics are the lawyer's.",
+        "gloss": "A skipped question may have been skipped on purpose."
+      },
+      "scenario": {
+        "setup": "A break in the hallway during your friend's brother's trial.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "The lawyer never asked about the messages. My brother told her to."
+          },
+          {
+            "label": "YOU",
+            "text": "Ask her why before you decide she forgot."
+          },
+          {
+            "label": "YES",
+            "text": "He gets the reasoning and stays in the loop."
+          },
+          {
+            "label": "NO",
+            "text": "He stops telling his lawyer anything for the rest of the trial."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.022",
+      "version": 2,
+      "q": "Your aunt's trial is two weeks away. Which of these is your aunt's decision, not the lawyer's?",
+      "options": [
+        {
+          "id": "court.01.022.a",
+          "text": "Whether to get up and testify.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.022.b",
+          "text": "Which witnesses get called.",
+          "isCorrect": false,
+          "explanation": "Which witnesses to call is professional judgment, and it belongs to the lawyer.",
+          "misconceptionCode": "client_picks_witnesses"
+        },
+        {
+          "id": "court.01.022.c",
+          "text": "What questions get asked.",
+          "isCorrect": false,
+          "explanation": "What gets asked is tactics. Also the lawyer's.",
+          "misconceptionCode": "client_writes_questions"
+        },
+        {
+          "id": "court.01.022.d",
+          "text": "Which judge hears the case.",
+          "isCorrect": false,
+          "explanation": "Nobody picks a judge. Cases get assigned.",
+          "misconceptionCode": "you_can_pick_the_judge"
+        }
+      ],
+      "hint": "There are exactly three decisions on the client's list, and one of these is on it.",
+      "principle": "Three choices belong to the client. The plea. Giving up a jury. Whether to take the stand. Everything else is the lawyer's call. It works this way in almost every state, because the rule came from the same model.",
+      "keyPhrase": {
+        "quote": "Plea, jury, testify.",
+        "gloss": "Those three are the client's. The rest is the lawyer's."
+      },
+      "scenario": {
+        "setup": "Your neighbor took a plea years ago and still talks about it.",
+        "lines": [
+          {
+            "label": "NEIGHBOR",
+            "text": "Everyone told me what to do. In the end it was my signature."
+          },
+          {
+            "label": "YOU",
+            "text": "So the lawyer couldn't just decide?"
+          }
+        ],
+        "note": "Three decisions belong to the client: the plea, the jury, and whether to testify."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.023",
+      "version": 2,
+      "q": "You tell your lawyer you want to plead not guilty and your lawyer disagrees. What does your lawyer have to do?",
+      "options": [
+        {
+          "id": "court.01.023.a",
+          "text": "Enter the plea you chose.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.023.b",
+          "text": "Enter whichever plea is better for you.",
+          "isCorrect": false,
+          "explanation": "Your lawyer can say so loudly and on the record, and still has to enter the plea you chose.",
+          "misconceptionCode": "lawyer_overrides_the_client"
+        },
+        {
+          "id": "court.01.023.c",
+          "text": "Ask the judge to sort it out.",
+          "isCorrect": false,
+          "explanation": "There is nothing to sort out. The rule already says whose call it is.",
+          "misconceptionCode": "judge_settles_it"
+        },
+        {
+          "id": "court.01.023.d",
+          "text": "Withdraw from the case.",
+          "isCorrect": false,
+          "explanation": "A lawyer cannot just walk away over it. Leaving a case takes the court's permission.",
+          "misconceptionCode": "disagreement_ends_representation"
+        }
+      ],
+      "hint": "The rule does not have an exception for when the lawyer disagrees.",
+      "principle": "The plea is the client's choice, full stop. A lawyer who disagrees should say so clearly and explain why. Then do what the client chose. A lawyer cannot simply walk away over it. Leaving a case takes the court's permission.",
+      "keyPhrase": {
+        "quote": "Disagreeing is allowed. Overriding is not.",
+        "gloss": "Your lawyer says so, then does what you chose."
+      },
+      "scenario": {
+        "setup": "A film on in the background. A lawyer overrules a client on screen.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Can they actually do that?"
+          },
+          {
+            "label": "AUNT",
+            "text": "Not with a plea. That's the client's, even if the lawyer hates it."
+          }
+        ],
+        "note": "A lawyer can disagree on the record and still has to enter the plea the client chose."
+      },
+      "setting": "phone",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.024",
+      "version": 2,
+      "q": "You tell your lawyer something you have not told anybody. Who can your lawyer tell?",
+      "options": [
+        {
+          "id": "court.01.024.a",
+          "text": "Nobody, unless you say so.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.024.b",
+          "text": "The judge, if the judge asks.",
+          "isCorrect": false,
+          "explanation": "A judge asking does not unlock it. What a client tells a lawyer is protected, and courts enforce that.",
+          "misconceptionCode": "judge_can_demand_it"
+        },
+        {
+          "id": "court.01.024.c",
+          "text": "The prosecutor, when the two sides share evidence.",
+          "isCorrect": false,
+          "explanation": "Sharing evidence between the two sides does not reach conversations between you and your lawyer.",
+          "misconceptionCode": "discovery_covers_your_words"
+        },
+        {
+          "id": "court.01.024.d",
+          "text": "Your parents, if you are under 18.",
+          "isCorrect": false,
+          "explanation": "Your lawyer's client is you. Being under 18 does not hand your parents the file.",
+          "misconceptionCode": "minors_lawyer_tells_parents"
+        }
+      ],
+      "hint": "Ask who the lawyer's client is.",
+      "principle": "What you tell your lawyer stays there. That holds if you are under 18, because the client is you and not your parents. There are a few narrow limits. A lawyer can speak up to stop a crime before it happens. A lawyer cannot help anyone lie in court. A lawyer can answer back if a client says the lawyer did a bad job. A judge or a parent simply asking does not unlock it.",
+      "keyPhrase": {
+        "quote": "Your lawyer keeps it.",
+        "gloss": "Not the judge, not the prosecutor, not your parents."
+      },
+      "scenario": {
+        "setup": "Careers day at school. A defense lawyer is taking questions.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "If someone tells you something, who can you tell?"
+          },
+          {
+            "label": "LAWYER",
+            "text": "Nobody, unless they say so. Not the judge, not the prosecutor, not their parents."
+          }
+        ],
+        "note": "What you tell your own lawyer stays there, including if you are under 18."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.025",
+      "version": 1,
+      "q": "You call your mom from jail and talk about your case. What is different about that call compared to a meeting with your lawyer?",
+      "options": [
+        {
+          "id": "court.01.025.a",
+          "text": "The call can be listened to.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.025.b",
+          "text": "Nothing at all.",
+          "isCorrect": false,
+          "explanation": "The protection covers your lawyer. It does not stretch to family.",
+          "misconceptionCode": "family_talk_is_privileged"
+        },
+        {
+          "id": "court.01.025.c",
+          "text": "The call is private if you say it is.",
+          "isCorrect": false,
+          "explanation": "Saying a call is private does not make it private.",
+          "misconceptionCode": "you_can_declare_privacy"
+        },
+        {
+          "id": "court.01.025.d",
+          "text": "Only the parts about the case are protected.",
+          "isCorrect": false,
+          "explanation": "Nothing about the topic makes a call private. Who you are talking to is what matters.",
+          "misconceptionCode": "topic_creates_privilege"
+        }
+      ],
+      "hint": "Ask who is on the other end.",
+      "principle": "Jails record calls. A recorded call can be played later. That is how jails work, not a law. A message usually plays at the start of the call to say so. Calls with your lawyer are treated differently. Nothing else on that phone is private.",
+      "keyPhrase": {
+        "quote": "Only lawyer calls are private.",
+        "gloss": "Everything else on that phone is recorded."
+      },
+      "scenario": {
+        "setup": "A relative is in jail and the family is working out how to call.",
+        "lines": [
+          {
+            "label": "UNCLE",
+            "text": "Every call out of a jail is recorded. Don't get into the case."
+          },
+          {
+            "label": "MOM",
+            "text": "Even to me?"
+          },
+          {
+            "label": "YES",
+            "text": "Nothing about that night ends up on a recording."
+          },
+          {
+            "label": "NO",
+            "text": "The family's version of events becomes a file somebody can play back."
+          }
+        ]
+      },
+      "setting": "phone",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.026",
+      "version": 2,
+      "q": "Your cousin's case is still open, and your cousin has talked about it with several people. Which of these conversations stays private?",
+      "options": [
+        {
+          "id": "court.01.026.a",
+          "text": "Talking to the defense lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.026.b",
+          "text": "Talking to a probation officer.",
+          "isCorrect": false,
+          "explanation": "A probation officer reports to the court. That is the job.",
+          "misconceptionCode": "assigned_means_confidential"
+        },
+        {
+          "id": "court.01.026.c",
+          "text": "Talking to a friend about the case.",
+          "isCorrect": false,
+          "explanation": "A friend can be asked about it later, and a friend can answer.",
+          "misconceptionCode": "friends_cannot_be_asked"
+        },
+        {
+          "id": "court.01.026.d",
+          "text": "Talking to the prosecutor alone.",
+          "isCorrect": false,
+          "explanation": "One to one does not mean off the record. The other side is still the other side.",
+          "misconceptionCode": "one_to_one_is_off_record"
+        }
+      ],
+      "hint": "Only one person in this list has a duty to keep your secrets.",
+      "principle": "Being private is not about the room. It is about who is listening, and what that person's job is. Your lawyer has to keep what you say. A probation officer has to report it. A friend has no duty either way, and can be asked.",
+      "keyPhrase": {
+        "quote": "Privacy comes from the person, not the room.",
+        "gloss": "Only your lawyer has that duty."
+      },
+      "scenario": {
+        "setup": "Two people on a wall outside school.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "You can tell me, I won't say anything."
+          },
+          {
+            "label": "YOU",
+            "text": "My cousin's lawyer said only she has to keep things."
+          },
+          {
+            "label": "YES",
+            "text": "Your friend is never put in that position."
+          },
+          {
+            "label": "NO",
+            "text": "Your friend means it, and gets asked anyway."
+          }
+        ]
+      },
+      "setting": "school",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.027",
+      "version": 1,
+      "q": "You tell your lawyer you actually did it. What does your lawyer do next?",
+      "options": [
+        {
+          "id": "court.01.027.a",
+          "text": "Keeps working as your lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.027.b",
+          "text": "Tells the judge.",
+          "isCorrect": false,
+          "explanation": "Confidentiality covers this. It is one of the main reasons the rule exists at all.",
+          "misconceptionCode": "lawyer_must_tell_the_judge"
+        },
+        {
+          "id": "court.01.027.c",
+          "text": "Has to stop representing you.",
+          "isCorrect": false,
+          "explanation": "Defending somebody who did it is a normal part of the job, not a problem with it.",
+          "misconceptionCode": "lawyer_must_quit"
+        },
+        {
+          "id": "court.01.027.d",
+          "text": "Makes you plead guilty.",
+          "isCorrect": false,
+          "explanation": "The plea is your decision. Knowing the truth does not move that.",
+          "misconceptionCode": "truth_forces_a_plea"
+        }
+      ],
+      "hint": "Think about whose choice the plea is.",
+      "principle": "A defense lawyer's job is to make the state prove it. Not to decide if you are guilty. What you say stays private either way. There is one limit. Your lawyer cannot help you lie in court. So the truth changes what your lawyer can use. It does not change whose side your lawyer is on.",
+      "keyPhrase": {
+        "quote": "Your lawyer keeps working either way.",
+        "gloss": "The job is the state's proof, not your guilt."
+      },
+      "scenario": {
+        "setup": "A group chat argument about a true crime show.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "His own lawyer knew he did it. That should be illegal."
+          },
+          {
+            "label": "YOU",
+            "text": "That's the job. The state still has to prove it."
+          }
+        ],
+        "note": "A defense lawyer's job is testing the state's proof, not deciding who is guilty."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

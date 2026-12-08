@@ -1,0 +1,354 @@
+{
+  "chapterId": "court.jury-duty.who-gets-called",
+  "districtId": "court",
+  "name": "Who gets called",
+  "safetyNote": "Only adults 18 and older serve on juries. Real jury letters come from a court in the mail. A call or text that demands money for missed jury duty is a scam.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.03.001",
+      "version": 1,
+      "q": "You just turned 18 in Michigan. Where does your county court get the names it sends jury letters to?",
+      "options": [
+        {
+          "id": "court.03.001.a",
+          "text": "From the state's list of driver's licenses and state IDs.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.001.b",
+          "text": "From the list of people registered to vote.",
+          "isCorrect": false,
+          "explanation": "Michigan state courts use the license and state ID list, not voter lists. Skipping voter registration does not keep anyone off the jury list.",
+          "misconceptionCode": "jurors_come_from_voter_list"
+        },
+        {
+          "id": "court.03.001.c",
+          "text": "From a list of people who volunteered to serve.",
+          "isCorrect": false,
+          "explanation": "Nobody signs up. The court draws names from the license and state ID list.",
+          "misconceptionCode": "jury_duty_is_opt_in"
+        },
+        {
+          "id": "court.03.001.d",
+          "text": "From records of people who have been to court before.",
+          "isCorrect": false,
+          "explanation": "Time in court has nothing to do with it. Any adult with a license or state ID can be on the list.",
+          "misconceptionCode": "only_court_goers_get_called"
+        }
+      ],
+      "hint": "The Michigan Secretary of State sends the courts this list.",
+      "principle": "Michigan law tells each county's jury board to pick names from one combined list of driver's licenses and state ID cards. The Secretary of State sends that list to the courts. Voter lists are not used in state court. Federal court is different: the federal court that covers Kalamazoo also uses voter registration.",
+      "keyPhrase": {
+        "quote": "A Michigan license or state ID puts your name on the jury list.",
+        "gloss": "State courts do not use voter lists to find jurors."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.002",
+      "version": 1,
+      "q": "Your aunt gets a jury letter, but nobody else on the street does. How did the court choose your aunt's name?",
+      "options": [
+        {
+          "id": "court.03.002.a",
+          "text": "The court drew the name at random from a list.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.002.b",
+          "text": "The judge chose people the judge already knows.",
+          "isCorrect": false,
+          "explanation": "Judges do not choose names. Michigan requires a random process, and knowing someone in a case is a reason to be removed from it.",
+          "misconceptionCode": "judge_hand_picks_jurors"
+        },
+        {
+          "id": "court.03.002.c",
+          "text": "The court picked people with past traffic tickets.",
+          "isCorrect": false,
+          "explanation": "A jury letter is not a punishment or a sign of trouble. Names are drawn at random.",
+          "misconceptionCode": "jury_letter_means_trouble"
+        },
+        {
+          "id": "court.03.002.d",
+          "text": "The court looked for people with jobs that fit a case.",
+          "isCorrect": false,
+          "explanation": "A job does not put anyone on the list. Lawyers ask about jobs later, during jury selection.",
+          "misconceptionCode": "jurors_picked_for_expertise"
+        }
+      ],
+      "hint": "Michigan wants juries that look like the whole community.",
+      "principle": "Michigan requires a random selection process. A computer draws names from the county's license and state ID list. The goal is a jury that reflects the whole community, not people anyone chose on purpose.",
+      "keyPhrase": {
+        "quote": "Jury names are drawn at random.",
+        "gloss": "A computer draws the names, so nobody picks the jury on purpose."
+      },
+      "setting": "home",
+      "questionType": "who_is_doing_it"
+    },
+    {
+      "id": "court.03.003",
+      "version": 1,
+      "q": "A juror questionnaire shows up in the mail for your dad. What is the questionnaire for?",
+      "options": [
+        {
+          "id": "court.03.003.a",
+          "text": "It helps the court check who qualifies to serve.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.003.b",
+          "text": "It orders your dad to report to court tomorrow.",
+          "isCorrect": false,
+          "explanation": "A questionnaire is a screening step. A summons is what says when and where to report.",
+          "misconceptionCode": "questionnaire_means_report_now"
+        },
+        {
+          "id": "court.03.003.c",
+          "text": "It is a survey your dad can choose to skip.",
+          "isCorrect": false,
+          "explanation": "Answering is required by law. Refusing to answer can be punished as contempt of court.",
+          "misconceptionCode": "questionnaire_is_optional"
+        },
+        {
+          "id": "court.03.003.d",
+          "text": "It picks your dad to sit on a trial.",
+          "isCorrect": false,
+          "explanation": "Nobody is on a trial yet. Jurors for a trial are chosen later, in the courtroom.",
+          "misconceptionCode": "questionnaire_means_seated"
+        }
+      ],
+      "hint": "Not everyone on the jury list is allowed to serve.",
+      "principle": "Michigan courts use a juror qualification questionnaire to check the basics, like age, citizenship, and where a person lives. Answers must be truthful. Refusing to answer, or lying, can be punished as contempt of court. Some counties, including Kalamazoo, have people fill it out online after a summons arrives.",
+      "keyPhrase": {
+        "quote": "The jury questionnaire is required, not a survey.",
+        "gloss": "Answering is required, and the court uses the answers to check who qualifies."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.004",
+      "version": 1,
+      "q": "In Michigan, you are 17 and a high school senior. How old do you have to be to serve on a jury?",
+      "options": [
+        {
+          "id": "court.03.004.a",
+          "text": "18, for every kind of case.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.004.b",
+          "text": "16, with a parent's written permission.",
+          "isCorrect": false,
+          "explanation": "A parent cannot change the law. Every juror must be at least 18.",
+          "misconceptionCode": "parent_can_permit_young_juror"
+        },
+        {
+          "id": "court.03.004.c",
+          "text": "21, the same age as buying alcohol.",
+          "isCorrect": false,
+          "explanation": "The jury age is 18, not 21. The two rules come from different laws.",
+          "misconceptionCode": "jury_age_is_21"
+        },
+        {
+          "id": "court.03.004.d",
+          "text": "18 for adult court, any age for juvenile court.",
+          "isCorrect": false,
+          "explanation": "The same qualifications apply to every juror. Juvenile court does not use teen jurors.",
+          "misconceptionCode": "juvenile_court_uses_teen_jurors"
+        }
+      ],
+      "hint": "The same birthday unlocks other adult rights.",
+      "principle": "To serve on a Michigan jury, a person must be a U.S. citizen, at least 18, living in the county, able to communicate in English, and able to do the job of a juror.",
+      "keyPhrase": {
+        "quote": "Jurors are 18 or older.",
+        "gloss": "The age is the same for every kind of case, including juvenile court."
+      },
+      "setting": "school",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.005",
+      "version": 1,
+      "q": "In Michigan, your neighbor has a driver's license but is not a U.S. citizen. A jury letter comes for your neighbor anyway. Why?",
+      "options": [
+        {
+          "id": "court.03.005.a",
+          "text": "The letter came from a list of all license holders.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.005.b",
+          "text": "The court already decided your neighbor qualifies.",
+          "isCorrect": false,
+          "explanation": "Only U.S. citizens can serve. The letter comes first, and the court checks who qualifies after.",
+          "misconceptionCode": "summons_means_eligible"
+        },
+        {
+          "id": "court.03.005.c",
+          "text": "Someone signed your neighbor up for jury duty.",
+          "isCorrect": false,
+          "explanation": "Nobody signs anyone up. The letter came because the name was on the license list.",
+          "misconceptionCode": "jury_duty_is_opt_in"
+        },
+        {
+          "id": "court.03.005.d",
+          "text": "Your neighbor is in trouble with the court.",
+          "isCorrect": false,
+          "explanation": "A jury letter is not about trouble. It goes out to names drawn at random.",
+          "misconceptionCode": "jury_letter_means_trouble"
+        }
+      ],
+      "hint": "Think back to where jury names come from.",
+      "principle": "The jury list comes from all Michigan driver's licenses and state IDs, including license holders who are not citizens. Only U.S. citizens can serve. In Kalamazoo County, a person who is not a citizen sends the court a copy of a green card, passport, or visa to be excused.",
+      "keyPhrase": {
+        "quote": "Getting a jury letter does not mean you qualify.",
+        "gloss": "The court checks citizenship and the other rules after the letter goes out."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.006",
+      "version": 1,
+      "q": "Your uncle would like to serve on a jury someday. In Michigan, which of these would keep your uncle off a jury?",
+      "options": [
+        {
+          "id": "court.03.006.a",
+          "text": "A felony conviction, even one from long ago.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.006.b",
+          "text": "A misdemeanor conviction from last year.",
+          "isCorrect": false,
+          "explanation": "Only a felony conviction keeps someone off a jury. A misdemeanor does not.",
+          "misconceptionCode": "misdemeanor_bars_jury"
+        },
+        {
+          "id": "court.03.006.c",
+          "text": "A speeding ticket from last month.",
+          "isCorrect": false,
+          "explanation": "A traffic ticket has no effect on jury service.",
+          "misconceptionCode": "ticket_bars_jury"
+        },
+        {
+          "id": "court.03.006.d",
+          "text": "A felony conviction, but only a recent one.",
+          "isCorrect": false,
+          "explanation": "The law has no time limit. An old felony counts the same as a new one.",
+          "misconceptionCode": "old_felony_drops_off"
+        }
+      ],
+      "hint": "Think about how serious a crime has to be.",
+      "principle": "Michigan bars anyone convicted of a felony from serving on a jury, no matter how long ago. A felony is a crime that can be punished by more than one year in prison. Misdemeanors and traffic tickets do not count.",
+      "keyPhrase": {
+        "quote": "A felony conviction, however old, keeps a person off Michigan juries.",
+        "gloss": "The rule has no time limit. Misdemeanors and tickets do not count."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.007",
+      "version": 1,
+      "q": "In Michigan, your mom served on a jury this spring. How soon could your mom serve on another jury?",
+      "options": [
+        {
+          "id": "court.03.007.a",
+          "text": "Not until at least 12 months later.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.007.b",
+          "text": "Never again, since once is enough.",
+          "isCorrect": false,
+          "explanation": "People can be called more than once in a lifetime. The law only requires a break between.",
+          "misconceptionCode": "jury_service_is_once_in_life"
+        },
+        {
+          "id": "court.03.007.c",
+          "text": "Right away, as soon as another letter comes.",
+          "isCorrect": false,
+          "explanation": "Someone paid for jury service in the last 12 months does not qualify again yet.",
+          "misconceptionCode": "no_rest_between_jury_service"
+        },
+        {
+          "id": "court.03.007.d",
+          "text": "Whenever a judge approves it.",
+          "isCorrect": false,
+          "explanation": "No permission is needed. Once 12 months pass, the person can simply be called again.",
+          "misconceptionCode": "serving_again_needs_permission"
+        }
+      ],
+      "hint": "Michigan counts the break from the last time a person was paid for jury service.",
+      "principle": "Michigan law says a person paid for jury service in the last 12 months does not qualify again yet. After that, the person can be called again. Some courts wait longer: Grand Traverse County's circuit court will not call someone again within 3 years of reporting.",
+      "keyPhrase": {
+        "quote": "The law gives at least a 12-month break after serving.",
+        "gloss": "After 12 months a person can be called again. Some courts wait longer."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.010",
+      "version": 1,
+      "q": "In Michigan, your older brother moved to a new county, but a jury summons from the old county still comes. Where can your brother serve on a jury now?",
+      "options": [
+        {
+          "id": "court.03.010.a",
+          "text": "Only in the county where your brother lives now.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.010.b",
+          "text": "Only in the county that sent the summons.",
+          "isCorrect": false,
+          "explanation": "A juror must live in the county that sends the summons, so a person who moved away no longer qualifies there.",
+          "misconceptionCode": "must_serve_where_summoned"
+        },
+        {
+          "id": "court.03.010.c",
+          "text": "In any Michigan county your brother chooses.",
+          "isCorrect": false,
+          "explanation": "Nobody picks a county. A juror serves only in the county where the juror lives.",
+          "misconceptionCode": "jury_county_is_a_choice"
+        },
+        {
+          "id": "court.03.010.d",
+          "text": "In the county where your brother works.",
+          "isCorrect": false,
+          "explanation": "Where a person works does not matter. Jurors must live in the county.",
+          "misconceptionCode": "work_county_counts"
+        }
+      ],
+      "hint": "Each county's jury list comes from the addresses on licenses.",
+      "principle": "A Michigan juror must live in the county that sends the summons. Kalamazoo County asks for a copy of your driver's license or state ID, front and back, showing the new address. Without that proof, the court treats you as qualified to serve.",
+      "keyPhrase": {
+        "quote": "You can only serve on a jury in the county you live in.",
+        "gloss": "A person who moves sends the court proof of the new address."
+      },
+      "setting": "home",
+      "questionType": "standard"
+    }
+  ]
+}

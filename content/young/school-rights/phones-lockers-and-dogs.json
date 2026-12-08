@@ -1,0 +1,436 @@
+{
+  "chapterId": "young.school-rights.phones-lockers-and-dogs",
+  "districtId": "young",
+  "name": "Phones, lockers and dogs",
+  "safetyNote": "Never try to stop a search yourself. Do not grab your bag back, block a door, or run. That turns a school problem into a much bigger one, and it can add a charge that had nothing to do with what they were looking for. Say you do not agree, let it happen, and tell a parent right after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.02.005",
+      "version": 1,
+      "q": "A friend tells you to delete your photos before staff look at your phone. What actually happens if you do?",
+      "options": [
+        {
+          "id": "juvenile.02.005.a",
+          "text": "Deleting does not clear it, and it can turn a small problem into a bigger one.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.005.b",
+          "text": "Deleting clears it, because a deleted photo is gone.",
+          "isCorrect": false,
+          "explanation": "A photo can still sit in a backup, on someone else's phone, or in a group chat. Deleting your copy does not reach any of those.",
+          "misconceptionCode": "deleting_it_ends_it"
+        },
+        {
+          "id": "juvenile.02.005.c",
+          "text": "Deleting is safe, because whatever staff find at school stays at school.",
+          "isCorrect": false,
+          "explanation": "What staff find can go to police, and a school report can start a case. It does not stop at the office door.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        },
+        {
+          "id": "juvenile.02.005.d",
+          "text": "Deleting looks better than refusing, since refusing makes you seem guilty.",
+          "isCorrect": false,
+          "explanation": "Saying no is not proof of anything. Getting rid of something after you were asked for it is the part that can look bad.",
+          "misconceptionCode": "nothing_to_hide"
+        }
+      ],
+      "hint": "Ask where else the same picture already sits.",
+      "principle": "Deleting is not the safe move it feels like. A photo you delete can still sit in a cloud backup, on someone else's phone, or in a group chat you do not control. Police can also ask a company for it later. And getting rid of something after you have been asked for it can become its own problem, on top of whatever they were looking at. If you think something on your phone matters, the person to talk to is a parent or a lawyer, not the group chat.",
+      "keyPhrase": {
+        "quote": "Deleting it does not make it gone.",
+        "gloss": "You can delete your copy. You cannot delete theirs."
+      },
+      "scenario": {
+        "setup": "The cafeteria. Word is going around that staff are checking phones.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "Delete everything before they get to you."
+          },
+          {
+            "label": "YOU",
+            "text": "That doesn't make it gone."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Nobody checks the cloud."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not deleting anything. I'll talk to my mom tonight."
+          },
+          {
+            "label": "YES",
+            "text": "Whatever happens next is about the photo. Nothing new got added on top of it."
+          },
+          {
+            "label": "NO",
+            "text": "The copies are still out there, and now there is a second thing to explain."
+          }
+        ],
+        "note": "Do not delete, and do not hand your phone around to friends either."
+      }
+    },
+    {
+      "id": "juvenile.02.013",
+      "version": 1,
+      "q": "Staff want to look in your hall locker. How is that different from your backpack?",
+      "options": [
+        {
+          "id": "juvenile.02.013.a",
+          "text": "It is the school's locker, and Michigan law says to expect no privacy in it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.013.b",
+          "text": "It is no different, since a locker needs a warrant like anything else.",
+          "isCorrect": false,
+          "explanation": "No warrant is needed for a locker. Michigan has a law that says so, and every district writes a policy under it.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        },
+        {
+          "id": "juvenile.02.013.c",
+          "text": "It is yours as soon as you put your own lock on it.",
+          "isCorrect": false,
+          "explanation": "A lock you bought does not change who owns the locker. The school still does, and the rule follows the owner.",
+          "misconceptionCode": "my_lock_makes_it_private"
+        },
+        {
+          "id": "juvenile.02.013.d",
+          "text": "It is the school's, so everything in your backpack is theirs too.",
+          "isCorrect": false,
+          "explanation": "The locker rule stops at the locker. A bag you carry is yours, and searching it takes the usual good reason.",
+          "misconceptionCode": "school_owns_what_you_bring"
+        }
+      ],
+      "hint": "Whose locker is it, before anything goes in it?",
+      "principle": "A locker is not a backpack. Michigan has a law about this. A student who uses a school locker is treated as having no privacy in it or in what is inside. Every district has to write a locker policy and hand it to students, and a principal can search a locker under that policy. Police can help if the principal asks. Your own lock does not change any of it. What is in your bag or your pockets is a different question with the usual rules, so it is worth knowing which one you are standing in front of.",
+      "keyPhrase": {
+        "quote": "The locker is the school's. My bag is not.",
+        "gloss": "Different things you keep, different rules."
+      },
+      "scenario": {
+        "setup": "The hallway between classes. Two staff are standing at your locker.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "We are going to open this."
+          },
+          {
+            "label": "YOU",
+            "text": "Is my backpack part of that?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Should it be?"
+          },
+          {
+            "label": "YOU",
+            "text": "It is not in the locker. I don't agree to that part."
+          },
+          {
+            "label": "YES",
+            "text": "The locker gets opened, which was always going to happen, and the bag is a separate question."
+          },
+          {
+            "label": "NO",
+            "text": "The locker and the bag become one search, and the easy rule ends up covering both."
+          }
+        ],
+        "note": "The locker is not the thing to argue about. What you carry is the part with a rule behind it."
+      }
+    },
+    {
+      "id": "juvenile.02.014",
+      "version": 1,
+      "q": "A dog goes down the hallway and stops at your bag. What does that let staff do?",
+      "options": [
+        {
+          "id": "juvenile.02.014.a",
+          "text": "Open that bag. It does not open your pockets, your phone, and your car.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.014.b",
+          "text": "Open anything of yours, since the dog picked you out of the line.",
+          "isCorrect": false,
+          "explanation": "A reaction points at one thing. It does not turn into permission for everything you own.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.02.014.c",
+          "text": "Nothing at all, since a dog cannot give anybody a reason.",
+          "isCorrect": false,
+          "explanation": "A reaction is one of the ways staff get a reason. It is the step before a search, not nothing.",
+          "misconceptionCode": "suspicionless_checks_need_a_reason"
+        },
+        {
+          "id": "juvenile.02.014.d",
+          "text": "Search everyone standing there, since the dog worked the whole line.",
+          "isCorrect": false,
+          "explanation": "A reason has to be about a person. Being in the same hallway is not one.",
+          "misconceptionCode": "group_suspicion_covers_everyone"
+        }
+      ],
+      "hint": "The dog pointed at one thing. What was it?",
+      "principle": "A dog walking past bags in a hallway is usually not treated as a search of you. Nothing of yours gets opened. What a reaction does is give staff a reason, and a reason is always about one thing. If the dog reacts to your bag, that is a reason to open your bag. It is not a reason to go through your pockets, your phone, or the bag next to yours. Courts do not agree on every part of this. So keep it simple. Stand still, ask what they are opening, and say you do not agree.",
+      "keyPhrase": {
+        "quote": "The dog stopped at my bag, not at me.",
+        "gloss": "A reason points at one thing at a time."
+      },
+      "scenario": {
+        "setup": "The main hallway. A handler and a dog are working down the line of students.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Everyone step back from the bags."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay."
+          },
+          {
+            "label": "STAFF",
+            "text": "This one. I'm going to open it."
+          },
+          {
+            "label": "YOU",
+            "text": "Just that one? I don't agree to it either way."
+          },
+          {
+            "label": "YES",
+            "text": "One bag gets opened, and the line between that bag and everything else got said out loud."
+          },
+          {
+            "label": "NO",
+            "text": "One reaction turns into a search of whatever anyone feels like opening."
+          }
+        ],
+        "note": "Never move toward a working dog or reach for your bag. Stand still and use words."
+      }
+    },
+    {
+      "id": "juvenile.02.015",
+      "version": 1,
+      "q": "You joined the track team and the school says you can be drug tested at random. How does that work?",
+      "options": [
+        {
+          "id": "juvenile.02.015.a",
+          "text": "Testing for a team is one of the few checks that needs no reason.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.015.b",
+          "text": "They still need a reason to think you used something.",
+          "isCorrect": false,
+          "explanation": "Team testing is an exception. Courts have allowed it without any suspicion, because playing is a choice.",
+          "misconceptionCode": "suspicionless_checks_need_a_reason"
+        },
+        {
+          "id": "juvenile.02.015.c",
+          "text": "Signing up means staff can go through your things too.",
+          "isCorrect": false,
+          "explanation": "The exception is narrow. Being on a team does not open your bag, your phone, or your car.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.02.015.d",
+          "text": "Being a student is enough, so the school can test anyone.",
+          "isCorrect": false,
+          "explanation": "It is not enough. The cases that allow this are about students who chose an activity, not every student.",
+          "misconceptionCode": "school_needs_no_reason"
+        }
+      ],
+      "hint": "Ask what you signed up for, and what the test is for.",
+      "principle": "Most school searches need a reason aimed at a person. Team drug testing is one of the exceptions. Courts have allowed schools to test students who choose to play sports, with no suspicion at all, because joining is a choice and the testing is narrow. The Supreme Court said so in 1995 and again in 2002. Narrow is the key word. It is a test for drugs, and it is not a reason to go through the rest of your things. The details of how a district runs it are in the athletic policy, which is worth reading before the season.",
+      "keyPhrase": {
+        "quote": "Testing for the team is not a search of everything else.",
+        "gloss": "One exception does not open the rest."
+      },
+      "scenario": {
+        "setup": "The gym before practice. A sheet with names on it goes around.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Anyone on this list, see me after warmups."
+          },
+          {
+            "label": "YOU",
+            "text": "Is this the random one?"
+          },
+          {
+            "label": "STAFF",
+            "text": "It is."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. Does it cover anything besides that?"
+          },
+          {
+            "label": "YES",
+            "text": "You know what it covers, which is the part most people never ask about."
+          },
+          {
+            "label": "NO",
+            "text": "You find out what it covered afterward, when there is nothing to do about it."
+          }
+        ],
+        "note": "This is a question to ask before the season, not during it. Ask for the policy in writing."
+      }
+    },
+    {
+      "id": "juvenile.02.018",
+      "version": 1,
+      "q": "A staff member asks you to pull up the group chat and show her yourself. What happens if you do?",
+      "options": [
+        {
+          "id": "juvenile.02.018.a",
+          "text": "You agreed to that much, and it gets easier for anyone to go further.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.018.b",
+          "text": "Nothing counts, since you were the one holding the phone.",
+          "isCorrect": false,
+          "explanation": "Doing it yourself is the clearest way to agree. It is the version nobody has to explain later.",
+          "misconceptionCode": "opening_it_yourself_is_different"
+        },
+        {
+          "id": "juvenile.02.018.c",
+          "text": "It is not really a search, since she only read it over your shoulder.",
+          "isCorrect": false,
+          "explanation": "Reading your messages is a search of your messages. Where she was standing does not change that.",
+          "misconceptionCode": "the_label_decides_the_rule"
+        },
+        {
+          "id": "juvenile.02.018.d",
+          "text": "It clears things up, since she sees the whole thing right away.",
+          "isCorrect": false,
+          "explanation": "Sometimes it does. Sometimes it fills in the part nobody had, and you cannot tell which from inside the room.",
+          "misconceptionCode": "my_side_helps"
+        }
+      ],
+      "hint": "Whose hands are on it does not decide much.",
+      "principle": "Showing something yourself is the clearest way to agree to it. If a staff member asks and you scroll to it, nobody later has to explain what reason there was, because you handed it over. It also tends to widen. One message becomes the thread, and the thread becomes the phone. You can hand a phone over when you are told to and still say you are not going to open anything on it. Doing what you are told and agreeing to a search are two different things, and this is the moment that shows the difference.",
+      "keyPhrase": {
+        "quote": "You can hold the phone. I'm not opening it.",
+        "gloss": "Showing it yourself is agreeing to it."
+      },
+      "scenario": {
+        "setup": "The cafeteria at lunch. She is standing at the end of your table.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Just pull up the chat and show me."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd rather not open it."
+          },
+          {
+            "label": "STAFF",
+            "text": "It will take two seconds."
+          },
+          {
+            "label": "YOU",
+            "text": "You can hold the phone. I'm not opening it."
+          },
+          {
+            "label": "YES",
+            "text": "Whatever happens next, it did not happen because you opened it."
+          },
+          {
+            "label": "NO",
+            "text": "One message is open, and the rest of the phone is right there next to it."
+          }
+        ],
+        "note": "Hand the phone over if you are told to. Opening it is the part that is yours to decline."
+      }
+    },
+    {
+      "id": "juvenile.02.028",
+      "version": 1,
+      "q": "The parking form you signed says you agree to searches of your car. How far does that go?",
+      "options": [
+        {
+          "id": "juvenile.02.028.a",
+          "text": "It covers the lot and the school bar. It is not a signature on everything.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.028.b",
+          "text": "It covers everything, since a signature is a signature.",
+          "isCorrect": false,
+          "explanation": "A form is a district rule, not a blank check. What it can do is limited by what the law already allows.",
+          "misconceptionCode": "the_handbook_is_the_law"
+        },
+        {
+          "id": "juvenile.02.028.c",
+          "text": "It covers nothing, because the lot is not really school property.",
+          "isCorrect": false,
+          "explanation": "The lot is school property. Parking there is exactly where the form is meant to apply.",
+          "misconceptionCode": "the_lot_is_off_campus"
+        },
+        {
+          "id": "juvenile.02.028.d",
+          "text": "It covers your car and your phone, since the phone was in the car.",
+          "isCorrect": false,
+          "explanation": "A phone is its own thing. Being in a searched car does not make what is on it fair game.",
+          "misconceptionCode": "holding_phone_means_reading_it"
+        }
+      ],
+      "hint": "You signed something about a car. What was it about?",
+      "principle": "Many districts make signing a form part of getting a parking permit, and many of those forms mention searches. A form like that is a district rule. It can shape what staff do in the lot, and it cannot hand them more than the law allows anywhere else. It is about the car, in the lot, on the school bar. It is not a signature that follows you into your bag, your pockets, or your phone. It is worth reading the one you signed, because they are not all the same.",
+      "keyPhrase": {
+        "quote": "I signed something about the car, not about everything.",
+        "gloss": "A form has edges. Find out where they are."
+      },
+      "scenario": {
+        "setup": "The student lot after school. Your keys are already out.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "You signed the form, so this is covered."
+          },
+          {
+            "label": "YOU",
+            "text": "The form was about the car."
+          },
+          {
+            "label": "STAFF",
+            "text": "It is."
+          },
+          {
+            "label": "YOU",
+            "text": "Then I'd like to keep my phone with me."
+          },
+          {
+            "label": "YES",
+            "text": "The search stays the size of the thing you actually signed."
+          },
+          {
+            "label": "NO",
+            "text": "One signature at the start of the year turns into permission for whatever comes up."
+          }
+        ],
+        "note": "Read the form before you sign it, and keep a photo of it on your phone."
+      }
+    }
+  ]
+}

@@ -249,7 +249,7 @@ export function TopicsScreen({ session, onOpenDistrict, onPlaySpecial, onPlayTut
       children: [
         c.jsxs("span", { style: { flex: 1, display: "flex", flexDirection: "column" }, children: [
           c.jsx("span", { style: { fontSize: 12, fontWeight: 900, letterSpacing: 1 }, children: T.continueEyebrow }),
-          c.jsx("span", { style: { fontSize: 17, fontWeight: 800, lineHeight: 1.25 }, children: T.continueLine(titleCase(last.name), titleCase(cont.chapter.name), cont.round) })
+          c.jsx("span", { style: { fontSize: 17, fontWeight: 800, lineHeight: 1.25 }, children: T.continueLine(titleCase(last.name), titleCase(cont.chapter.name), cont.chapter.micro[cont.round - 1].name) })
         ] }),
         c.jsx("span", { "aria-hidden": true, style: { fontSize: 28, lineHeight: 1 }, children: "›" })
       ]
@@ -272,10 +272,10 @@ export function TopicsScreen({ session, onOpenDistrict, onPlaySpecial, onPlayTut
           highlight: false,
           label: p.done ? "✓" : null, labelColor: u.penGreen,
           onClick: () => onOpenDistrict(d),
-          ariaLabel: `${name}. ${T.chaptersDone(p.chaptersDone, p.chapters)}${quiet ? "" : `, ${p.stars} stars`}`,
+          ariaLabel: `${name}. ${T.chaptersDone(p.roundsCleared, p.roundsTotal)}${quiet ? "" : `, ${p.stars} stars`}`,
           footer: c.jsxs("span", { style: { display: "flex", flexDirection: "column", gap: 5 }, children: [
             c.jsxs("span", { style: { display: "flex", justifyContent: "space-between", fontSize: 12, fontWeight: 800, color: u.inkDim }, children: [
-              c.jsx("span", { children: T.chaptersDone(p.chaptersDone, p.chapters) }),
+              c.jsx("span", { children: T.chaptersDone(p.roundsCleared, p.roundsTotal) }),
               !quiet && p.stars > 0 && c.jsx("span", { style: { color: "#8a6a00" }, children: "★ " + p.stars })
             ] }),
             c.jsx(RatioBar, { value: p.roundsTotal ? p.roundsCleared / p.roundsTotal : 0 })

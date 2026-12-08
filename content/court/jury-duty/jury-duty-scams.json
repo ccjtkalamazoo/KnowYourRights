@@ -1,0 +1,139 @@
+{
+  "chapterId": "court.jury-duty.jury-duty-scams",
+  "districtId": "court",
+  "name": "Jury duty scams",
+  "safetyNote": "Only adults 18 and older serve on juries. Real jury letters come from a court in the mail. A call or text that demands money for missed jury duty is a scam.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.03.020",
+      "version": 1,
+      "q": "A caller tells your grandpa that a warrant is out for missed jury duty and a gift card payment will clear it. What is true about this call?",
+      "options": [
+        {
+          "id": "court.03.020.a",
+          "text": "Courts never demand payment over the phone.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.020.b",
+          "text": "Paying right away is the only way to stop an arrest.",
+          "isCorrect": false,
+          "explanation": "Courts do not collect fines by phone, so paying stops nothing. The money goes to a scammer.",
+          "misconceptionCode": "pay_to_stop_arrest"
+        },
+        {
+          "id": "court.03.020.c",
+          "text": "A partial payment will hold off the warrant.",
+          "isCorrect": false,
+          "explanation": "Any payment on a call like this goes to a scammer, not the court.",
+          "misconceptionCode": "partial_payment_delays_arrest"
+        },
+        {
+          "id": "court.03.020.d",
+          "text": "Hanging up will send police to the house.",
+          "isCorrect": false,
+          "explanation": "Real officers do not call to threaten arrest, and hanging up on a scam call changes nothing.",
+          "misconceptionCode": "hanging_up_triggers_arrest"
+        }
+      ],
+      "hint": "Think about which payment methods real courts use.",
+      "principle": "The FTC warns that jury duty scams often start with a call from someone claiming to be a U.S. Marshal or a local police officer. Courts never demand payment over the phone, and only scammers insist on gift cards, crypto, payment apps, or wire transfers. Kalamazoo County Jury Services says it will never call to demand a fine.",
+      "keyPhrase": {
+        "quote": "A call demanding money for jury duty is a scam.",
+        "gloss": "Courts never take payment by gift card, crypto, or wire transfer."
+      },
+      "setting": "phone",
+      "questionType": "judging_a_claim"
+    },
+    {
+      "id": "court.03.021",
+      "version": 1,
+      "q": "You get a text with a picture of an arrest warrant for missed jury duty. What is true about that text?",
+      "options": [
+        {
+          "id": "court.03.021.a",
+          "text": "Real arrest warrants are not sent by text or email.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.021.b",
+          "text": "Courts now send warrants by text to save time.",
+          "isCorrect": false,
+          "explanation": "Real law enforcement never texts or emails an arrest warrant.",
+          "misconceptionCode": "courts_text_warrants"
+        },
+        {
+          "id": "court.03.021.c",
+          "text": "Replying within an hour will clear the warrant.",
+          "isCorrect": false,
+          "explanation": "The warrant is fake. Replying only tells the scammer the number works.",
+          "misconceptionCode": "reply_clears_warrant"
+        },
+        {
+          "id": "court.03.021.d",
+          "text": "The court's name on the picture proves the text is real.",
+          "isCorrect": false,
+          "explanation": "Scammers copy real court names and make fake documents that look official.",
+          "misconceptionCode": "official_look_proves_real"
+        }
+      ],
+      "hint": "Think about how real courts reach people.",
+      "principle": "Scammers now text or email fake warrants that look official, sometimes with a real court's name on them. The FTC says real law enforcement will never text or email you an arrest warrant. Courts send jury summonses by mail.",
+      "keyPhrase": {
+        "quote": "Arrest warrants do not arrive by text.",
+        "gloss": "Scammers copy real court names. Courts send jury summonses by mail."
+      },
+      "setting": "phone",
+      "questionType": "judging_a_claim"
+    },
+    {
+      "id": "court.03.022",
+      "version": 1,
+      "q": "Your mom gets a call demanding money for missed jury duty. Where can a call like that be reported?",
+      "options": [
+        {
+          "id": "court.03.022.a",
+          "text": "To the FTC, the police, or the court the caller named.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.022.b",
+          "text": "Nowhere, since scam calls are not against the law.",
+          "isCorrect": false,
+          "explanation": "Pretending to be a court official is a crime.",
+          "misconceptionCode": "impersonating_court_is_legal"
+        },
+        {
+          "id": "court.03.022.c",
+          "text": "To the phone company, and nowhere else.",
+          "isCorrect": false,
+          "explanation": "The FTC, the police, and the court all take these reports.",
+          "misconceptionCode": "only_phone_company_handles_scams"
+        },
+        {
+          "id": "court.03.022.d",
+          "text": "Back to the number the caller left.",
+          "isCorrect": false,
+          "explanation": "That number belongs to the scammer, not to any court.",
+          "misconceptionCode": "call_back_scammer_number"
+        }
+      ],
+      "hint": "Faking a court official is a crime of its own.",
+      "principle": "The FTC collects scam reports at ReportFraud.ftc.gov. Michigan's courts say to report jury scam calls to the police and to the court the caller said the call came from. Pretending to be a court official is a crime.",
+      "keyPhrase": {
+        "quote": "Report jury scam calls to the FTC, police, or court.",
+        "gloss": "Pretending to be a court official is a crime."
+      },
+      "setting": "phone",
+      "questionType": "afterward"
+    }
+  ]
+}

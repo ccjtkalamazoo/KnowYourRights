@@ -1,0 +1,578 @@
+{
+  "chapterId": "stops.talking-to-officers.what-police-can-say",
+  "districtId": "stops",
+  "name": "What police can say",
+  "safetyNote": "Using this right is legal, but a stop can still get tense. Stay calm, keep your hands where the officer can see them, and do not run or argue. If an officer tells you to do something, do it, and then say your words again. Getting home safe comes first. You fight an unfair stop later, in court, with a lawyer.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.01.003",
+      "version": 2,
+      "q": "An officer tells you your friend already confessed and blamed you. What is true about that?",
+      "options": [
+        {
+          "id": "juvenile.01.003.a",
+          "text": "Police are allowed to lie about evidence during questioning.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.003.b",
+          "text": "Police have to be truthful when they question someone.",
+          "isCorrect": false,
+          "explanation": "Courts have allowed police to lie about evidence for a long time. They can say they have your fingerprints, a video, or a confession that does not exist. It is legal, and it works.",
+          "misconceptionCode": "police_must_be_truthful"
+        },
+        {
+          "id": "juvenile.01.003.c",
+          "text": "They can only say it if your friend actually said it.",
+          "isCorrect": false,
+          "explanation": "They do not need proof, because they do not need it to be true. It can work whether or not anyone actually talked.",
+          "misconceptionCode": "police_need_proof_to_say_it"
+        },
+        {
+          "id": "juvenile.01.003.d",
+          "text": "Saying it is allowed, but anything you say afterward gets thrown out.",
+          "isCorrect": false,
+          "explanation": "A statement you give after being lied to usually still counts. That is what makes this dangerous. The lie is legal and your answer is still evidence.",
+          "misconceptionCode": "a_violation_throws_it_out"
+        }
+      ],
+      "hint": "Is something being unfair the same as it being against the rules?",
+      "principle": "Police are allowed to lie to you while questioning you. They can say a friend confessed, that they have video, or that your fingerprints are on something, even when none of it is true. Courts have allowed this for a long time. Being told that someone else already talked is common during questioning, and it is convincing because it makes talking feel pointless. Here is what matters: none of it changes what you should do. If you have said you are staying silent and you want a lawyer, that is still the answer. A lie cannot be used against you. Your response to it can.",
+      "keyPhrase": {
+        "quote": "Whatever they say they have, my answer is the same.",
+        "gloss": "A lie cannot hurt you. What you say back can."
+      },
+      "scenario": {
+        "setup": "You already said you were staying silent. The officer comes back into the room holding a folder.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Your buddy already told us the whole thing. He says it was your idea."
+          },
+          {
+            "label": "YOU",
+            "text": "I am still not answering questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "He's helping himself right now. This is your last chance to tell your side."
+          },
+          {
+            "label": "YOU",
+            "text": "I am still not answering questions. I want a lawyer."
+          },
+          {
+            "label": "YES",
+            "text": "You never find out whether the friend said anything, and it does not matter. Nothing new came from you."
+          },
+          {
+            "label": "NO",
+            "text": "You say \"it wasn't my idea, he's the one who wanted to.\" You have just put yourself there and confirmed it happened."
+          }
+        ],
+        "note": "There is usually no deadline like that. Your side is something your lawyer helps you tell later, when you have had time to think."
+      }
+    },
+    {
+      "id": "juvenile.01.006",
+      "version": 1,
+      "q": "An officer says \"this is off the record, just between us.\" What does that actually mean for you?",
+      "options": [
+        {
+          "id": "juvenile.01.006.a",
+          "text": "It means nothing. There is no such thing as off the record with police.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.006.b",
+          "text": "It means what you say cannot be used in court.",
+          "isCorrect": false,
+          "explanation": "There is no off the record rule. An officer saying it does not make it true, and what you say can still be written down, repeated, and used.",
+          "misconceptionCode": "talking_at_open_door_is_safe"
+        },
+        {
+          "id": "juvenile.01.006.c",
+          "text": "It means you are safe as long as nothing is recorded or written down.",
+          "isCorrect": false,
+          "explanation": "An officer can testify about what you said from memory or from notes made later. A conversation does not have to be recorded to count as evidence.",
+          "misconceptionCode": "private_recording_is_always_ok"
+        },
+        {
+          "id": "juvenile.01.006.d",
+          "text": "It means it only counts if you sign something afterward.",
+          "isCorrect": false,
+          "explanation": "Nothing needs to be signed. A statement counts whether you signed it, wrote it, or only said it out loud.",
+          "misconceptionCode": "unclear_request_counts"
+        }
+      ],
+      "hint": "Who decides what counts as evidence, the person talking to you or a court?",
+      "principle": "Off the record is not a real thing when you talk to police. No rule makes a talk disappear because someone called it casual. An officer can write down what you said later. They can also tell a court about it from memory. It does not matter if you signed anything. Studies found that about half of people thought off the record talk could not be used. About a quarter thought a statement had to be signed to count. Both are wrong. If you are talking to police, you are on the record.",
+      "keyPhrase": {
+        "quote": "There is no off the record.",
+        "gloss": "Written down or not, it all counts."
+      },
+      "scenario": {
+        "setup": "The recorder is off and the conversation feels casual.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "Look, off the record, I get it. Just tell me what really happened and we can move on."
+          },
+          {
+            "label": "YOU",
+            "text": "I am not answering questions. I want a lawyer."
+          },
+          {
+            "label": "OFFICER",
+            "text": "I'm not writing any of this down."
+          },
+          {
+            "label": "YOU",
+            "text": "I am not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing exists to write down later, because you did not say anything about the case."
+          },
+          {
+            "label": "NO",
+            "text": "The officer can write it down afterward or describe it in court. The casual tone does not change what it is."
+          }
+        ],
+        "note": "A relaxed conversation is still a conversation with police. Nothing about the tone changes the rules."
+      }
+    },
+    {
+      "id": "juvenile.01.007",
+      "version": 1,
+      "q": "Your friend texts you from the police station: \"they said if I just explain it I can go home tonight.\" What is the best thing to text back?",
+      "options": [
+        {
+          "id": "juvenile.01.007.a",
+          "text": "\"Say you want a lawyer and stop talking. Ask them to call your parents.\"",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.007.b",
+          "text": "\"Just tell the truth, you didn't do anything wrong so it'll be fine.\"",
+          "isCorrect": false,
+          "explanation": "Being innocent does not make talking safe. People who did nothing wrong still say things that get used against them, because they are scared, guessing, or trying to be helpful.",
+          "misconceptionCode": "innocence_makes_talking_safe"
+        },
+        {
+          "id": "juvenile.01.007.c",
+          "text": "\"Tell them the parts that make you look good and leave the rest out.\"",
+          "isCorrect": false,
+          "explanation": "A half story is still a statement. Leaving parts out can also make it look like you were hiding something once the rest comes out.",
+          "misconceptionCode": "partial_answers_are_safe"
+        },
+        {
+          "id": "juvenile.01.007.d",
+          "text": "\"Ask them to promise in writing you can go home first, then explain.\"",
+          "isCorrect": false,
+          "explanation": "An officer cannot promise what happens to your case, and a promise like that would not bind the court anyway. Whether you go home is not decided by the person questioning you.",
+          "misconceptionCode": "talking_earns_leniency"
+        }
+      ],
+      "hint": "Your friend is being offered a trade. Who actually has the power to deliver the thing being offered?",
+      "principle": "Tell us and you can go home is a hard thing to hear. It is also one of the least reliable. The officer asking you does not decide if you get charged. Other people make that call later. Talking almost never speeds things up. It often adds to the case against you. More than nine out of ten young people give up their rights when asked. A big reason is that they think talking is the fast way out. Asking for a lawyer does not promise you go home. It does put someone on your side in the room first.",
+      "keyPhrase": {
+        "quote": "Ask for a lawyer, then stop talking.",
+        "gloss": "This is the right answer whether you did something or not."
+      },
+      "scenario": {
+        "setup": "Your phone buzzes. It is your friend, from the station.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "they said if i just explain it i can go home tonight"
+          },
+          {
+            "label": "YOU",
+            "text": "don't explain anything. say \"I want a lawyer\" and stop talking"
+          },
+          {
+            "label": "FRIEND",
+            "text": "but i didn't even do anything"
+          },
+          {
+            "label": "YOU",
+            "text": "doesn't matter. say it anyway. ask them to call your parents"
+          },
+          {
+            "label": "YES",
+            "text": "Questioning stops. Whether they go home gets decided by people who were never in that room."
+          },
+          {
+            "label": "NO",
+            "text": "They may still not go home, and now there is a statement in the file that a lawyer has to work around."
+          }
+        ],
+        "note": "Wanting to go home is the most normal thing in the world. It is also the feeling that leads to most statements."
+      }
+    },
+    {
+      "id": "juvenile.01.009",
+      "version": 1,
+      "q": "Police arrest you and never read you your rights. What does that mean for your case?",
+      "options": [
+        {
+          "id": "juvenile.01.009.a",
+          "text": "Not much on its own. It mainly affects whether things you said can be used.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.009.b",
+          "text": "The case gets thrown out.",
+          "isCorrect": false,
+          "explanation": "Not reading rights does not cancel a case. Other evidence like video, witnesses, or property usually still counts, and the case can go forward. It is only in rare situations, where the statements were the whole case, that charges get dropped.",
+          "misconceptionCode": "miranda_at_arrest"
+        },
+        {
+          "id": "juvenile.01.009.c",
+          "text": "Nothing you say counts, since they never read your rights.",
+          "isCorrect": false,
+          "explanation": "It is narrower than that. The warning matters for questioning after you are in custody. Things you volunteer without being questioned can still count.",
+          "misconceptionCode": "a_violation_throws_it_out"
+        },
+        {
+          "id": "juvenile.01.009.d",
+          "text": "They have to read them the moment they put handcuffs on you.",
+          "isCorrect": false,
+          "explanation": "There is no rule requiring it at the moment of arrest. The warning is tied to questioning you while in custody, not to the handcuffs.",
+          "misconceptionCode": "being_right_helps_now"
+        }
+      ],
+      "hint": "The warning is attached to one specific thing. Is it the arrest, or the questions?",
+      "principle": "A lot of people believe that if police do not read your rights, the case disappears. That is not how it works. The warning is tied to questioning someone who is in custody, not to the moment of arrest. Officers can arrest you without saying a word, and the arrest is still valid. If they later question you in custody without the warning, your answers may not be usable, but other evidence usually still is. It also does not protect things you say on your own without being asked. Waiting for the warning is not a plan. Saying you want a lawyer works whether or not anyone read you anything.",
+      "keyPhrase": {
+        "quote": "No warning does not mean no case.",
+        "gloss": "Say you want a lawyer either way. That part always works."
+      },
+      "scenario": {
+        "setup": "You are in the back of a patrol car. Nobody has read you anything.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "They never read me my rights. This has to get dropped."
+          },
+          {
+            "label": "OFFICER",
+            "text": "So what happened back there?"
+          },
+          {
+            "label": "YOU",
+            "text": "I want a lawyer. I am not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "You do not have to guess whether the warning was required. Asking for a lawyer works either way."
+          },
+          {
+            "label": "NO",
+            "text": "You may answer questions expecting them not to count, and a court may decide they do."
+          }
+        ],
+        "note": "Whether the warning was required is something a lawyer sorts out later. It is not something to figure out in the car."
+      }
+    },
+    {
+      "id": "juvenile.01.010",
+      "version": 1,
+      "q": "An officer stops you outside school and asks questions about your friend, not about you. Do you have to answer?",
+      "options": [
+        {
+          "id": "juvenile.01.010.a",
+          "text": "No. You can decline to answer questions about anyone, including other people.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.010.b",
+          "text": "Yes. Your rights only cover questions about yourself.",
+          "isCorrect": false,
+          "explanation": "The right to stay silent covers every question, not just questions about you. It does not matter who the question is about.",
+          "misconceptionCode": "rights_cover_only_me"
+        },
+        {
+          "id": "juvenile.01.010.c",
+          "text": "Yes, unless you are the one being investigated.",
+          "isCorrect": false,
+          "explanation": "Rights do not switch on only once you become a suspect. You can decline to answer at any point, whatever the questions are about.",
+          "misconceptionCode": "silence_is_automatic"
+        },
+        {
+          "id": "juvenile.01.010.d",
+          "text": "No, but refusing makes you look like you are hiding something.",
+          "isCorrect": false,
+          "explanation": "Choosing not to answer cannot be used against you. Saying you are not sure is also better than guessing, because a wrong detail said confidently can cause real problems for someone else.",
+          "misconceptionCode": "nothing_to_hide"
+        }
+      ],
+      "hint": "Your right covers the questions you get asked. Does it matter whose name is in the question?",
+      "principle": "Your right to stay quiet covers every question. It is not just about questions about you. If an officer asks about a friend, or about something you saw, you can say no. That is harder than it sounds. Answering feels safe when you are not the one in trouble. But people remember things wrong all the time. A wrong detail can cause real problems for someone else. And a talk that starts about someone else can turn toward you. You can say you do not want to answer, about anyone.",
+      "keyPhrase": {
+        "quote": "I don't want to answer questions about anyone.",
+        "gloss": "Your rights cover questions about other people too, not just about you."
+      },
+      "scenario": {
+        "setup": "You are heading out the side doors after school. An officer is standing by the lot.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "You know Marcus, right? Was he around here yesterday?"
+          },
+          {
+            "label": "YOU",
+            "text": "I don't want to answer questions about anyone."
+          },
+          {
+            "label": "OFFICER",
+            "text": "You're not in trouble. I just need to know if you saw him."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I still don't want to answer questions."
+          },
+          {
+            "label": "YES",
+            "text": "You did not guess at something you were not sure about, and the conversation stayed short."
+          },
+          {
+            "label": "NO",
+            "text": "You say \"yeah, he was here around four.\" If that turns out to be wrong, or matters more than you knew, you cannot take it back."
+          }
+        ],
+        "note": "You are allowed to not know, and you are allowed to not say. Neither one is lying."
+      }
+    },
+    {
+      "id": "juvenile.01.014",
+      "version": 1,
+      "q": "You and two friends are stopped in a parking lot. One friend starts explaining everything. Does that change your rights?",
+      "options": [
+        {
+          "id": "juvenile.01.014.a",
+          "text": "No. Your rights are yours, and what someone else says does not use them up.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.014.b",
+          "text": "Yes. Once one of you explains, staying quiet looks worse.",
+          "isCorrect": false,
+          "explanation": "Choosing not to answer cannot be used against you, whatever anyone standing next to you decides to do.",
+          "misconceptionCode": "nothing_to_hide"
+        },
+        {
+          "id": "juvenile.01.014.c",
+          "text": "Yes. If your friend already told the story, there is no point staying quiet.",
+          "isCorrect": false,
+          "explanation": "Their version is their statement. Adding yours gives a second account that can differ in small ways and create new problems.",
+          "misconceptionCode": "others_talking_voids_my_silence"
+        },
+        {
+          "id": "juvenile.01.014.d",
+          "text": "No, but you should correct anything your friend gets wrong.",
+          "isCorrect": false,
+          "explanation": "Correcting the story is still talking about the case. You can decline entirely, even if you think something was said wrong.",
+          "misconceptionCode": "being_right_helps_now"
+        }
+      ],
+      "hint": "Whose rights are they? Can somebody else spend them for you?",
+      "principle": "Your rights belong to you alone. If a friend decides to explain everything, that is their choice and their statement. It does not cancel your right to stay silent, and it does not make your silence look like an admission. This comes up constantly in groups, because once one person starts talking it feels strange to be the only one who does not. Two separate accounts of the same night rarely match perfectly, and the small differences can matter more than anything either person meant to say. You can stay quiet and still be a good friend.",
+      "keyPhrase": {
+        "quote": "My friend's choice is not my choice.",
+        "gloss": "Your rights are yours. Nobody else can spend them."
+      },
+      "scenario": {
+        "setup": "A parking lot behind the store. Three of you, one officer.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "We were just walking through, we didn't take anything, we were only here like ten minutes."
+          },
+          {
+            "label": "OFFICER",
+            "text": "And you? Same story?"
+          },
+          {
+            "label": "YOU",
+            "text": "I am not answering questions."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Your friend already explained it."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I am still not answering questions."
+          },
+          {
+            "label": "YES",
+            "text": "There is one account, not two, and none of it came from you."
+          },
+          {
+            "label": "NO",
+            "text": "You have now made a statement too, and any detail you add or change becomes its own thing."
+          }
+        ],
+        "note": "Staying quiet is not turning on your friend. It is not adding a second version."
+      }
+    },
+    {
+      "id": "juvenile.01.017",
+      "version": 2,
+      "q": "An officer hands you a pen and asks you to write it down instead of saying it. What is true about a written statement?",
+      "options": [
+        {
+          "id": "juvenile.01.017.a",
+          "text": "It counts the same as saying it out loud.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.017.b",
+          "text": "It is safer, because you control exactly what it says.",
+          "isCorrect": false,
+          "explanation": "Controlling the wording does not make it less usable. A statement in your own handwriting is often stronger evidence, not weaker.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.01.017.c",
+          "text": "It does not count unless you sign it.",
+          "isCorrect": false,
+          "explanation": "A statement counts whether or not you sign it. The signature is not what makes it real.",
+          "misconceptionCode": "unclear_request_counts"
+        },
+        {
+          "id": "juvenile.01.017.d",
+          "text": "A statement without a warning first is not worth anything.",
+          "isCorrect": false,
+          "explanation": "What you write can count regardless. Whether a warning was required is something a lawyer sorts out later.",
+          "misconceptionCode": "miranda_at_arrest"
+        }
+      ],
+      "hint": "Does the form the words take change what they are?",
+      "principle": "Writing it down is not a safer way to talk. A written statement is still a statement. In some ways it is stronger, because it is in your own words and your own handwriting. Signing it does not matter. Neither does typing it or texting it. People feel better about writing because they pick the words. But the words are the part that gets used. If you decided not to answer questions, that covers writing too.",
+      "keyPhrase": {
+        "quote": "I'm not writing a statement either.",
+        "gloss": "Saying it and writing it are the same thing."
+      },
+      "scenario": {
+        "setup": "A room at school. An administrator slides a form across the table.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Just write down your version so we have it on paper."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not writing a statement."
+          },
+          {
+            "label": "STAFF",
+            "text": "It's for your own protection."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I still want to talk to a lawyer first."
+          },
+          {
+            "label": "YES",
+            "text": "There is no document with your account on it, and nothing to be read back later."
+          },
+          {
+            "label": "NO",
+            "text": "Your version now exists in your own handwriting, and it cannot be edited or taken back."
+          }
+        ],
+        "note": "A blank page is not an admission. It is just a blank page."
+      }
+    },
+    {
+      "id": "juvenile.01.020",
+      "version": 1,
+      "q": "An officer asks what time you saw something happen. You think it was around nine but you are not certain. What should you say?",
+      "options": [
+        {
+          "id": "juvenile.01.020.a",
+          "text": "\"I'm not sure, and I don't want to guess.\"",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.01.020.b",
+          "text": "\"Around nine, I think.\"",
+          "isCorrect": false,
+          "explanation": "A guess sounds like a fact once it is written down. If it was actually seven, that wrong time is now in the file with your name attached.",
+          "misconceptionCode": "my_side_helps"
+        },
+        {
+          "id": "juvenile.01.020.c",
+          "text": "\"Nine.\"",
+          "isCorrect": false,
+          "explanation": "Saying it flat makes a shaky memory sound sure. Other people may then treat it as fact.",
+          "misconceptionCode": "guessing_is_harmless"
+        },
+        {
+          "id": "juvenile.01.020.d",
+          "text": "\"I don't know, but it was definitely after dark.\"",
+          "isCorrect": false,
+          "explanation": "Adding a detail is still adding a detail. That new piece can be wrong the same way a time can.",
+          "misconceptionCode": "partial_answers_are_safe"
+        }
+      ],
+      "hint": "Which answer stays true no matter what really happened?",
+      "principle": "Not knowing is a full answer. Memory is shaky about the things officers ask about. Times, order, and who was where are the hardest to get right. A detail you give to be helpful can be wrong. A wrong detail is hard to take back once it is written down. Other people may build on it. Saying you are not sure cannot be proven wrong, because you did not claim anything. It also does not make you look guilty. Not guessing is not the same as not helping.",
+      "keyPhrase": {
+        "quote": "I'm not sure, and I don't want to guess.",
+        "gloss": "Not knowing is an answer. Guessing is a statement."
+      },
+      "scenario": {
+        "setup": "Outside the gym after a game. An officer is asking about something that happened in the parking lot.",
+        "lines": [
+          {
+            "label": "OFFICER",
+            "text": "What time did you see them out there?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not sure, and I don't want to guess."
+          },
+          {
+            "label": "OFFICER",
+            "text": "Roughly. Nine? Ten?"
+          },
+          {
+            "label": "YOU",
+            "text": "I really don't know."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing you said can turn out to be wrong, because you did not claim anything."
+          },
+          {
+            "label": "NO",
+            "text": "You say nine. If it was actually seven, that time is now in the file with your name on it."
+          }
+        ],
+        "note": "Being helpful and being accurate are not always the same thing."
+      }
+    }
+  ]
+}

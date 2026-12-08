@@ -14,8 +14,8 @@
   "properties": {
     "chapterId": {
       "type": "string",
-      "pattern": "^[a-z]+\\.[0-9]{2}$",
-      "description": "district slug + zero-padded chapter number, e.g. stop.03"
+      "pattern": "^[a-z]+(\\.[0-9]{2}|\\.[a-z0-9-]+\\.[a-z0-9-]+)$",
+      "description": "Micro topic id: topic.group.micro, e.g. court.bond-and-bail.who-sets-bond. Older chapters: district + chapter number, e.g. stop.03."
     },
     "districtId": {
       "type": "string",
@@ -25,7 +25,7 @@
       "type": "string",
       "minLength": 2,
       "maxLength": 40,
-      "description": "Display name, e.g. AM I FREE TO GO"
+      "description": "Display name, e.g. Who sets bond"
     },
     "safetyNote": {
       "type": "string",
@@ -53,8 +53,8 @@
     },
     "questions": {
       "type": "array",
-      "minItems": 8,
-      "description": "At least 8. A micro topic's bank is 8 questions and the game deals 5 at random. Older 30-question chapters still pass.",
+      "minItems": 1,
+      "description": "A micro topic's bank is 8 questions and the game deals 5. The game only plays a micro topic with at least 5 (validate_content.py checks live ones); fewer than 8 is a warning.",
       "items": {
         "$ref": "#/$defs/question"
       }
@@ -75,8 +75,8 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^[a-z]+\\.[0-9]{2}\\.[0-9]{3}$",
-          "description": "Permanent once a chapter has gathered data. While a chapter is still being authored and has never collected a response, cut questions may be removed and the rest renumbered so ids stay contiguous."
+          "pattern": "^([a-z]+\\.[0-9]{2}\\.[0-9]{3}|[a-z]+\\.[a-z0-9-]+\\.[a-z0-9-]+\\.[0-9]{2})$",
+          "description": "Permanent. New questions: micro topic id + two-digit number, e.g. court.bond-and-bail.who-sets-bond.01. Questions moved from the old chapters keep their old id (e.g. court.01.007) forever."
         },
         "version": {
           "type": "integer",

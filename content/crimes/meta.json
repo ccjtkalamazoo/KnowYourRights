@@ -1,0 +1,422 @@
+{
+  "districtId": "crimes",
+  "name": "CRIMES AND VICTIMS",
+  "blurb": "Common charges, what the law says, and the rights of people harmed.",
+  "color": "#e8b48e",
+  "order": "any",
+  "live": false,
+  "covers": [
+    "Traffic Tickets",
+    "City Ordinance Tickets",
+    "Driving Charges",
+    "Theft and Property",
+    "Public Order Charges",
+    "Assault, Self-Defense",
+    "Drugs and Marijuana",
+    "Gun Laws",
+    "Victim Rights",
+    "Protection Orders",
+    "Domestic Violence",
+    "Stalking, Harassment",
+    "Scams, Identity Theft",
+    "Hate Crimes"
+  ],
+  "chapters": [
+    {
+      "id": "crimes.traffic-tickets",
+      "name": "TRAFFIC TICKETS",
+      "micro": [
+        {
+          "id": "crimes.traffic-tickets.what-a-civil-infraction-is",
+          "name": "What a civil infraction is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.traffic-tickets.points-on-your-license",
+          "name": "Points on your license",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.traffic-tickets.fighting-a-ticket",
+          "name": "Fighting a ticket",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.traffic-tickets.ignoring-a-ticket",
+          "name": "Ignoring a ticket",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.city-ordinance-tickets",
+      "name": "CITY ORDINANCE TICKETS",
+      "micro": [
+        {
+          "id": "crimes.city-ordinance-tickets.what-an-ordinance-is",
+          "name": "What an ordinance is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.city-ordinance-tickets.city-rule-or-state-law",
+          "name": "City rule or state law",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.city-ordinance-tickets.common-city-tickets",
+          "name": "Common city tickets",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.driving-charges",
+      "name": "DRIVING CHARGES",
+      "micro": [
+        {
+          "id": "crimes.driving-charges.drunk-driving",
+          "name": "Drunk driving",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.driving-charges.driving-high",
+          "name": "Driving high",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.driving-charges.driving-on-a-suspended-license",
+          "name": "Driving on a suspended license",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.driving-charges.fleeing-police",
+          "name": "Fleeing police",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.driving-charges.leaving-a-crash",
+          "name": "Leaving a crash",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.theft-and-property",
+      "name": "THEFT AND PROPERTY",
+      "micro": [
+        {
+          "id": "crimes.theft-and-property.shoplifting-levels",
+          "name": "Shoplifting levels",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.theft-and-property.store-demand-letters",
+          "name": "Store demand letters",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.theft-and-property.taking-and-keeping-things",
+          "name": "Taking and keeping things",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.theft-and-property.damaging-property",
+          "name": "Damaging property",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.public-order-charges",
+      "name": "PUBLIC ORDER CHARGES",
+      "micro": [
+        {
+          "id": "crimes.public-order-charges.trespassing",
+          "name": "Trespassing",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.public-order-charges.disorderly-conduct",
+          "name": "Disorderly conduct",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.public-order-charges.resisting-and-obstructing",
+          "name": "Resisting and obstructing",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.public-order-charges.loitering",
+          "name": "Loitering",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.assault-self-defense",
+      "name": "ASSAULT, SELF-DEFENSE",
+      "micro": [
+        {
+          "id": "crimes.assault-self-defense.assault-and-battery",
+          "name": "Assault and battery",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.assault-self-defense.self-defense",
+          "name": "Self-defense",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.assault-self-defense.defending-someone-else",
+          "name": "Defending someone else",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.assault-self-defense.fights-and-threats",
+          "name": "Fights and threats",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.drugs-and-marijuana",
+      "name": "DRUGS AND MARIJUANA",
+      "micro": [
+        {
+          "id": "crimes.drugs-and-marijuana.marijuana-at-21",
+          "name": "Marijuana at 21",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.drugs-and-marijuana.where-you-cant-use-it",
+          "name": "Where you can't use it",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.drugs-and-marijuana.drug-possession",
+          "name": "Drug possession",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.drugs-and-marijuana.selling-and-sharing",
+          "name": "Selling and sharing",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.gun-laws",
+      "name": "GUN LAWS",
+      "micro": [
+        {
+          "id": "crimes.gun-laws.carrying-a-gun",
+          "name": "Carrying a gun",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.gun-laws.safe-storage",
+          "name": "Safe storage",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.gun-laws.red-flag-orders",
+          "name": "Red flag orders",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.gun-laws.who-cant-have-a-gun",
+          "name": "Who can't have a gun",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.victim-rights",
+      "name": "VICTIM RIGHTS",
+      "micro": [
+        {
+          "id": "crimes.victim-rights.your-rights-as-a-victim",
+          "name": "Your rights as a victim",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.victim-rights.speaking-at-sentencing",
+          "name": "Speaking at sentencing",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.victim-rights.victim-compensation",
+          "name": "Victim compensation",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.victim-rights.being-told-when-someone-is-released",
+          "name": "Being told when someone is released",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.protection-orders",
+      "name": "PROTECTION ORDERS",
+      "micro": [
+        {
+          "id": "crimes.protection-orders.the-three-kinds-of-ppo",
+          "name": "The three kinds of PPO",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.protection-orders.getting-a-ppo",
+          "name": "Getting a PPO",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.protection-orders.when-a-ppo-is-broken",
+          "name": "When a PPO is broken",
+          "file": null,
+          "live": false
+        }
+      ],
+      "quiet": true,
+      "care": true
+    },
+    {
+      "id": "crimes.domestic-violence",
+      "name": "DOMESTIC VIOLENCE",
+      "micro": [
+        {
+          "id": "crimes.domestic-violence.what-counts-as-domestic-violence",
+          "name": "What counts as domestic violence",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.domestic-violence.getting-help-and-staying-safe",
+          "name": "Getting help and staying safe",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.domestic-violence.guns-and-domestic-violence",
+          "name": "Guns and domestic violence",
+          "file": null,
+          "live": false
+        }
+      ],
+      "quiet": true,
+      "care": true
+    },
+    {
+      "id": "crimes.stalking-harassment",
+      "name": "STALKING, HARASSMENT",
+      "micro": [
+        {
+          "id": "crimes.stalking-harassment.what-stalking-is",
+          "name": "What stalking is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.stalking-harassment.online-harassment",
+          "name": "Online harassment",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.stalking-harassment.reporting-it",
+          "name": "Reporting it",
+          "file": null,
+          "live": false
+        }
+      ],
+      "quiet": true,
+      "care": true
+    },
+    {
+      "id": "crimes.scams-identity-theft",
+      "name": "SCAMS, IDENTITY THEFT",
+      "micro": [
+        {
+          "id": "crimes.scams-identity-theft.common-scams",
+          "name": "Common scams",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.scams-identity-theft.fake-police-and-warrant-calls",
+          "name": "Fake police and warrant calls",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.scams-identity-theft.identity-theft-steps",
+          "name": "Identity theft steps",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "crimes.hate-crimes",
+      "name": "HATE CRIMES",
+      "micro": [
+        {
+          "id": "crimes.hate-crimes.what-makes-it-a-hate-crime",
+          "name": "What makes it a hate crime",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.hate-crimes.michigans-ethnic-intimidation-law",
+          "name": "Michigan's ethnic intimidation law",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "crimes.hate-crimes.reporting-bias",
+          "name": "Reporting bias",
+          "file": null,
+          "live": false
+        }
+      ]
+    }
+  ]
+}

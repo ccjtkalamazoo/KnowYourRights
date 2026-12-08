@@ -47,8 +47,25 @@ could never fill a 30-question bank.
   should you do...", "Who decides...", "What is your right..."). Legal detail
   moves to THE LAW card. See CONTENT.md.
 - **Schema:** a bank needs at least 8 questions (was 30). `hint` is optional.
-- **Status:** decided and documented. The game itself still runs on chapters and
-  rounds until the rework is built on the `new-rules` branch.
+- **Built** on the `new-rules` branch, 8 December 2026. Groups show as folders;
+  tapping one lists its micro topics. Existing Courthouse and Juvenile questions
+  were split into 34 micro topic files (old question IDs kept). 10 Arrest and
+  Court micro topics are playable now (5 or more questions, from chapters that
+  were already live). The rest show "Coming soon" until their 8 are written.
+  Juvenile content moved to Stops and Searches and Young People and stays off
+  until reviewed, as before.
+- **Playable rule:** a micro topic plays once it has at least 5 questions and is
+  marked live. Fewer than 8 is flagged by `tools/validate_content.py`.
+- **Saved progress:** the saved format changed (version 2), so progress saved
+  under the old chapters and rounds starts fresh.
+- **Old files:** the retired chapter files (`content/court/0*.json`,
+  `content/juvenile/`) and the old district folders (`stop`, `arrest`, `saying`,
+  `bystander`, `jail`, `after`) are no longer used. They stay in the repo as a
+  record until someone deletes them.
+- **Checker:** `tools/validate_content.py` now follows `content/index.json` and
+  each topic's `meta.json`, so it only checks files the game uses. It still
+  reports older content problems: Juvenile questions use misconception codes
+  missing from `misconceptions.json`, and one has a scenario that is too long.
 
 ## 8 December 2026: music and sound
 

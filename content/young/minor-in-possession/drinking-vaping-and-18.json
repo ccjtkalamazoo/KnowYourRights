@@ -1,0 +1,507 @@
+{
+  "chapterId": "young.minor-in-possession.drinking-vaping-and-18",
+  "districtId": "young",
+  "name": "Drinking, vaping and 18",
+  "safetyNote": "The law changes when you turn 18. That does not mean it leaves you alone until then. Do what an officer tells you to do, the same as an adult would, and sort the rest out later. Being under 18 does not get you out of anything. What it changes is the process: who has to be called, which court hears it, and what happens after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.04.006",
+      "version": 1,
+      "q": "A friend says you can buy a vape at 18 in Michigan. What is the actual age?",
+      "options": [
+        {
+          "id": "juvenile.04.006.a",
+          "text": "Twenty-one. State law and federal law both put it there.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.006.b",
+          "text": "Eighteen, the same as everything except alcohol.",
+          "isCorrect": false,
+          "explanation": "Alcohol is not the only thing at 21. Tobacco and vapes sit there too.",
+          "misconceptionCode": "eighteen_is_the_only_line"
+        },
+        {
+          "id": "juvenile.04.006.c",
+          "text": "Eighteen for vapes, twenty-one only for cigarettes.",
+          "isCorrect": false,
+          "explanation": "Vapes are covered by the same age rule. They are not a gap in it.",
+          "misconceptionCode": "vapes_are_not_tobacco"
+        },
+        {
+          "id": "juvenile.04.006.d",
+          "text": "Twenty-one to sell one, with no age at all to buy one.",
+          "isCorrect": false,
+          "explanation": "Buying is not free. A minor who buys or uses one can face a penalty too.",
+          "misconceptionCode": "only_selling_is_illegal"
+        }
+      ],
+      "hint": "How many things are actually at 21, not 18?",
+      "principle": "The age for tobacco and vapes in Michigan is 21. A federal law says so and a state law says so. Most people guess 18, because 18 is the age for almost everything else. It is not the age here, and it is not the age for alcohol. A kid who buys or uses one can face a penalty, and so can a store that sells it. This is the clearest case of a line sitting somewhere people do not expect.",
+      "keyPhrase": {
+        "quote": "Vapes are 21 here, not 18.",
+        "gloss": "Adulthood at 18 does not move this one."
+      },
+      "scenario": {
+        "setup": "Outside a gas station after school, somebody very confident about the law.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "It's 18 for vapes. Only alcohol is 21."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm pretty sure it's 21 for both now."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Since when?"
+          },
+          {
+            "label": "YOU",
+            "text": "A few years back. Federal and state."
+          },
+          {
+            "label": "YES",
+            "text": "You are not the one holding it when somebody checks."
+          },
+          {
+            "label": "NO",
+            "text": "You find out the real age from a police officer instead of from a friend."
+          }
+        ],
+        "note": "The store gets in trouble too. That is why they check."
+      }
+    },
+    {
+      "id": "juvenile.04.007",
+      "version": 1,
+      "q": "You wake up on your 18th birthday. What actually changes that day?",
+      "options": [
+        {
+          "id": "juvenile.04.007.a",
+          "text": "You can vote and sign a contract, and a new case starts in adult court.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.007.b",
+          "text": "Everything, including buying alcohol and tobacco.",
+          "isCorrect": false,
+          "explanation": "Those two sit at 21, not 18. Turning 18 does not move them.",
+          "misconceptionCode": "eighteen_is_the_only_line"
+        },
+        {
+          "id": "juvenile.04.007.c",
+          "text": "Nothing much. The real line in Michigan is 21.",
+          "isCorrect": false,
+          "explanation": "Plenty changes. Voting, contracts, and which court hears a new case all move at 18.",
+          "misconceptionCode": "nothing_changes_at_18"
+        },
+        {
+          "id": "juvenile.04.007.d",
+          "text": "Only voting. Everything else waits until you are 21.",
+          "isCorrect": false,
+          "explanation": "Voting is one of several. Signing a contract and being sued are others.",
+          "misconceptionCode": "only_voting_changes"
+        }
+      ],
+      "hint": "Some things move that day. Do all of them?",
+      "principle": "Eighteen is the age of majority in Michigan. You can vote, sign a contract that holds up, sue and be sued, and anything new you are accused of starts in adult court. What does not move is the set of rules built on a different number. Alcohol and tobacco stay at 21. A juvenile case that was already open stays where it was. It is a real line, and it is not the only line, which is the thing most people get wrong about it.",
+      "keyPhrase": {
+        "quote": "Eighteen moves some rules. Not all of them.",
+        "gloss": "The age of majority is one line among several."
+      },
+      "scenario": {
+        "setup": "Your kitchen the morning of your birthday, with a list of things people told you.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "You can do everything now."
+          },
+          {
+            "label": "YOU",
+            "text": "Not everything."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Like what?"
+          },
+          {
+            "label": "YOU",
+            "text": "Anything at 21. And the thing from last year is still going."
+          },
+          {
+            "label": "YES",
+            "text": "You know which promises today actually keeps."
+          },
+          {
+            "label": "NO",
+            "text": "You find out on the spot which ones it does not."
+          }
+        ],
+        "note": "If you have an open case, ask what your birthday does to it. The answer is specific to you."
+      }
+    },
+    {
+      "id": "juvenile.04.010",
+      "version": 1,
+      "q": "A 15-year-old and a 25-year-old get caught doing the same thing. What does the officer have to do differently?",
+      "options": [
+        {
+          "id": "juvenile.04.010.a",
+          "text": "Nothing that night. What changes is everything that comes after.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.010.b",
+          "text": "Go easier, since the law says minors get handled more gently.",
+          "isCorrect": false,
+          "explanation": "There is no rule requiring that. Some officers do. It is not something to count on.",
+          "misconceptionCode": "being_a_kid_gets_leniency"
+        },
+        {
+          "id": "juvenile.04.010.c",
+          "text": "Ease off, as long as the young person stays polite about it.",
+          "isCorrect": false,
+          "explanation": "Being polite is worth doing and it is not a rule anybody has to follow.",
+          "misconceptionCode": "politeness_is_a_rule"
+        },
+        {
+          "id": "juvenile.04.010.d",
+          "text": "Nothing at all, then or after. Age changes none of it.",
+          "isCorrect": false,
+          "explanation": "Plenty is different afterward: who gets told, which court, how the record works.",
+          "misconceptionCode": "age_changes_nothing"
+        }
+      ],
+      "hint": "Two questions here. Tonight, and after.",
+      "principle": "Being under 18 is not a discount and it is not a defense. The law applies to you now. An officer can act on it now. Nothing says anybody has to be gentle about it. What being under 18 changes is the part that comes after. A parent has to be told. A different court hears it. The record works another way. That is a real difference. It is just not the difference people hope for in the moment.",
+      "keyPhrase": {
+        "quote": "Being a kid is not a discount.",
+        "gloss": "The night is the same. What follows is different."
+      },
+      "scenario": {
+        "setup": "A bus stop after dark, two people being spoken to at once.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "They'll let us off. We're minors."
+          },
+          {
+            "label": "YOU",
+            "text": "That's not how it works."
+          },
+          {
+            "label": "FRIEND",
+            "text": "It always works."
+          },
+          {
+            "label": "YOU",
+            "text": "Just do what he says. We can sort it out after."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing gets worse because somebody argued about a rule that does not exist."
+          },
+          {
+            "label": "NO",
+            "text": "One of you tests a theory in front of the person it is about."
+          }
+        ],
+        "note": "Do what you are told, the same as an adult would. The difference comes later, not now."
+      }
+    },
+    {
+      "id": "juvenile.04.012",
+      "version": 1,
+      "q": "A neighbour sees a 15-year-old and a 30-year-old breaking a car window. Who can he call the police about?",
+      "options": [
+        {
+          "id": "juvenile.04.012.a",
+          "text": "Both of them. Being 15 does not send him to somebody else.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.012.b",
+          "text": "Only the 30-year-old. A minor gets handed to a parent instead.",
+          "isCorrect": false,
+          "explanation": "There is no rule sending him to a parent. He can call police about either one.",
+          "misconceptionCode": "minors_get_a_parent_call_instead"
+        },
+        {
+          "id": "juvenile.04.012.c",
+          "text": "Both, though police will not actually come out for a 15-year-old.",
+          "isCorrect": false,
+          "explanation": "Police respond to calls about people under 18 all the time.",
+          "misconceptionCode": "police_do_not_handle_minors"
+        },
+        {
+          "id": "juvenile.04.012.d",
+          "text": "Both, but nothing at all happens to the 15-year-old afterward.",
+          "isCorrect": false,
+          "explanation": "Plenty can happen. A different court and a different process is not nothing.",
+          "misconceptionCode": "being_a_kid_gets_leniency"
+        }
+      ],
+      "hint": "Does being 15 change who he is allowed to call?",
+      "principle": "Being under 18 does not put you outside the reach of anybody who could call the police on an adult. A store, a neighbour, a bus driver, a stranger, all of them can, and being 15 does not send them to your parents instead. What changes is everything after the call: a parent has to be told, a different court hears it, and the record works another way. That is a real difference. It is just not a difference in whether the call can be made.",
+      "keyPhrase": {
+        "quote": "Being 15 does not stop anybody picking up a phone.",
+        "gloss": "The call is the same. What follows it is not."
+      },
+      "scenario": {
+        "setup": "A street outside a park, with somebody watching from a porch.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "He can't call the cops on us, we're minors."
+          },
+          {
+            "label": "YOU",
+            "text": "He can."
+          },
+          {
+            "label": "FRIEND",
+            "text": "That's not a thing."
+          },
+          {
+            "label": "YOU",
+            "text": "It is. Just wait here and don't make it worse."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing gets added on top of what already happened."
+          },
+          {
+            "label": "NO",
+            "text": "One of you runs on a theory that was never true."
+          }
+        ],
+        "note": "Do what you are told and sort it out afterward. Running turns one thing into two."
+      }
+    },
+    {
+      "id": "juvenile.04.016",
+      "version": 1,
+      "q": "A 16-year-old is caught with a beer for the first time in Michigan. What kind of case is that?",
+      "options": [
+        {
+          "id": "juvenile.04.016.a",
+          "text": "A civil infraction, which means a fine and no jail time.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.016.b",
+          "text": "A misdemeanor, which can carry jail time.",
+          "isCorrect": false,
+          "explanation": "A second one is a misdemeanor. A first one sits below that.",
+          "misconceptionCode": "mip_is_always_criminal"
+        },
+        {
+          "id": "juvenile.04.016.c",
+          "text": "A school matter, handled by the district instead of a court.",
+          "isCorrect": false,
+          "explanation": "A school can have its own rules about it, but this is a court case either way.",
+          "misconceptionCode": "alcohol_is_a_school_matter"
+        },
+        {
+          "id": "juvenile.04.016.d",
+          "text": "A charge that only starts counting once he turns 18.",
+          "isCorrect": false,
+          "explanation": "The rule applies to him now. Turning 18 is not what switches it on.",
+          "misconceptionCode": "age_starts_the_rules"
+        }
+      ],
+      "hint": "A first one and a second one are not the same thing here.",
+      "principle": "Michigan changed this. A first minor in possession is a state civil infraction, which works more like a ticket than a crime. The fine is up to $100 and there is no jail for it. A court can still order things like community service or a substance screening. A second one is a misdemeanor, which is a crime. So a first one is real and it is on a record somewhere. It is just not the criminal charge most people picture.",
+      "keyPhrase": {
+        "quote": "The first one is a ticket, not a crime.",
+        "gloss": "Real, but not criminal."
+      },
+      "scenario": {
+        "setup": "A driveway the morning after a party that ended badly.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "So you have a record now."
+          },
+          {
+            "label": "YOU",
+            "text": "It's a civil infraction. Closer to a ticket."
+          },
+          {
+            "label": "FRIEND",
+            "text": "That's still a record."
+          },
+          {
+            "label": "YOU",
+            "text": "It is. It's just not a crime, and a second one would be."
+          },
+          {
+            "label": "YES",
+            "text": "You know what you are actually dealing with, which changes who you call and what you say."
+          },
+          {
+            "label": "NO",
+            "text": "You panic over a criminal record you do not have, or shrug off a second one that would be."
+          }
+        ],
+        "note": "The alcohol line is 21, not 18. Being over 18 does not move it."
+      }
+    },
+    {
+      "id": "juvenile.04.017",
+      "version": 1,
+      "q": "Michigan's minor in possession law can be broken more than one way. Which of these is enough by itself?",
+      "options": [
+        {
+          "id": "juvenile.04.017.a",
+          "text": "Having alcohol in your body, with nothing in your hands.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.017.b",
+          "text": "Standing in a room where other people are drinking.",
+          "isCorrect": false,
+          "explanation": "Being near it is not covered. What is on you or in you is.",
+          "misconceptionCode": "presence_is_possession"
+        },
+        {
+          "id": "juvenile.04.017.c",
+          "text": "Knowing that friends are planning to drink later.",
+          "isCorrect": false,
+          "explanation": "Knowing about a plan is not part of the law. It reaches what you did, not what you heard.",
+          "misconceptionCode": "knowing_is_involvement"
+        },
+        {
+          "id": "juvenile.04.017.d",
+          "text": "Riding home with somebody who has been drinking.",
+          "isCorrect": false,
+          "explanation": "The law is about your own alcohol, not the driver's. That is a different offense and it is theirs.",
+          "misconceptionCode": "association_is_a_violation"
+        }
+      ],
+      "hint": "The law is not only about what you are holding.",
+      "principle": "The law covers buying, trying to buy, drinking, trying to drink, having it, trying to have it, and having any alcohol in your body at all. That last one is the one people miss. If there is alcohol in your system, the can can be long gone and it still counts. An officer with reasonable cause can ask for a breath test. Being around other people who are drinking is not the same thing, and neither is knowing about it.",
+      "keyPhrase": {
+        "quote": "In your body counts too.",
+        "gloss": "Empty hands is not the same as clear."
+      },
+      "scenario": {
+        "setup": "A parking lot, headlights, an officer walking toward a group.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "Just say it isn't yours. You're not holding anything."
+          },
+          {
+            "label": "YOU",
+            "text": "That isn't the only thing they look at."
+          },
+          {
+            "label": "FRIEND",
+            "text": "What else is there?"
+          },
+          {
+            "label": "YOU",
+            "text": "Whether it's in me."
+          },
+          {
+            "label": "YES",
+            "text": "You understand why a question about drinking matters as much as a question about holding."
+          },
+          {
+            "label": "NO",
+            "text": "You think setting it down solved it."
+          }
+        ],
+        "note": "Knowing the rule is not a reason to start talking. You still do not have to answer questions."
+      }
+    },
+    {
+      "id": "juvenile.04.018",
+      "version": 1,
+      "q": "A 16-year-old is at a party and a friend has drunk so much she will not wake up. He has been drinking too. What does Michigan law do if he calls for help?",
+      "options": [
+        {
+          "id": "juvenile.04.018.a",
+          "text": "It protects him from a minor in possession, and her too.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.018.b",
+          "text": "It protects her, since she is the one who needed help.",
+          "isCorrect": false,
+          "explanation": "The friend who came with her is covered as well. That is the part the law was written for.",
+          "misconceptionCode": "only_the_sick_one_is_covered"
+        },
+        {
+          "id": "juvenile.04.018.c",
+          "text": "It protects neither of them, because both had been drinking.",
+          "isCorrect": false,
+          "explanation": "Drinking is the situation the exception was built for. It is not what cancels it.",
+          "misconceptionCode": "helping_costs_you"
+        },
+        {
+          "id": "juvenile.04.018.d",
+          "text": "It protects him only if he had not been drinking himself.",
+          "isCorrect": false,
+          "explanation": "There is no sober requirement. A kid deciding whether to call is not supposed to have to think about that.",
+          "misconceptionCode": "must_be_sober_to_call"
+        }
+      ],
+      "hint": "The law was written to get somebody to make the call.",
+      "principle": "Michigan wrote an exception into the minor in possession law on purpose. A minor who has been drinking and goes to a hospital for help, or is brought there, is not in violation. Neither is a minor who came with them. The state decided a kid deciding whether to call should not be weighing a ticket against a life. One honest part: if the person is under 18, the hospital has to tell a parent what is going on. It does not stay private. It just does not become a case.",
+      "keyPhrase": {
+        "quote": "Calling for help does not cost you the ticket.",
+        "gloss": "The law took that excuse away on purpose."
+      },
+      "scenario": {
+        "setup": "A basement at one in the morning, somebody who will not wake up.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "If we call, we all get in trouble."
+          },
+          {
+            "label": "YOU",
+            "text": "Not for this. There's an exception."
+          },
+          {
+            "label": "FRIEND",
+            "text": "For her, maybe. Not us."
+          },
+          {
+            "label": "YOU",
+            "text": "For us too. I'm calling."
+          },
+          {
+            "label": "YES",
+            "text": "The person gets help and the law already decided not to punish you for it."
+          },
+          {
+            "label": "NO",
+            "text": "You are guessing about a rule that already says you are covered."
+          }
+        ],
+        "note": "If somebody will not wake up, call 911. Nothing else on this screen matters more than that."
+      }
+    }
+  ]
+}

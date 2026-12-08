@@ -1,0 +1,259 @@
+{
+  "chapterId": "sentencing.probation.probation-officers",
+  "districtId": "sentencing",
+  "name": "Probation officers",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.005",
+      "version": 1,
+      "q": "You get put on probation. What is a probation officer's job?",
+      "options": [
+        {
+          "id": "court.02.005.a",
+          "text": "Checking whether you follow the conditions.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.005.b",
+          "text": "Helping you find a job and stay on track.",
+          "isCorrect": false,
+          "explanation": "A probation officer may want you to do well. The job is still checking and reporting.",
+          "misconceptionCode": "probation_officer_is_support"
+        },
+        {
+          "id": "court.02.005.c",
+          "text": "Deciding whether you go to jail.",
+          "isCorrect": false,
+          "explanation": "A probation officer reports. A judge decides what happens next.",
+          "misconceptionCode": "officer_decides_jail"
+        },
+        {
+          "id": "court.02.005.d",
+          "text": "Speaking for you in court.",
+          "isCorrect": false,
+          "explanation": "Your lawyer argues your side. A probation officer does not.",
+          "misconceptionCode": "officer_speaks_for_you"
+        }
+      ],
+      "hint": "The word probation comes with a list attached.",
+      "principle": "Probation is a court order with rules attached. A probation officer checks if those rules are being kept, and reports to the court. Many probation officers want you to do well. That does not change who a probation officer reports to.",
+      "keyPhrase": {
+        "quote": "A probation officer checks and reports.",
+        "gloss": "Kind is not the same as on your side."
+      },
+      "scenario": {
+        "setup": "Your cousin finished probation last year and is explaining it.",
+        "lines": [
+          {
+            "label": "COUSIN",
+            "text": "She was decent to me. But her job was checking I did what the order said."
+          },
+          {
+            "label": "YOU",
+            "text": "So not a support worker."
+          }
+        ],
+        "note": "A probation officer checks whether a court order is being followed, and reports to the court."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.006",
+      "version": 1,
+      "q": "You tell your probation officer you missed a drug test. Who else finds out?",
+      "options": [
+        {
+          "id": "court.02.006.a",
+          "text": "The court.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.006.b",
+          "text": "Nobody, if the officer decides to let it go.",
+          "isCorrect": false,
+          "explanation": "A probation officer's job is to report to the court. Letting it go is not part of that job.",
+          "misconceptionCode": "officer_can_bury_it"
+        },
+        {
+          "id": "court.02.006.c",
+          "text": "Your lawyer, before anybody else.",
+          "isCorrect": false,
+          "explanation": "Your lawyer is not in that loop. Reports go to the court.",
+          "misconceptionCode": "lawyer_told_first"
+        },
+        {
+          "id": "court.02.006.d",
+          "text": "Nobody outside that office.",
+          "isCorrect": false,
+          "explanation": "Notes made by a probation officer are made for the court and end up there.",
+          "misconceptionCode": "it_stays_in_the_file"
+        }
+      ],
+      "hint": "Who does a probation officer report to?",
+      "principle": "A probation officer reports to the court. What you say gets written down. It can end up in a report a judge reads. Nothing is private here. That is the difference between an officer and a lawyer. One keeps what you say. One passes it on.",
+      "keyPhrase": {
+        "quote": "Nothing you tell a probation officer is private.",
+        "gloss": "It goes to the court."
+      },
+      "scenario": {
+        "setup": "A youth worker at the community centre is taking questions.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "If somebody tells their probation officer they slipped up, where does that go?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Into a report the judge reads. That's the job."
+          },
+          {
+            "label": "YES",
+            "text": "Nobody in that room walks in expecting a private chat."
+          },
+          {
+            "label": "NO",
+            "text": "Somebody says something they meant privately and reads it back at a hearing."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.007",
+      "version": 1,
+      "q": "Your probation officer says it is fine to skip next month's meeting. Who has to make that official?",
+      "options": [
+        {
+          "id": "court.02.007.a",
+          "text": "The judge.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.007.b",
+          "text": "Nobody. The officer saying it is enough.",
+          "isCorrect": false,
+          "explanation": "A probation officer can decide day-to-day things and cannot rewrite a court order.",
+          "misconceptionCode": "officer_can_change_terms"
+        },
+        {
+          "id": "court.02.007.c",
+          "text": "Your lawyer.",
+          "isCorrect": false,
+          "explanation": "Your lawyer can ask the court to change something. Agreeing is not changing.",
+          "misconceptionCode": "lawyer_can_change_terms"
+        },
+        {
+          "id": "court.02.007.d",
+          "text": "The probation department.",
+          "isCorrect": false,
+          "explanation": "The office that supervises you follows the order. It does not write it.",
+          "misconceptionCode": "department_sets_the_terms"
+        }
+      ],
+      "hint": "Who wrote the conditions in the first place?",
+      "principle": "Probation rules come from a court order. So only the court can change them. An officer can decide small day to day things. An officer cannot rewrite the order. Real changes go back to the judge. Rules do get changed, and probation does get ended early, through the court.",
+      "keyPhrase": {
+        "quote": "Only the court changes a court order.",
+        "gloss": "Everything else is somebody's say-so."
+      },
+      "scenario": {
+        "setup": "Your uncle, about somebody at work who is on probation.",
+        "lines": [
+          {
+            "label": "UNCLE",
+            "text": "His officer said skip a month. He asked for it in writing."
+          },
+          {
+            "label": "YOU",
+            "text": "Why bother?"
+          },
+          {
+            "label": "YES",
+            "text": "There is something to point at when the court asks."
+          },
+          {
+            "label": "NO",
+            "text": "A missed meeting becomes a violation and nobody remembers the phone call."
+          }
+        ]
+      },
+      "setting": "phone",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.008",
+      "version": 2,
+      "q": "Your probation officer is easy to talk to. Is anything you say to a probation officer private?",
+      "options": [
+        {
+          "id": "court.02.008.a",
+          "text": "No.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.008.b",
+          "text": "Yes, the same as with a lawyer.",
+          "isCorrect": false,
+          "explanation": "Your lawyer has to keep what you say. A probation officer has to pass it on.",
+          "misconceptionCode": "assigned_means_confidential"
+        },
+        {
+          "id": "court.02.008.c",
+          "text": "Yes, if you ask for it to be kept quiet.",
+          "isCorrect": false,
+          "explanation": "Asking for something to stay quiet does not create confidentiality that was never there.",
+          "misconceptionCode": "you_can_ask_for_privacy"
+        },
+        {
+          "id": "court.02.008.d",
+          "text": "Only the parts not about your case.",
+          "isCorrect": false,
+          "explanation": "Nothing is carved out. A probation officer's job is reporting, whatever the subject is.",
+          "misconceptionCode": "personal_talk_stays_private"
+        }
+      ],
+      "hint": "One person in this system has a duty to keep your secrets, and it is not this one.",
+      "principle": "Nothing you say to a probation officer is private. That is not a trick. A probation officer's job is to report to the court, and reporting is the opposite of keeping. Your lawyer is the only person who has to keep what you say.",
+      "keyPhrase": {
+        "quote": "Only your lawyer keeps what you say.",
+        "gloss": "A probation officer's job is to pass it on."
+      },
+      "scenario": {
+        "setup": "A friend is worried about somebody in her family.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "He wants to tell his probation officer something off the record."
+          },
+          {
+            "label": "YOU",
+            "text": "There isn't one. That's what a lawyer's for."
+          },
+          {
+            "label": "YES",
+            "text": "It goes to a lawyer, where it stays."
+          },
+          {
+            "label": "NO",
+            "text": "He says it to the one person whose job is passing it on."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

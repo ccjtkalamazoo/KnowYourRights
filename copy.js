@@ -43,8 +43,8 @@ export const R = {
     loadErrorBody: "Check your connection and try again.",
     retryLabel: "TRY AGAIN",
     continueEyebrow: "CONTINUE",
-    continueLine: (topic, chapter, round) => `${topic}: ${chapter}, Round ${round}`,
-    chaptersDone: (n, of) => `${n} of ${of} chapters`,
+    continueLine: (topic, group, micro) => `${topic}: ${micro}`,
+    chaptersDone: (n, of) => `${n} of ${of} cleared`,
     chapters: (n) => (n === 1 ? "1 chapter" : `${n} chapters`),
     soon: "Coming soon",
     specialTitle: "Special topics",
@@ -64,26 +64,31 @@ export const R = {
   // ---------------------------------------------------------------------------
   path: {
     backLabel: "Back to topics",
-    chaptersDone: (n, of) => `${n} of ${of} chapters`,
+    chaptersDone: (n, of) => `${n} of ${of} cleared`,
     starsOf: (n, of) => `★ ${n} of ${of}`,
-    inOrder: "Chapters open in order.",
-    anyOrder: "Play the chapters in any order.",
+    inOrder: "Groups open in order. Clear one quiz in a group to open the next.",
+    anyOrder: "Play anything, in any order.",
     chapterN: (n) => `CHAPTER ${n}`,
-    doneTag: (n) => `✓ CHAPTER ${n}`,
+    doneTag: () => "✓ DONE",
+    moreSoon: "✓ MORE COMING",
+    anytime: "OPEN ANY TIME",
     inProgress: "IN PROGRESS",
     notStarted: "NOT STARTED",
-    roundsOf: (n, of) => `${n} of ${of} rounds`,
+    roundsOf: (n, of) => `${n} of ${of} cleared`,
+    quizzes: (n) => (n === 1 ? "1 quiz" : `${n} quizzes`),
     locked: "Locked",
-    lockedHint: (n) => `Finish chapter ${n} to open this one`,
+    lockedHint: (name) => `Clear one quiz in ${name} to open this`,
     soon: "Coming soon",
     perfect: "Perfect, all stars",
     round: (n) => `Round ${n}`,
     upNext: "Up next",
+    play: "Play",
     replay: "Play again",
     playRound: (n) => `PLAY ROUND ${n}`,
-    playChapterRound: (n, round) => `PLAY CHAPTER ${n}, ROUND ${round}`,
+    playMicro: (name) => `PLAY: ${name.toUpperCase()}`,
     close: "Close",
-    topicDone: "Topic complete. Replay any round for more stars.",
+    topicDone: "Everything here is cleared. Replay any quiz for more stars.",
+    soonNote: "More quizzes are being written.",
     coversLabel: "What this topic covers",
     notice: "Not legal advice. Rules can change from state to state. If something real is happening, talk to a lawyer."
   },
@@ -106,19 +111,20 @@ export const R = {
   },
 
   // ---------------------------------------------------------------------------
-  // The 1 to 10 rating, asked for every chapter: once before round 1 and once
-  // after round 3 is cleared. Word for word the same both times, so the two
-  // numbers can be compared.
+  // The 1 to 10 rating, asked for every micro topic: once before the first
+  // quiz and once the first time it is cleared. Word for word the same both
+  // times, so the two numbers can be compared. Either one can be skipped.
   // ---------------------------------------------------------------------------
   rating: {
     beforeTitle: "Before you start",
     beforeSub: "One quick question. There is no wrong answer.",
-    afterTitle: "Chapter complete!",
-    afterTitleQuiet: "Chapter finished",
+    afterTitle: "Cleared!",
+    afterTitleQuiet: "Finished",
     afterSub: "Same question as before. Has anything changed?",
-    question: "How well do you understand",
+    question: "How well do you understand this?",
     chapterLabel: (n) => `Chapter ${n}`,
-    startLabel: "START ROUND 1",
+    startLabel: "START",
+    skip: "Skip",
     afterLabel: "SEE MY RESULTS",
     pick: "Pick a number to continue"
   },
@@ -130,7 +136,7 @@ export const R = {
   // ---------------------------------------------------------------------------
   quiet: {
     right: "That’s right.",
-    finished: "Round finished",
+    finished: "Finished",
     passedBody: (n, of) => `${n} of ${of} right. You can move on.`,
     chapterThanks: "Thank you for taking the time to learn this.",
     careTitle: "If this brings something up for you",
@@ -146,7 +152,7 @@ export const R = {
     of: (n, of) => `Question ${n} of ${of}`,
     lockLabel: "LOCK IN",
     pickFirst: "Pick an answer first",
-    quitLabel: "Quit round",
+    quitLabel: "Quit quiz",
     heartsLabel: (n) => (n === 1 ? "1 heart left" : `${n} hearts left`),
     playingFor: "for"
   },
@@ -175,22 +181,23 @@ export const R = {
   // The end of a round
   // ---------------------------------------------------------------------------
   end: {
-    where: (topic, ch, r) => `${topic} · Chapter ${ch} · Round ${r}`,
-    cleared: "Round cleared!",
-    perfect: "Perfect round!",
+    where: (topic, micro) => `${topic} · ${micro}`,
+    cleared: "Cleared!",
+    perfect: "Perfect!",
     soClose: "So close.",
     outOfHearts: "Out of hearts.",
     rightOf: (n, of) => `${n} of ${of} right.`,
     nextStar: "Get all 5 for the third star.",
     allStars: "All 3 stars.",
     soCloseBody: "3 right. You needed 4.\nOne more and you pass.",
-    failBody: (n) => `${n} right before your second miss. You need 4 of 5 to clear a round.`,
-    retryNote: "A retry gives you 5 new questions.",
-    chapterDone: (n) => `Chapter ${n} complete. Badge earned.`,
-    nextChapterOpen: (n) => `Chapter ${n} is open.`,
-    topicDone: "You cleared every round in this topic.",
+    failBody: (n) => `${n} right before your second miss. You need 4 of 5 to pass.`,
+    retryNote: "A retry mixes in questions you have not seen.",
+    chapterDone: (name) => `All of ${name} cleared.`,
+    chapterDoneSoFar: (name) => `Everything in ${name} so far is cleared. More is coming.`,
+    nextChapterOpen: (name) => `${name} is open now.`,
+    topicDone: "You cleared everything in this topic so far.",
     climbedTo: "You climbed to",
-    nextRound: "NEXT ROUND",
+    nextRound: "NEXT QUIZ",
     tryAgain: "TRY AGAIN",
     backTo: (topic) => `Back to ${topic}`,
     share: "Share my result",
@@ -205,8 +212,8 @@ export const R = {
   // Leaving a round
   // ---------------------------------------------------------------------------
   homeConfirm: {
-    title: "Quit this round?",
-    body: "This round will not count.",
+    title: "Quit this quiz?",
+    body: "This quiz will not count.",
     leaveLabel: "Quit",
     stayLabel: "Keep playing"
   },
@@ -218,7 +225,7 @@ export const R = {
   },
   sound: { on: "Sound on", off: "Sound off", music: "Music", effects: "Sound effects", menu: "Sound settings" },
   loading: "Dealing the questions…",
-  loadErrorTitle: "That round did not load.",
+  loadErrorTitle: "That quiz did not load.",
   loadErrorBody: "Its questions could not be fetched. Check your connection and try again.",
   backLabel: "BACK",
 
@@ -234,7 +241,7 @@ export const R = {
     retryTitle: "Not that one.",
     retryBody: "Crossed off. Pick another and lock it in again.",
     bailConfirmTitle: "Skip the tutorial?",
-    bailConfirmBody: "It takes about two minutes and walks you through one round. You can come back to it from the topics screen.",
+    bailConfirmBody: "It takes about two minutes and walks you through one quiz. You can come back to it from the topics screen.",
     bailConfirmPrimary: "Skip it",
     bailConfirmSecondary: "Keep going",
     endTitle: "You're ready.",

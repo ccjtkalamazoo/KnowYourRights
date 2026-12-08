@@ -7,23 +7,29 @@
 //   start       the title screen
 //   safety      the safety brief, always before anything is played
 //   topics      pick any topic (map.js)
-//   path        one topic's chapters, as folders (district.js)
-//   ratebefore  the 1 to 10 rating, before round 1 of a chapter
-//   loading     fetching a chapter's questions
+//   path        one topic's groups, as folders (district.js)
+//   ratebefore  the 1 to 10 rating, before a micro topic's first quiz
+//   loading     fetching a micro topic's questions
 //   playing     a question is live, waiting for a pick
 //   locking     answer locked, a short pause before the result
 //   feedback    right or wrong, shown on the answers themselves
 //   card        the two review cards, one screen each (cardIdx 0 and 1)
-//   rateafter   the same rating again, once round 3 of a chapter is cleared
+//   rateafter   the same rating again, the first time a micro topic is cleared
 //   roundEnd    cleared, so close, or out of hearts (also the tutorial's end)
 //   rointro / ropost / roend   the special topic's own screens
 //
 // ---------------------------------------------------------------------------
 // THE ROUND RULES (December 2026)
 // ---------------------------------------------------------------------------
-// See rules.js. In short: 5 questions, 2 hearts, 4 right to clear, 3 rounds per
-// chapter in order, a $100 to $1 million ladder that climbs with right answers.
-// No hints, no shop, no points, no bonus round.
+// See rules.js. In short: 5 questions, 2 hearts, 4 right to clear, a $100 to
+// $1 million ladder that climbs with right answers. No hints, no shop, no
+// points, no bonus round.
+//
+// MICRO TOPICS (December 2026): a topic holds groups (folders; the code still
+// calls a group `chapterMeta`), and a group holds micro topics. A quiz is one
+// micro topic: 5 questions dealt from its own 8-question file. `roundNum` is
+// the micro topic's place in its group, from 1, so `microMeta` below is
+// chapterMeta.micro[roundNum - 1]. See docs/MICRO-TOPICS.md.
 //
 // What makes a round feel good, from looking at how other learning games do it:
 //   * A right answer gets a chalk check drawn over it, a short chime, and the
@@ -46,10 +52,11 @@
 // ---------------------------------------------------------------------------
 // THE 1 TO 10 RATING
 // ---------------------------------------------------------------------------
-// Every chapter asks "how well do you understand this?" before round 1 and
-// again once round 3 is cleared. Both are required. The numbers go out as
-// self_rating events (like the special topic); only the fact that a chapter was
-// rated is saved on the device, so nobody is asked twice.
+// Every micro topic asks "how well do you understand this?" before its first
+// quiz and again the first time it is cleared. Either can be skipped. The
+// numbers go out as self_rating events (like the special topic), and a skip
+// goes out as skipped: true with no rating. Only the fact that it was asked is
+// saved on the device, so nobody is asked twice.
 //
 // ---------------------------------------------------------------------------
 // TWO KINDS OF STATE, AND WHY THEY ARE SEPARATE
@@ -69,7 +76,7 @@
 import { c, u, C, U, LOGO, useState, useEffect, useRef, injectStyles } from "./theme.js";
 import { R } from "./copy.js";
 import {
-  ROUND_SIZE, HEARTS_PER_ROUND, PASS_MARK, ROUNDS_PER_CHAPTER,
+  ROUND_SIZE, HEARTS_PER_ROUND, PASS_MARK,
   prizeFor, playingFor, starsFor, fmtMoney,
   buildRoundDeck, buildDeck, buildTutorialDeck, shareText
 } from "./rules.js";
@@ -78,7 +85,7 @@ import * as EV from "./events.js";
 import { SfxEngine, MusicEngine } from "./audio.js";
 import { TopicsScreen, PartnerHomeCard, PartnerLogo, Folder, SoonFolder, topicColor, papersFor, titleCase } from "./map.js";
 import { TopicPathScreen } from "./district.js";
-import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, nextRound, topicProgress, loadSoundPrefs, saveSoundPrefs } from "./state.js";
+import { newSession, loadSession, saveSession, clearSaved, recordRound, clearTutorial, markRated, setLastTopic, chapterProgress, microProgress, liveChapters, nextRound, topicProgress, loadSoundPrefs, saveSoundPrefs } from "./state.js";
 import { loadChapter, loadTutorial, loadSpecial, loadDistricts } from "./content.js";
 import { TourOverlay, TourBail, TourBailConfirm, injectTourStyles, activeStep } from "./tutorial.js";
 
@@ -211,6 +218,8 @@ export function App() {
   }, [phase, roStep, roEndStep]); // eslint-disable-line
 
   const currentQ = deck[level];
+  // The micro topic being played (or about to be rated).
+  const microMeta = chapterMeta && chapterMeta.micro ? chapterMeta.micro[roundNum - 1] || null : null;
   const isQuiet = !isTutorial && !isSpecial && !!((chapterMeta && chapterMeta.quiet) || (district && district.quiet));
   // The music fades out while a quiet chapter is being played, and comes back after.
   useEffect(() => {
@@ -219,8 +228,6 @@ export function App() {
     // About half volume for the whole round, full volume everywhere else.
     music.current.setRound(["loading", "playing", "locking", "feedback", "card", "roundEnd"].includes(phase));
   }, [isQuiet, phase]);
-  // Chapter numbers count every chapter, written or not, matching the folders.
-  const chapterNumber = (d, ch) => (d && ch ? d.chapters.findIndex((x) => x.id === ch.id) + 1 : 0);
 
   // Per-question measurement (events.js). Reset each time a question is shown.
   // Tutorial answers are dictated by the tour, so they never enter the data.
@@ -334,57 +341,64 @@ export function App() {
   // -------------------------------------------------------------------------
   // Starting a round
   // -------------------------------------------------------------------------
-  // Deals 5 questions the player has not seen in this chapter, so the three
-  // rounds work through 15 different questions.
-  // Round 1 of a chapter that has not been rated yet goes to the rating first.
+  // Deals 5 of the micro topic's questions, ones not seen yet first. A micro
+  // topic that has not been rated yet goes to the rating first.
   const startRound = (d, chMeta, round) => {
-    if (round === 1 && !chapterProgress(session, chMeta.id).ratedBefore) {
+    const m = chMeta && chMeta.micro ? chMeta.micro[round - 1] : null;
+    if (!m || !m.live) return;
+    if (!microProgress(session, m.id).ratedBefore) {
       initAudio(); sfx.current.click();
       endRunIfPlaying();
       resetRound();
-      setDistrict(d); setChapterMeta(chMeta); setRoundNum(1);
+      setDistrict(d); setChapterMeta(chMeta); setRoundNum(round);
       setChapterRating(null);
-      EV.track("nav", { where: "chapter_rating_before", chapterId: chMeta.id });
+      EV.track("nav", { where: "chapter_rating_before", chapterId: m.id, groupId: chMeta.id });
       setPhase("ratebefore");
       return;
     }
     beginRound(d, chMeta, round);
   };
 
-  const submitRatingBefore = () => {
-    if (chapterRating == null || !district || !chapterMeta) return;
-    EV.track("self_rating", { topicId: district.id, chapterId: chapterMeta.id, when: "before", rating: chapterRating });
-    setSession((s) => markRated(s, chapterMeta.id, "before"));
-    beginRound(district, chapterMeta, 1);
+  const sendRating = (when, skip) => {
+    EV.track("self_rating", {
+      topicId: district.id, chapterId: microMeta.id, groupId: chapterMeta.id, when,
+      rating: skip ? null : chapterRating, skipped: !!skip
+    });
+    setSession((s) => markRated(s, microMeta.id, when));
   };
 
-  const submitRatingAfter = () => {
-    if (chapterRating == null || !district || !chapterMeta) return;
+  const submitRatingBefore = (skip) => {
+    if ((!skip && chapterRating == null) || !district || !microMeta) return;
+    sendRating("before", skip);
+    beginRound(district, chapterMeta, roundNum);
+  };
+
+  const submitRatingAfter = (skip) => {
+    if ((!skip && chapterRating == null) || !district || !microMeta) return;
     sfx.current.click();
-    EV.track("self_rating", { topicId: district.id, chapterId: chapterMeta.id, when: "after", rating: chapterRating });
+    sendRating("after", skip);
     EV.flush();
-    setSession((s) => markRated(s, chapterMeta.id, "after"));
     setPhase("roundEnd");
-    if (!isQuiet) setTimeout(() => sfx.current.chapterDone(), 250);
+    if (!isQuiet) setTimeout(() => (outcome && outcome.chapterDone ? sfx.current.chapterDone() : sfx.current.win()), 250);
   };
 
   const beginRound = async (d, chMeta, round) => {
+    const m = chMeta.micro[round - 1];
     initAudio(); sfx.current.click();
     endRunIfPlaying();
     resetRound();
     setLoadError(null);
     setDistrict(d); setChapterMeta(chMeta); setRoundNum(round);
     setSession((s) => setLastTopic(s, d.id));
-    const quiet = !!(chMeta.quiet || d.quiet);
     setPhase("loading");
     try {
-      const ch = await loadChapter(d.id, chMeta);
-      const prog = chapterProgress(session, chMeta.id);
+      const ch = await loadChapter(d.id, m);
+      const prog = microProgress(session, m.id);
       const dealt = buildRoundDeck(ch, prog.seen, ROUND_SIZE);
       setChapter(ch);
       setDeck(dealt);
       EV.trackModeStart("round", dealt, {
-        chapterId: ch.id, districtId: d.id, round, attempt: prog.attempts + 1,
+        chapterId: ch.id, groupId: chMeta.id, districtId: d.id, round, attempt: prog.attempts + 1,
         deckSize: dealt.length, lives: HEARTS_PER_ROUND
       });
       EV.trackNav("round_start");
@@ -650,27 +664,39 @@ export function App() {
     const wrong = results.filter((r) => r === false).length;
     const passed = correctCount >= PASS_MARK;
     const stars = starsFor(correctCount, passed);
-    const before = chapterProgress(session, chapterMeta.id);
-    const chapterDoneNow = passed && roundNum === ROUNDS_PER_CHAPTER && before.roundsCleared === ROUNDS_PER_CHAPTER - 1;
-    setSession((s) => recordRound(s, chapterMeta.id, {
-      round: roundNum, passed, stars,
+    const before = microProgress(session, microMeta.id);
+    const gp = chapterProgress(session, chapterMeta);
+    const firstClear = passed && !before.cleared;
+    // The whole group is done now: this was its last live micro topic.
+    const chapterDoneNow = firstClear && gp.done === gp.total - 1;
+    // In a case-order topic, the first clear in a group opens the next one.
+    let opened = null;
+    if (firstClear && gp.done === 0 && district && district.order !== "any" && !chapterMeta.anytime) {
+      const chain = liveChapters(district).filter((g) => !g.anytime);
+      const i = chain.findIndex((g) => g.id === chapterMeta.id);
+      if (i >= 0 && chain[i + 1]) opened = chain[i + 1];
+    }
+    setSession((s) => recordRound(s, microMeta.id, {
+      passed, stars,
       dealtIds: deck.map((q) => q.id || q.q),
       bestStreak: roundBestStreak
     }));
     EV.trackRunEnd(passed ? "passed" : "failed", {
-      level, mode: "round", round: roundNum, chapterId: chapterMeta.id,
+      level, mode: "round", round: roundNum, chapterId: microMeta.id, groupId: chapterMeta.id,
       correct: correctCount, wrong, stars
     });
     EV.flush();
     setOutcome({
       passed, stars, wrong,
       soClose: !passed && correctCount === PASS_MARK - 1 && results.length >= ROUND_SIZE,
-      chapterDone: chapterDoneNow
+      chapterDone: chapterDoneNow,
+      moreSoon: chapterMeta.micro.some((m) => !m.live),
+      opened: opened ? titleCase(opened.name) : null
     });
-    // Finishing a chapter for the first time asks the rating again first.
-    if (chapterDoneNow && !before.ratedAfter) {
+    // Clearing a micro topic for the first time asks the rating again first.
+    if (firstClear && !before.ratedAfter) {
       setChapterRating(null);
-      EV.track("nav", { where: "chapter_rating_after", chapterId: chapterMeta.id });
+      EV.track("nav", { where: "chapter_rating_after", chapterId: microMeta.id, groupId: chapterMeta.id });
       setPhase("rateafter");
       return;
     }
@@ -689,12 +715,11 @@ export function App() {
   const tryAgain = () => startRound(district, chapterMeta, roundNum);
 
   const share = async () => {
-    const chNum = chapterNumber(district, chapterMeta);
     const text = shareText({
       topicName: district ? titleCase(district.name) : "",
-      chapterNumber: chNum, round: roundNum, results, right: correctCount, size: ROUND_SIZE
+      microName: microMeta ? microMeta.name : "", results, right: correctCount, size: ROUND_SIZE
     });
-    EV.track("share", { mode: "round", chapterId: chapterMeta && chapterMeta.id, round: roundNum, correct: correctCount });
+    EV.track("share", { mode: "round", chapterId: microMeta && microMeta.id, round: roundNum, correct: correctCount });
     try {
       if (typeof navigator !== "undefined" && navigator.share && window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
         await navigator.share({ text });
@@ -828,11 +853,12 @@ export function App() {
     const quietHere = !!((chapterMeta && chapterMeta.quiet) || (district && district.quiet));
     return page(c.jsx(ChapterRatingScreen, {
       after, quiet: quietHere,
-      chapterName: chapterMeta ? titleCase(chapterMeta.name) : "",
-      chapterNumber: chapterNumber(district, chapterMeta),
+      microName: microMeta ? microMeta.name : "",
+      groupName: chapterMeta ? titleCase(chapterMeta.name) : "",
       rating: chapterRating,
       onRate: (n) => { sfx.current.select(); setChapterRating(n); },
-      onDone: after ? submitRatingAfter : submitRatingBefore,
+      onDone: () => (after ? submitRatingAfter(false) : submitRatingBefore(false)),
+      onSkip: () => { sfx.current.click(); if (after) submitRatingAfter(true); else submitRatingBefore(true); },
       onBack: after ? null : goPath
     }));
   }
@@ -882,15 +908,13 @@ export function App() {
           }));
 
   if (phase === "roundEnd" && outcome) {
-    const chNum = chapterNumber(district, chapterMeta);
-    const nextLive = district ? district.chapters.slice(chNum).find((ch) => ch.live) : null;
     return page(c.jsx(RoundEndScreen, {
       outcome, results, correct: correctCount, isTutorial, quiet: isQuiet,
       partner: !isTutorial && district && district.partner ? district.partner : null,
       onBreak: goTopics,
-      where: isTutorial ? null : R.end.where(district ? titleCase(district.name) : "", chNum, roundNum),
+      where: isTutorial ? null : R.end.where(district ? titleCase(district.name) : "", microMeta ? microMeta.name : ""),
       topicName: district ? titleCase(district.name) : "",
-      chapterNumber: chNum, nextChapterExists: !!nextLive,
+      groupName: chapterMeta ? titleCase(chapterMeta.name) : "",
       topicDone: !isTutorial && district && !nextRound(session, district),
       onNext: playNext, onRetry: tryAgain, onBack: isTutorial ? goTopics : goPath, onShare: share,
       onTutorialDone: () => { sfx.current.click(); resetRound(); EV.trackNav("topics"); setPhase("topics"); }
@@ -1020,8 +1044,8 @@ function StartScreen({ onPlay, partner, onPartner, districts = [], session, onTo
           key: d.id, color: topicColor(d, i), title: name,
           papers: papersFor(p.roundsCleared, p.roundsTotal),
           onClick: () => onTopic(d),
-          ariaLabel: `${name}. ${R.topics.chaptersDone(p.chaptersDone, p.chapters)}`,
-          footer: c.jsx("span", { style: { fontSize: 12, fontWeight: 800, color: u.inkDim }, children: R.topics.chaptersDone(p.chaptersDone, p.chapters) })
+          ariaLabel: `${name}. ${R.topics.chaptersDone(p.roundsCleared, p.roundsTotal)}`,
+          footer: c.jsx("span", { style: { fontSize: 12, fontWeight: 800, color: u.inkDim }, children: R.topics.chaptersDone(p.roundsCleared, p.roundsTotal) })
         });
       }) })
     ] })
@@ -1176,7 +1200,7 @@ function CardScreen({ question, cardIdx, topBar, onNext, onPrev, onDone, doneLab
 // ===========================================================================
 // The end of a round
 // ===========================================================================
-function RoundEndScreen({ outcome, results, correct, isTutorial, quiet, partner, where, chapterNumber, nextChapterExists, topicDone, topicName, onNext, onRetry, onBack, onShare, onBreak, onTutorialDone }) {
+function RoundEndScreen({ outcome, results, correct, isTutorial, quiet, partner, where, groupName, topicDone, topicName, onNext, onRetry, onBack, onShare, onBreak, onTutorialDone }) {
   const E = R.end;
   const Q = R.quiet;
   const [shareMsg, setShareMsg] = useState(null);
@@ -1230,7 +1254,8 @@ function RoundEndScreen({ outcome, results, correct, isTutorial, quiet, partner,
           passed
             ? c.jsx("p", { style: { margin: 0, fontSize: 17, lineHeight: 1.45, color: u.chalkDim }, children: quiet ? Q.passedBody(correct, ROUND_SIZE) : `${E.rightOf(correct, ROUND_SIZE)} ${correct >= ROUND_SIZE ? E.allStars : E.nextStar}` })
             : c.jsx("p", { style: { margin: 0, fontSize: 19, lineHeight: 1.45, fontWeight: 800, whiteSpace: "pre-line" }, children: soClose ? E.soCloseBody : E.failBody(correct) }),
-          chapterDone && c.jsx("p", { style: { margin: 0, fontSize: 17, fontWeight: 800, color: quiet ? u.chalk : u.chalkGreen }, children: quiet ? Q.chapterThanks : `${E.chapterDone(chapterNumber)}${nextChapterExists ? " " + E.nextChapterOpen(chapterNumber + 1) : ""}` }),
+          chapterDone && c.jsx("p", { style: { margin: 0, fontSize: 17, fontWeight: 800, color: quiet ? u.chalk : u.chalkGreen }, children: quiet ? Q.chapterThanks : outcome.moreSoon ? E.chapterDoneSoFar(groupName) : E.chapterDone(groupName) }),
+          outcome.opened && c.jsx("p", { style: { margin: 0, fontSize: 17, fontWeight: 800, color: u.chalkYellow }, children: E.nextChapterOpen(outcome.opened) }),
           passed && topicDone && !chapterDone && c.jsx("p", { style: { margin: 0, fontSize: 17, fontWeight: 800, color: u.chalkGreen }, children: E.topicDone }),
           partnerCard,
           careCard
@@ -1262,25 +1287,25 @@ function RoundEndScreen({ outcome, results, correct, isTutorial, quiet, partner,
 // ===========================================================================
 // The chapter rating: before round 1, and again once round 3 is cleared
 // ===========================================================================
-function ChapterRatingScreen({ after, quiet, chapterName, chapterNumber, rating, onRate, onDone, onBack }) {
+function ChapterRatingScreen({ after, quiet, microName, groupName, rating, onRate, onDone, onSkip, onBack }) {
   const T = R.rating;
-  const question = `${T.question} ${chapterName.toLowerCase()}?`;
   return c.jsxs("div", { style: { flex: 1, display: "flex", flexDirection: "column", gap: 20, animation: "kyr-fade-in 0.3s ease-out" }, children: [
-    c.jsxs("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44 }, children: [
+    c.jsxs("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, minHeight: 44 }, children: [
       onBack ? c.jsx(IconBtn, { label: R.path.backLabel, onClick: onBack, style: { marginLeft: -10 }, children: Icons.back() }) : c.jsx("span", {}),
-      c.jsx(Chalk, { size: 22, color: u.chalkDim, children: T.chapterLabel(chapterNumber) })
+      c.jsx(Chalk, { size: 22, color: u.chalkDim, style: { textAlign: "right" }, children: groupName })
     ] }),
     c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 10 }, children: [
       c.jsx(Chalk, { as: "h1", size: 46, children: after ? (quiet ? T.afterTitleQuiet : T.afterTitle) : T.beforeTitle }),
       c.jsx("p", { style: { margin: 0, fontSize: 17, lineHeight: 1.45, color: u.chalkDim }, children: after ? T.afterSub : T.beforeSub })
     ] }),
-    c.jsxs("p", { style: { margin: 0, fontSize: 20, lineHeight: 1.4, fontWeight: 700 }, children: [
-      T.question + " ", c.jsx("span", { style: { color: u.chalkYellow }, children: chapterName.toLowerCase() }), "?"
+    c.jsxs("div", { style: { display: "flex", flexDirection: "column", gap: 4 }, children: [
+      c.jsx(Chalk, { size: 30, color: u.chalkYellow, children: microName }),
+      c.jsx("p", { style: { margin: 0, fontSize: 20, lineHeight: 1.4, fontWeight: 700 }, children: T.question })
     ] }),
-    c.jsx(RatingScale, { value: rating, onPick: onRate, label: question }),
+    c.jsx(RatingScale, { value: rating, onPick: onRate, label: `${microName}. ${T.question}` }),
     c.jsxs("div", { style: { marginTop: "auto", display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }, children: [
       c.jsx(Btn, { onClick: onDone, disabled: rating == null, children: after ? T.afterLabel : T.startLabel }),
-      rating == null && c.jsx("span", { style: { fontSize: 14, fontWeight: 800, color: u.chalkDim }, children: T.pick })
+      c.jsx(Btn, { variant: "text", onClick: onSkip, children: T.skip })
     ] })
   ] });
 }

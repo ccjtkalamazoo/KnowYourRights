@@ -1,0 +1,226 @@
+{
+  "districtId": "young",
+  "name": "YOUNG PEOPLE",
+  "blurb": "Juvenile court, school rights, records, and rules that change at 18 and 21.",
+  "color": "#f0a8a0",
+  "order": "any",
+  "live": false,
+  "covers": [
+    "Juvenile Court",
+    "Charged as an Adult",
+    "School Rights",
+    "Juvenile Records",
+    "Minor in Possession",
+    "Online Threats",
+    "When CPS Gets Involved"
+  ],
+  "chapters": [
+    {
+      "id": "young.juvenile-court",
+      "name": "JUVENILE COURT",
+      "micro": [
+        {
+          "id": "young.juvenile-court.how-juvenile-court-works",
+          "name": "How juvenile court works",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.juvenile-court.questioning-at-your-age",
+          "name": "Questioning at your age",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.juvenile-court.parents-and-police",
+          "name": "Parents and police",
+          "file": "juvenile-court/parents-and-police.json",
+          "live": false,
+          "questions": 9
+        },
+        {
+          "id": "young.juvenile-court.held-after-a-pickup",
+          "name": "Held after a pickup",
+          "file": "juvenile-court/held-after-a-pickup.json",
+          "live": false,
+          "questions": 3
+        },
+        {
+          "id": "young.juvenile-court.truancy-and-running-away",
+          "name": "Truancy and running away",
+          "file": "juvenile-court/truancy-and-running-away.json",
+          "live": false,
+          "questions": 8
+        }
+      ]
+    },
+    {
+      "id": "young.charged-as-an-adult",
+      "name": "CHARGED AS AN ADULT",
+      "micro": [
+        {
+          "id": "young.charged-as-an-adult.adult-court-at-14-and-up",
+          "name": "Adult court at 14 and up",
+          "file": "charged-as-an-adult/adult-court-at-14-and-up.json",
+          "live": false,
+          "questions": 7
+        },
+        {
+          "id": "young.charged-as-an-adult.what-changed-for-17-year-olds",
+          "name": "What changed for 17-year-olds",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "young.school-rights",
+      "name": "SCHOOL RIGHTS",
+      "micro": [
+        {
+          "id": "young.school-rights.when-staff-can-search",
+          "name": "When staff can search",
+          "file": "school-rights/when-staff-can-search.json",
+          "live": false,
+          "questions": 9
+        },
+        {
+          "id": "young.school-rights.phones-lockers-and-dogs",
+          "name": "Phones, lockers and dogs",
+          "file": "school-rights/phones-lockers-and-dogs.json",
+          "live": false,
+          "questions": 6
+        },
+        {
+          "id": "young.school-rights.saying-yes-to-a-search",
+          "name": "Saying yes to a search",
+          "file": "school-rights/saying-yes-to-a-search.json",
+          "live": false,
+          "questions": 8
+        },
+        {
+          "id": "young.school-rights.when-police-get-involved",
+          "name": "When police get involved",
+          "file": "school-rights/when-police-get-involved.json",
+          "live": false,
+          "questions": 8
+        },
+        {
+          "id": "young.school-rights.free-speech-at-school",
+          "name": "Free speech at school",
+          "file": "school-rights/free-speech-at-school.json",
+          "live": false,
+          "questions": 8
+        },
+        {
+          "id": "young.school-rights.getting-suspended",
+          "name": "Getting suspended",
+          "file": "school-rights/getting-suspended.json",
+          "live": false,
+          "questions": 6
+        },
+        {
+          "id": "young.school-rights.appeals-and-your-file",
+          "name": "Appeals and your file",
+          "file": "school-rights/appeals-and-your-file.json",
+          "live": false,
+          "questions": 6
+        },
+        {
+          "id": "young.school-rights.ok2say-tip-line",
+          "name": "OK2SAY tip line",
+          "file": "school-rights/ok2say-tip-line.json",
+          "live": false,
+          "questions": 10
+        }
+      ]
+    },
+    {
+      "id": "young.juvenile-records",
+      "name": "JUVENILE RECORDS",
+      "micro": [
+        {
+          "id": "young.juvenile-records.who-can-see-them",
+          "name": "Who can see them",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.juvenile-records.clearing-them",
+          "name": "Clearing them",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "young.minor-in-possession",
+      "name": "MINOR IN POSSESSION",
+      "micro": [
+        {
+          "id": "young.minor-in-possession.drinking-vaping-and-18",
+          "name": "Drinking, vaping and 18",
+          "file": "minor-in-possession/drinking-vaping-and-18.json",
+          "live": false,
+          "questions": 7
+        },
+        {
+          "id": "young.minor-in-possession.mip-tickets",
+          "name": "MIP tickets",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.minor-in-possession.calling-for-help-when-someone-is-drunk",
+          "name": "Calling for help when someone is drunk",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "young.online-threats",
+      "name": "ONLINE THREATS",
+      "micro": [
+        {
+          "id": "young.online-threats.threats-and-jokes",
+          "name": "Threats and jokes",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.online-threats.posting-about-school",
+          "name": "Posting about school",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "young.when-cps-gets-involved",
+      "name": "WHEN CPS GETS INVOLVED",
+      "micro": [
+        {
+          "id": "young.when-cps-gets-involved.what-cps-does",
+          "name": "What CPS does",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.when-cps-gets-involved.when-cps-calls",
+          "name": "When CPS calls",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "young.when-cps-gets-involved.foster-care-basics",
+          "name": "Foster care basics",
+          "file": null,
+          "live": false
+        }
+      ],
+      "quiet": true,
+      "care": true
+    }
+  ]
+}

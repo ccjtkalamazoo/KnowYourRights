@@ -69,9 +69,12 @@ def semantic_checks(chapter, codes, errors, warnings, label, seen_ids, seen_opt_
         else:
             seen_ids[qid] = label
 
-        # Question id must sit under its chapter.
-        if cid and not str(q.get("id", "")).startswith(cid + "."):
-            errors.append(f"{where}: id does not belong to chapter {cid}")
+        # Question id must sit under its micro topic. Questions moved from the
+        # old 30-question chapters keep their old id (district.NN.NNN) forever,
+        # so those only need to belong to the same topic folder's history.
+        legacy = re.match(r"^[a-z]+\.[0-9]{2}\.[0-9]{3}$", str(q.get("id", "")))
+        if cid and not legacy and not str(q.get("id", "")).startswith(cid + "."):
+            errors.append(f"{where}: id does not belong to micro topic {cid}")
 
         opts = q.get("options", [])
 
@@ -143,17 +146,34 @@ def main():
     schema = load(SCHEMA)
     codes = set(load(MISCONCEPTIONS)["codes"]) if MISCONCEPTIONS.exists() else set()
 
-    chapters = sorted(
-        p for p in CONTENT.rglob("*.json")
-        if "schema" not in p.parts
-        and p.name not in ("meta.json", "index.json")
-    )
+    # Follow the map: content/index.json lists the topics, each topic's
+    # meta.json lists its groups and micro topics, and each micro topic names
+    # its file. Retired chapter files that nothing points at are not checked.
+    errors, warnings = [], []
+    chapters, live_of = [], {}
+    index = load(CONTENT / "index.json")
+    for tid in index.get("districts", []):
+        meta = load(CONTENT / tid / "meta.json")
+        for g in meta.get("chapters", []):
+            for m in g.get("micro", []):
+                if not m.get("file"):
+                    if m.get("live"):
+                        errors.append(f"{tid}: {m.get('id')} is live but has no file")
+                    continue
+                path = CONTENT / tid / m["file"]
+                if not path.exists():
+                    errors.append(f"{tid}: {m.get('id')} points at missing file {m['file']}")
+                    continue
+                chapters.append(path)
+                live_of[path] = bool(m.get("live")) and bool(meta.get("live"))
+    for extra in ():
+        if (CONTENT / extra).exists():
+            chapters.append(CONTENT / extra)
 
     if not chapters:
-        print("no chapter files found under content/ (nothing to validate yet)")
+        print("no micro topic files found under content/ (nothing to validate yet)")
         return 0
 
-    errors, warnings = [], []
     seen_ids, seen_opt_ids = {}, {}
 
     for path in chapters:
@@ -166,8 +186,14 @@ def main():
         schema_validate(chapter, schema, errors, label)
         semantic_checks(chapter, codes, errors, warnings, label, seen_ids, seen_opt_ids)
         sameness_check(chapter, warnings, label)
+        n = len(chapter.get("questions", []))
+        if path in live_of:
+            if live_of[path] and n < 5:
+                errors.append(f"{label}: live with only {n} questions (a quiz deals 5)")
+            elif n < 8:
+                warnings.append(f"{label}: bank has {n} of 8 questions")
 
-    print(f"checked {len(chapters)} chapter file(s), {len(seen_ids)} question(s)\n")
+    print(f"checked {len(chapters)} file(s), {len(seen_ids)} question(s)\n")
 
     for w in warnings:
         print(f"  WARN  {w}")

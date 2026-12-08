@@ -72,26 +72,38 @@ export async function loadDistricts() {
     // A district is playable only if it says so AND has at least one live
     // chapter. Two gates because a district can be held back deliberately even
     // once its first chapter passes review.
-    live: !!m.live && m.chapters.some((c) => c.live),
-    chapters: m.chapters.map((c) => ({
-      id: c.id,
-      name: c.name,
-      // One line describing the chapter, shown on the district screen. It is
-      // NOT the chapter's safety note: the note is written for somebody about
-      // to answer questions, this is written for somebody deciding whether to.
-      // Optional, and the screen simply omits the line when it is missing.
-      summary: c.summary || null,
-      file: c.file,
-      live: !!c.live,
-      // Quiet mode for just this chapter (engine.js).
-      quiet: !!c.quiet
-    }))
+    live: !!m.live && m.chapters.some((g) => (g.micro || []).some((x) => x.live && x.file)),
+    // GROUPS (December 2026). The key is still "chapters" so the screens did
+    // not all have to be renamed, but each entry is now a group of micro
+    // topics: a short 5-question quiz on one specific thing, dealt from its
+    // own 8-question file. See docs/MICRO-TOPICS.md.
+    chapters: m.chapters.map((g) => {
+      const micro = (g.micro || []).map((x) => ({
+        id: x.id,
+        name: x.name,
+        file: x.file || null,
+        live: !!x.live && !!x.file
+      }));
+      return {
+        id: g.id,
+        name: g.name,
+        summary: g.summary || null,
+        micro,
+        // A group is playable once one of its micro topics is.
+        live: micro.some((x) => x.live),
+        // Open any time, even in a topic whose groups go in case order.
+        anytime: !!g.anytime,
+        // Quiet mode for just this group (engine.js).
+        quiet: !!g.quiet
+      };
+    })
   }));
 }
 
 // ---------------------------------------------------------------------------
 // Chapters
 // ---------------------------------------------------------------------------
+// Loads one micro topic's question file (or an old chapter's: same shape).
 export async function loadChapter(districtId, chapter) {
   if (chapters.has(chapter.id)) return chapters.get(chapter.id);
   const raw = await getJSON(`content/${districtId}/${chapter.file}`);

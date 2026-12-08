@@ -1,0 +1,507 @@
+{
+  "chapterId": "young.charged-as-an-adult.adult-court-at-14-and-up",
+  "districtId": "young",
+  "name": "Adult court at 14 and up",
+  "safetyNote": "The law changes when you turn 18. That does not mean it leaves you alone until then. Do what an officer tells you to do, the same as an adult would, and sort the rest out later. Being under 18 does not get you out of anything. What it changes is the process: who has to be called, which court hears it, and what happens after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.04.001",
+      "version": 1,
+      "q": "A friend says you have to be 18 before a case can go to adult court. What is the real age in Michigan?",
+      "options": [
+        {
+          "id": "juvenile.04.001.a",
+          "text": "Fourteen, if what you are accused of would be a felony for an adult.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.001.b",
+          "text": "Eighteen. Adult court is only for adults, by definition.",
+          "isCorrect": false,
+          "explanation": "The line is much lower than the age of adulthood. It sits at 14 for felony-level accusations.",
+          "misconceptionCode": "eighteen_is_the_only_line"
+        },
+        {
+          "id": "juvenile.04.001.c",
+          "text": "Seventeen, the way it used to be before the law changed.",
+          "isCorrect": false,
+          "explanation": "Seventeen was the old line for starting in adult court. It is not the line for moving a case there.",
+          "misconceptionCode": "seventeen_is_an_adult"
+        },
+        {
+          "id": "juvenile.04.001.d",
+          "text": "There is no age. Any case can be moved if it is bad enough.",
+          "isCorrect": false,
+          "explanation": "The statute names an age. Below it, this particular door is closed.",
+          "misconceptionCode": "any_age_can_be_moved"
+        }
+      ],
+      "hint": "The age of an adult and the age this can happen are two different numbers.",
+      "principle": "Michigan law says this. If somebody 14 or older is accused of something that would be a felony for an adult, a prosecutor can ask the family court to give up the case. If that happens, it becomes an adult case. Adult penalties. Adult record. Fourteen is a long way below 18, and most people guess wrong. It does not mean a 14-year-old goes to adult court. It means the door is there at 14.",
+      "keyPhrase": {
+        "quote": "Fourteen, not eighteen.",
+        "gloss": "The adult court door opens years before adulthood does."
+      },
+      "scenario": {
+        "setup": "Your kitchen table, arguing with a friend over something you both half heard.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "They can't do that to a kid. You have to be 18."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't think that's right."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Then what is it?"
+          },
+          {
+            "label": "YOU",
+            "text": "Fourteen, for the serious stuff. I looked it up."
+          },
+          {
+            "label": "YES",
+            "text": "You know the real number, which is the one that would actually apply to you."
+          },
+          {
+            "label": "NO",
+            "text": "You go on believing there is a wall there until somebody proves there is not."
+          }
+        ],
+        "note": "This is a thing to know now, not to find out later."
+      }
+    },
+    {
+      "id": "juvenile.04.002",
+      "version": 1,
+      "q": "A prosecutor asks to move a 15-year-old's case to adult court. What has to happen next?",
+      "options": [
+        {
+          "id": "juvenile.04.002.a",
+          "text": "A judge holds a hearing and decides, and can refuse to move it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.002.b",
+          "text": "Nothing else. Once the prosecutor asks, the case moves.",
+          "isCorrect": false,
+          "explanation": "It is not paperwork. A judge has to hold a hearing and agree to it.",
+          "misconceptionCode": "adult_court_is_automatic"
+        },
+        {
+          "id": "juvenile.04.002.c",
+          "text": "It goes over once the family court finishes its part.",
+          "isCorrect": false,
+          "explanation": "It is not a handoff at the end. It is a request the court can turn down.",
+          "misconceptionCode": "adult_court_is_automatic_2"
+        },
+        {
+          "id": "juvenile.04.002.d",
+          "text": "The parents have to agree before the case can move.",
+          "isCorrect": false,
+          "explanation": "Parents do not decide this. A judge does, after weighing what the law tells him to weigh.",
+          "misconceptionCode": "parent_decides_for_me"
+        }
+      ],
+      "hint": "Somebody asks. Does somebody else get to say no?",
+      "principle": "Moving a case out of the family court is not a form somebody files. A prosecutor has to ask, and a judge has to hold a hearing and decide. Before the judge can send it, there has to be reason to believe a felony-level offense happened and that this young person did it. The judge also weighs things like age, history, and what would actually help. It is a decision, made by somebody who can say no, and it is worth a lawyer.",
+      "keyPhrase": {
+        "quote": "A judge has to agree to it.",
+        "gloss": "Asked for by one person. Decided by another."
+      },
+      "scenario": {
+        "setup": "A courthouse hallway, waiting on a hearing nobody explained to you.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "So it's already decided?"
+          },
+          {
+            "label": "LAWYER",
+            "text": "No. Today is the hearing about whether it moves."
+          },
+          {
+            "label": "YOU",
+            "text": "And a judge decides that?"
+          },
+          {
+            "label": "LAWYER",
+            "text": "A judge decides that."
+          },
+          {
+            "label": "YES",
+            "text": "You understand that today is a decision, so you treat it like one."
+          },
+          {
+            "label": "NO",
+            "text": "You sit through the most important hearing of the case thinking it is a formality."
+          }
+        ],
+        "note": "Nobody should be at that hearing without a lawyer."
+      }
+    },
+    {
+      "id": "juvenile.04.003",
+      "version": 1,
+      "q": "Juvenile court is less formal than adult court. What does that change about your rights there?",
+      "options": [
+        {
+          "id": "juvenile.04.003.a",
+          "text": "Nothing. The right to stay silent and to a lawyer work the same.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.003.b",
+          "text": "You lose the right to stay silent, since there is no jury to hear it.",
+          "isCorrect": false,
+          "explanation": "One has nothing to do with the other. No jury does not remove the right to stay silent.",
+          "misconceptionCode": "informal_means_fewer_rights"
+        },
+        {
+          "id": "juvenile.04.003.c",
+          "text": "A lawyer comes only if the case moves up to adult court.",
+          "isCorrect": false,
+          "explanation": "A lawyer applies on the juvenile side too, and has for a long time.",
+          "misconceptionCode": "rights_start_at_charges"
+        },
+        {
+          "id": "juvenile.04.003.d",
+          "text": "The judge decides at each hearing which ones you get.",
+          "isCorrect": false,
+          "explanation": "They are not handed out hearing by hearing. A judge does not switch them on and off.",
+          "misconceptionCode": "the_judge_picks_which_rights"
+        }
+      ],
+      "hint": "Less formal room. Same rules, or different ones?",
+      "principle": "Juvenile court is less formal than adult court, and that used to mean something worse. For most of its history it ran on the idea that it was helping, not punishing. So young people got very few of the protections adults had. In 1967 the Supreme Court heard a case about a 15-year-old named Gerald Gault and said that had to change. Young people in these cases have due process rights. That includes the right not to say things against yourself. Less formal is not the same as fewer rights.",
+      "keyPhrase": {
+        "quote": "Less formal does not mean fewer rights.",
+        "gloss": "Since 1967 those rights come with you."
+      },
+      "scenario": {
+        "setup": "A courthouse hallway that looks nothing like the ones on television.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "This doesn't look like a real court."
+          },
+          {
+            "label": "LAWYER",
+            "text": "It is one. It just runs differently."
+          },
+          {
+            "label": "YOU",
+            "text": "So do the rules still count?"
+          },
+          {
+            "label": "LAWYER",
+            "text": "All of them. Same as anywhere else."
+          },
+          {
+            "label": "YES",
+            "text": "You treat it like what it is instead of like a meeting."
+          },
+          {
+            "label": "NO",
+            "text": "The room feels casual and you answer things you would never have answered elsewhere."
+          }
+        ],
+        "note": "A quiet room with no jury is still a court. Say the same things you would say anywhere."
+      }
+    },
+    {
+      "id": "juvenile.04.004",
+      "version": 1,
+      "q": "Your cousin got in trouble at 17 in 2019 and went to adult court. What is different now?",
+      "options": [
+        {
+          "id": "juvenile.04.004.a",
+          "text": "Seventeen-year-olds start in the juvenile system, as of October 2021.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.004.b",
+          "text": "Nothing is different. Seventeen has always been an adult here.",
+          "isCorrect": false,
+          "explanation": "Seventeen was an adult for criminal law until October 2021. Many websites still say so.",
+          "misconceptionCode": "seventeen_is_an_adult"
+        },
+        {
+          "id": "juvenile.04.004.c",
+          "text": "Nobody under 18 can reach adult court at all any more.",
+          "isCorrect": false,
+          "explanation": "Starting there is not staying there. A case can still be moved if a judge agrees.",
+          "misconceptionCode": "kids_never_go_to_adult_court"
+        },
+        {
+          "id": "juvenile.04.004.d",
+          "text": "His case would be undone, since the new law reaches back.",
+          "isCorrect": false,
+          "explanation": "It applies going forward. It does not rewrite a case that already finished.",
+          "misconceptionCode": "a_new_law_reaches_backwards"
+        }
+      ],
+      "hint": "Two questions: where you start, and how far back it reaches.",
+      "principle": "Michigan used to send every 17-year-old to adult court, whatever they did. That ended on October 1, 2021. Now anybody under 18 starts in the juvenile system. Two warnings come with this one. Starting there is not staying there, because a case can still be moved. And a lot of guides online, including some official ones, still say 17 is the adult age. They are out of date. If a source does not mention the 2021 change, check it against one that does.",
+      "keyPhrase": {
+        "quote": "Under 18 starts in juvenile court now.",
+        "gloss": "Where you start. Not always where you finish."
+      },
+      "scenario": {
+        "setup": "Your kitchen table, arguing about something that happened years ago.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "He was 17, so they treated him like an adult."
+          },
+          {
+            "label": "MOM",
+            "text": "That was the rule then."
+          },
+          {
+            "label": "YOU",
+            "text": "It isn't now?"
+          },
+          {
+            "label": "MOM",
+            "text": "Not since a few years ago. It changed."
+          },
+          {
+            "label": "YES",
+            "text": "You know which system you would be in, which is the first thing anybody asks."
+          },
+          {
+            "label": "NO",
+            "text": "You plan around a rule that stopped being true before you were old enough for it."
+          }
+        ],
+        "note": "This one is worth knowing before anything happens, not during."
+      }
+    },
+    {
+      "id": "juvenile.04.005",
+      "version": 1,
+      "q": "You turn 18 while a juvenile case from last year is still open. What happens to it?",
+      "options": [
+        {
+          "id": "juvenile.04.005.a",
+          "text": "It stays in the family court, which can keep it well past your birthday.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.005.b",
+          "text": "It closes on your birthday, since that court only covers minors.",
+          "isCorrect": false,
+          "explanation": "The court keeps what it started. Michigan lets it run to 20, and to 21 in the most serious cases.",
+          "misconceptionCode": "turning_18_wipes_it"
+        },
+        {
+          "id": "juvenile.04.005.c",
+          "text": "It transfers to adult court, where it starts over from the top.",
+          "isCorrect": false,
+          "explanation": "Nothing transfers because of a birthday. It stays with the judge who had it.",
+          "misconceptionCode": "eighteen_moves_it_to_adult_court"
+        },
+        {
+          "id": "juvenile.04.005.d",
+          "text": "It stays open, but nothing can be ordered once you are 18.",
+          "isCorrect": false,
+          "explanation": "The court can still order things. That is the whole reason it keeps the case.",
+          "misconceptionCode": "no_orders_after_18"
+        }
+      ],
+      "hint": "Whose case is it, and does a birthday change that?",
+      "principle": "A juvenile case belongs to the court that started it. Michigan lets the family court keep working a case past your 18th birthday. In most cases it runs to 20, and for the most serious ones it can run to 21. Programs, check ins, and reviews can go on for years after the day itself. Turning 18 does not close it, move it, or turn it into an adult conviction. That matters, because plenty of people plan around a birthday that does not do what they think it does.",
+      "keyPhrase": {
+        "quote": "The birthday does not close the case.",
+        "gloss": "The court keeps what it started."
+      },
+      "scenario": {
+        "setup": "Your bedroom the week before your birthday, counting days for the wrong reason.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "Once you're 18 all that stuff disappears."
+          },
+          {
+            "label": "YOU",
+            "text": "Somebody told me the court can keep going."
+          },
+          {
+            "label": "FRIEND",
+            "text": "That can't be right."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd rather check than find out in November."
+          },
+          {
+            "label": "YES",
+            "text": "You plan around what is actually true instead of a rumour with a date on it."
+          },
+          {
+            "label": "NO",
+            "text": "You wait for a birthday to fix something a birthday does not touch."
+          }
+        ],
+        "note": "If you have an open case, ask your lawyer what your 18th birthday does. The answer is specific to you."
+      }
+    },
+    {
+      "id": "juvenile.04.015",
+      "version": 1,
+      "q": "Two friends, one 17 and one 18, get caught doing the same thing. Where do their cases go?",
+      "options": [
+        {
+          "id": "juvenile.04.015.a",
+          "text": "The 17-year-old to family court, the 18-year-old to adult court.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.015.b",
+          "text": "Both to adult court, since 17 counts as an adult in Michigan.",
+          "isCorrect": false,
+          "explanation": "Not since October 2021. Seventeen now starts on the juvenile side.",
+          "misconceptionCode": "seventeen_is_an_adult"
+        },
+        {
+          "id": "juvenile.04.015.c",
+          "text": "Family court for both, since they were caught together.",
+          "isCorrect": false,
+          "explanation": "Being together does not join the cases. Each one goes by that person's age.",
+          "misconceptionCode": "together_means_same_court"
+        },
+        {
+          "id": "juvenile.04.015.d",
+          "text": "Adult court for the older one only if he already has a record.",
+          "isCorrect": false,
+          "explanation": "A record is not what decides it. Being 18 is what decides it.",
+          "misconceptionCode": "only_a_record_sends_you_up"
+        }
+      ],
+      "hint": "Same night, same act. What is different about the two of them?",
+      "principle": "One year apart, two different systems. Since October 2021, anybody under 18 in Michigan starts on the juvenile side, in the family court. Anybody 18 or over starts in adult court. Being caught together does not put two people in the same place. Age at the time decides it, one person at a time. This is the sharpest example of the line mattering, and it moved recently enough that plenty of adults still have it wrong.",
+      "keyPhrase": {
+        "quote": "One year apart, two different courts.",
+        "gloss": "Age at the time decides it, one person at a time."
+      },
+      "scenario": {
+        "setup": "The back of two different cars, parked on the same street.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "We'll be in the same place, right?"
+          },
+          {
+            "label": "YOU",
+            "text": "You're 18. I don't think we will."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Since when does that matter?"
+          },
+          {
+            "label": "YOU",
+            "text": "Since it changed a few years ago."
+          },
+          {
+            "label": "YES",
+            "text": "Neither of you plans around the other one's situation."
+          },
+          {
+            "label": "NO",
+            "text": "Two people give each other advice about a system only one of them is in."
+          }
+        ],
+        "note": "Do not take advice from somebody in a different court than you."
+      }
+    },
+    {
+      "id": "juvenile.04.028",
+      "version": 1,
+      "q": "People talk about 18 as the age the law starts treating you like an adult. What does Michigan actually do?",
+      "options": [
+        {
+          "id": "juvenile.04.028.a",
+          "text": "It uses different ages for different things.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.04.028.b",
+          "text": "It uses 18 for everything in the criminal system.",
+          "isCorrect": false,
+          "explanation": "Adult court can open earlier than that, and some rules run later.",
+          "misconceptionCode": "one_age_for_everything"
+        },
+        {
+          "id": "juvenile.04.028.c",
+          "text": "It uses 17, the way it did before the law changed.",
+          "isCorrect": false,
+          "explanation": "That line moved. Cases now start in the juvenile system for anybody under 18.",
+          "misconceptionCode": "seventeen_is_an_adult"
+        },
+        {
+          "id": "juvenile.04.028.d",
+          "text": "It leaves the age to the judge in each case.",
+          "isCorrect": false,
+          "explanation": "The ages are written down. A judge applies them rather than picking them.",
+          "misconceptionCode": "age_is_discretionary"
+        }
+      ],
+      "hint": "Count how many different numbers you have run into.",
+      "principle": "There is no single age of adulthood in Michigan. A case can be moved to adult court starting at 14. Cases start in the juvenile system for anyone under 18. Alcohol, tobacco and vapes are 21. A family court can keep a case running past 18 and sometimes to 21. Every one of those is a separate line drawn for a separate reason. Asking what age you become an adult is the wrong question. The right one is what age this particular rule uses.",
+      "keyPhrase": {
+        "quote": "There is no one age.",
+        "gloss": "Ask which line this rule uses."
+      },
+      "scenario": {
+        "setup": "A lunch table, everybody certain about a different number.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "You're a kid until 18. That's it."
+          },
+          {
+            "label": "YOU",
+            "text": "For court, mostly. Not for everything."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Like what?"
+          },
+          {
+            "label": "YOU",
+            "text": "Alcohol's 21. Adult court can open way before 18."
+          },
+          {
+            "label": "YES",
+            "text": "You check the rule instead of guessing from your birthday."
+          },
+          {
+            "label": "NO",
+            "text": "One number in your head does the work of four and gets three of them wrong."
+          }
+        ],
+        "note": "When somebody tells you an age, ask what for."
+      }
+    }
+  ]
+}

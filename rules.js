@@ -8,13 +8,14 @@
 // THE ROUND RULES (December 2026)
 // ---------------------------------------------------------------------------
 // Players said the 15-question ladder was too long, especially with the review
-// cards after every answer. So a chapter is now three short rounds:
+// cards after every answer. So every quiz is short, and is one micro topic
+// (one specific thing, like "Who sets bond"):
 //
-//   * A round is 5 questions.
+//   * A quiz is 5 questions, dealt from the micro topic's 8-question bank.
 //   * You get 2 hearts. A miss costs one. Losing both ends the round.
 //   * 4 of 5 right clears the round. 5 of 5 earns all 3 stars.
 //   * The money ladder climbs with right answers: $100 up to $1 million.
-//   * Rounds in a chapter, and chapters in a topic, go in order.
+//   * Some topics open their groups in case order (state.js).
 //
 // Hints, the shop, points and the bonus round are gone. Nobody used them.
 
@@ -24,7 +25,6 @@
 export const ROUND_SIZE = 5;
 export const HEARTS_PER_ROUND = 2;
 export const PASS_MARK = 4;
-export const ROUNDS_PER_CHAPTER = 3;
 
 // ---------------------------------------------------------------------------
 // The ladder
@@ -76,12 +76,11 @@ export const shuffle = (arr) => {
 
 const qKey = (q) => q.id || q.q;
 
-// Deals one round from a chapter's bank.
+// Deals one quiz from a micro topic's bank.
 //
-// Questions this player has not seen yet in this chapter come first, picked at
-// random, so three rounds work through 15 different questions out of the 30.
-// When the unseen ones run out (a retry late in a chapter), seen questions fill
-// the rest. Selection stays random either way, which keeps the data clean.
+// Questions this player has not seen yet in this micro topic come first,
+// picked at random, so a retry or replay mixes in the ones not dealt last
+// time. When the unseen ones run out, seen questions fill the rest. Selection stays random either way, which keeps the data clean.
 export const buildRoundDeck = (chapter, seenIds = new Set(), size = ROUND_SIZE) => {
   const all = chapter.questions || [];
   const fresh = shuffle(all.filter((q) => !seenIds.has(qKey(q))));
@@ -136,10 +135,10 @@ export const buildTutorialDeck = (pool) =>
 // ---------------------------------------------------------------------------
 // Plain text, like a Wordle grid. It says how the round went and nothing about
 // who played it: no name, no id, no answers.
-export const shareText = ({ topicName, chapterNumber, round, results, right, size }) => {
+export const shareText = ({ topicName, microName, results, right, size }) => {
   const grid = results.map((r) => (r ? "🟩" : "🟥")).join("");
   return [
-    `Know Your Rights · ${topicName} ${chapterNumber}.${round}`,
+    `Know Your Rights · ${topicName}: ${microName}`,
     `${grid} ${right}/${size}`,
     "knowyourrights.ccjtkalamazoo.org"
   ].join("\n");

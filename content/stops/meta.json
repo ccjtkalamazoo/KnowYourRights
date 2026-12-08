@@ -1,0 +1,369 @@
+{
+  "districtId": "stops",
+  "name": "STOPS AND SEARCHES",
+  "blurb": "Police stops, questions, searches, warrants, filming and protests.",
+  "color": "#a9cf9b",
+  "order": "any",
+  "live": false,
+  "covers": [
+    "Staying Silent",
+    "Asking for a Lawyer",
+    "Talking to Officers",
+    "Street Stops",
+    "Traffic Stops",
+    "Search and Consent",
+    "Searches at Home",
+    "Phone Searches",
+    "Warrants",
+    "Filming Officers",
+    "Protest Rights",
+    "Force and Body Cams"
+  ],
+  "chapters": [
+    {
+      "id": "stops.staying-silent",
+      "name": "STAYING SILENT",
+      "micro": [
+        {
+          "id": "stops.staying-silent.saying-it-out-loud",
+          "name": "Saying it out loud",
+          "file": "staying-silent/saying-it-out-loud.json",
+          "live": false,
+          "questions": 8
+        },
+        {
+          "id": "stops.staying-silent.what-silence-covers",
+          "name": "What silence covers",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.staying-silent.giving-your-name",
+          "name": "Giving your name",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.staying-silent.when-miranda-applies",
+          "name": "When Miranda applies",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.asking-for-a-lawyer",
+      "name": "ASKING FOR A LAWYER",
+      "micro": [
+        {
+          "id": "stops.asking-for-a-lawyer.the-exact-words",
+          "name": "The exact words",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.asking-for-a-lawyer.what-police-must-do-next",
+          "name": "What police must do next",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.asking-for-a-lawyer.a-lawyer-when-you-cant-pay",
+          "name": "A lawyer when you can't pay",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.talking-to-officers",
+      "name": "TALKING TO OFFICERS",
+      "micro": [
+        {
+          "id": "stops.talking-to-officers.am-i-free-to-leave",
+          "name": "Am I free to leave?",
+          "file": "talking-to-officers/am-i-free-to-leave.json",
+          "live": false,
+          "questions": 8
+        },
+        {
+          "id": "stops.talking-to-officers.what-police-can-say",
+          "name": "What police can say",
+          "file": "talking-to-officers/what-police-can-say.json",
+          "live": false,
+          "questions": 8
+        },
+        {
+          "id": "stops.talking-to-officers.questions-you-dont-have-to-answer",
+          "name": "Questions you don't have to answer",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.talking-to-officers.staying-calm-and-safe",
+          "name": "Staying calm and safe",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.street-stops",
+      "name": "STREET STOPS",
+      "micro": [
+        {
+          "id": "stops.street-stops.why-police-can-stop-you",
+          "name": "Why police can stop you",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.street-stops.pat-downs",
+          "name": "Pat-downs",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.street-stops.walking-away",
+          "name": "Walking away",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.street-stops.stops-in-a-group",
+          "name": "Stops in a group",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.traffic-stops",
+      "name": "TRAFFIC STOPS",
+      "micro": [
+        {
+          "id": "stops.traffic-stops.what-the-driver-must-show",
+          "name": "What the driver must show",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.traffic-stops.passengers",
+          "name": "Passengers",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.traffic-stops.getting-out-of-the-car",
+          "name": "Getting out of the car",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.traffic-stops.tickets-or-arrest",
+          "name": "Tickets or arrest",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.search-and-consent",
+      "name": "SEARCH AND CONSENT",
+      "micro": [
+        {
+          "id": "stops.search-and-consent.saying-no-to-a-search",
+          "name": "Saying no to a search",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.search-and-consent.who-else-can-say-yes",
+          "name": "Who else can say yes",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.search-and-consent.changing-your-mind",
+          "name": "Changing your mind",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.search-and-consent.things-in-plain-view",
+          "name": "Things in plain view",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.searches-at-home",
+      "name": "SEARCHES AT HOME",
+      "micro": [
+        {
+          "id": "stops.searches-at-home.opening-the-door",
+          "name": "Opening the door",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.searches-at-home.warrants-at-the-door",
+          "name": "Warrants at the door",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.searches-at-home.emergencies",
+          "name": "Emergencies",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.searches-at-home.roommates-and-guests",
+          "name": "Roommates and guests",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.phone-searches",
+      "name": "PHONE SEARCHES",
+      "micro": [
+        {
+          "id": "stops.phone-searches.phones-need-a-warrant",
+          "name": "Phones need a warrant",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.phone-searches.passcodes-and-face-unlock",
+          "name": "Passcodes and face unlock",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.phone-searches.your-data-held-by-companies",
+          "name": "Your data held by companies",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.warrants",
+      "name": "WARRANTS",
+      "micro": [
+        {
+          "id": "stops.warrants.search-warrants",
+          "name": "Search warrants",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.warrants.arrest-warrants",
+          "name": "Arrest warrants",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.warrants.checking-for-a-warrant",
+          "name": "Checking for a warrant",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.warrants.what-a-warrant-must-say",
+          "name": "What a warrant must say",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.filming-officers",
+      "name": "FILMING OFFICERS",
+      "micro": [
+        {
+          "id": "stops.filming-officers.your-right-to-record",
+          "name": "Your right to record",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.filming-officers.keeping-your-distance",
+          "name": "Keeping your distance",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.filming-officers.when-an-officer-says-stop",
+          "name": "When an officer says stop",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.filming-officers.saving-and-sharing-video",
+          "name": "Saving and sharing video",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.protest-rights",
+      "name": "PROTEST RIGHTS",
+      "micro": [
+        {
+          "id": "stops.protest-rights.where-you-can-protest",
+          "name": "Where you can protest",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.protest-rights.orders-to-leave",
+          "name": "Orders to leave",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.protest-rights.signs-masks-and-speech",
+          "name": "Signs, masks and speech",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.protest-rights.arrested-at-a-protest",
+          "name": "Arrested at a protest",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "stops.force-and-body-cams",
+      "name": "FORCE AND BODY CAMS",
+      "micro": [
+        {
+          "id": "stops.force-and-body-cams.when-police-can-use-force",
+          "name": "When police can use force",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.force-and-body-cams.body-cameras",
+          "name": "Body cameras",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "stops.force-and-body-cams.making-a-complaint",
+          "name": "Making a complaint",
+          "file": null,
+          "live": false
+        }
+      ]
+    }
+  ]
+}

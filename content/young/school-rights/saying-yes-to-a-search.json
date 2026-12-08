@@ -1,0 +1,578 @@
+{
+  "chapterId": "young.school-rights.saying-yes-to-a-search",
+  "districtId": "young",
+  "name": "Saying yes to a search",
+  "safetyNote": "Never try to stop a search yourself. Do not grab your bag back, block a door, or run. That turns a school problem into a much bigger one, and it can add a charge that had nothing to do with what they were looking for. Say you do not agree, let it happen, and tell a parent right after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.02.004",
+      "version": 1,
+      "q": "You said they could look in your bag. Now they want your pockets too. What does your yes cover?",
+      "options": [
+        {
+          "id": "juvenile.02.004.a",
+          "text": "Only the bag. A yes covers what you said yes to, and you can stop it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.004.b",
+          "text": "Everything from here on, since they have started.",
+          "isCorrect": false,
+          "explanation": "Starting is not the same as opening everything. A yes reaches as far as the words you used.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.02.004.c",
+          "text": "All of it now. Stopping halfway looks worse than finishing.",
+          "isCorrect": false,
+          "explanation": "How it looks is not the test. Plenty of people stop for reasons that have nothing to do with guilt.",
+          "misconceptionCode": "nothing_to_hide"
+        },
+        {
+          "id": "juvenile.02.004.d",
+          "text": "Everything, since taking a yes back is not a real thing.",
+          "isCorrect": false,
+          "explanation": "You can stop a search you agreed to. It does not undo what they already saw, and it does end the rest.",
+          "misconceptionCode": "a_yes_cannot_be_taken_back"
+        }
+      ],
+      "hint": "Where does their permission come from here?",
+      "principle": "Most of this chapter is about searches that happen whether you agree or not. This one is the other kind. If staff are going on your yes, then your yes is the whole reason for it, and it reaches only as far as you said. You said the bag, so it is the bag. You can also stop it. Taking it back does not undo what they already saw, and it does end the rest. If they had a good reason the whole time, none of this matters and the search goes on. That is why it costs nothing to say what you agreed to.",
+      "keyPhrase": {
+        "quote": "I said the bag. I didn't say my pockets.",
+        "gloss": "A yes reaches only as far as you said it."
+      },
+      "scenario": {
+        "setup": "The school office. Your bag is already open on the counter.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Pockets too. Empty them out."
+          },
+          {
+            "label": "YOU",
+            "text": "I said you could look in the bag."
+          },
+          {
+            "label": "STAFF",
+            "text": "Same thing."
+          },
+          {
+            "label": "YOU",
+            "text": "It isn't. I only said the bag."
+          },
+          {
+            "label": "YES",
+            "text": "The pockets are a separate question now, and somebody has to answer it."
+          },
+          {
+            "label": "NO",
+            "text": "One yes at the start covers everything that happens after it."
+          }
+        ],
+        "note": "If they never had a reason, your yes is the whole search. Say what it covered."
+      }
+    },
+    {
+      "id": "juvenile.02.006",
+      "version": 1,
+      "q": "The search is over and you think it was not fair. What is the most useful thing to do that night?",
+      "options": [
+        {
+          "id": "juvenile.02.006.a",
+          "text": "Write down what happened while it is fresh, and tell a parent.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.006.b",
+          "text": "Nothing, because an unfair search cancels the punishment anyway.",
+          "isCorrect": false,
+          "explanation": "School discipline does not fall apart on its own when a search was improper. Somebody has to raise it for you.",
+          "misconceptionCode": "bad_search_undoes_discipline"
+        },
+        {
+          "id": "juvenile.02.006.c",
+          "text": "Go back tomorrow and argue it with the staff member who did it.",
+          "isCorrect": false,
+          "explanation": "Arguing with the person who did it rarely changes it, and it can add a second problem to the first one.",
+          "misconceptionCode": "being_right_helps_now"
+        },
+        {
+          "id": "juvenile.02.006.d",
+          "text": "Clear anything off your phone that could come up later.",
+          "isCorrect": false,
+          "explanation": "Copies usually sit somewhere you do not control, and clearing things out after the fact can become its own problem.",
+          "misconceptionCode": "deleting_it_ends_it"
+        }
+      ],
+      "hint": "Ask which of these still helps you in a week.",
+      "principle": "The time to sort out an unfair search is after it, not during it. Write down what happened while you still have it clear: who, when, what was said, who else saw it. Tell a parent that night. If the school takes action, ask for the reason in writing. A search that was not proper does not undo school discipline on its own, so someone may have to raise it for you. That is what a parent, an advocate, or a lawyer is for. None of this works as well a week later, when everyone tells it differently.",
+      "keyPhrase": {
+        "quote": "Write it down tonight, while you still have it clear.",
+        "gloss": "Details fade fast, and later on you will need them."
+      },
+      "scenario": {
+        "setup": "Your kitchen table that night. Your bag is still by the door.",
+        "lines": [
+          {
+            "label": "MOM",
+            "text": "So what actually happened?"
+          },
+          {
+            "label": "YOU",
+            "text": "They went through my bag in front of everybody."
+          },
+          {
+            "label": "MOM",
+            "text": "Did they say why?"
+          },
+          {
+            "label": "YOU",
+            "text": "No. I'm writing down what I have before I lose it."
+          },
+          {
+            "label": "YES",
+            "text": "You have names, times, and words while they are still right."
+          },
+          {
+            "label": "NO",
+            "text": "In a week it is your word against a report that was written the same day."
+          }
+        ],
+        "note": "Write it for yourself first. Deciding what to do with it can wait until morning."
+      }
+    },
+    {
+      "id": "juvenile.02.007",
+      "version": 1,
+      "q": "A staff member says she will call police unless you open your bag yourself. What does opening it get you?",
+      "options": [
+        {
+          "id": "juvenile.02.007.a",
+          "text": "It gets you nothing you can count on. The call can happen anyway, and now you agreed.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.007.b",
+          "text": "It keeps police out of it, since staff deal with what they find themselves.",
+          "isCorrect": false,
+          "explanation": "Staff can call police whether you open it or not. Handing over the bag does not buy that decision.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        },
+        {
+          "id": "juvenile.02.007.c",
+          "text": "It shows you are cooperating, which usually earns you a break.",
+          "isCorrect": false,
+          "explanation": "The person searching you does not decide what happens next. Cooperating is not a deal, because nobody on that side is offering one.",
+          "misconceptionCode": "talking_earns_leniency"
+        },
+        {
+          "id": "juvenile.02.007.d",
+          "text": "It changes nothing, since opening it yourself is not the same as agreeing.",
+          "isCorrect": false,
+          "explanation": "Opening it yourself is the clearest way to agree there is. After that, nobody has to show they had a reason at all.",
+          "misconceptionCode": "opening_it_yourself_is_different"
+        }
+      ],
+      "hint": "Who gets to decide if police are called?",
+      "principle": "A trade like this is not really a trade. Whether police get called is usually not up to the person in front of you, and it can happen either way. What opening the bag does do is settle the consent question. Once you open it yourself, nobody has to show they had a good reason. You can say no and still be polite, and you can let a search happen without helping it along. Those are two different things, and the difference is the whole point.",
+      "keyPhrase": {
+        "quote": "I'm not opening it. I'm not going to stop you either.",
+        "gloss": "Not helping is not the same as fighting."
+      },
+      "scenario": {
+        "setup": "The principal's office. Your bag is on the chair next to you.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Open it, or I call the police."
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not opening it."
+          },
+          {
+            "label": "STAFF",
+            "text": "That choice is going to look bad."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I'm not going to stop you from looking."
+          },
+          {
+            "label": "YES",
+            "text": "The bag may get opened anyway, and the call may happen anyway. Neither one is on you."
+          },
+          {
+            "label": "NO",
+            "text": "You opened it, so the reason never has to be explained, and the call can still happen."
+          }
+        ],
+        "note": "Say no with words. Do not hold the bag, and do not walk out of the room."
+      }
+    },
+    {
+      "id": "juvenile.02.008",
+      "version": 1,
+      "q": "A staff member says she is not searching you, she is just taking a look. Does the name change anything?",
+      "options": [
+        {
+          "id": "juvenile.02.008.a",
+          "text": "No. Going through your things is a search whatever anyone calls it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.008.b",
+          "text": "Yes. A look is casual, so the rules about searches do not apply.",
+          "isCorrect": false,
+          "explanation": "The rules follow what is happening, not the word for it. Casual is a tone, not a legal test.",
+          "misconceptionCode": "the_label_decides_the_rule"
+        },
+        {
+          "id": "juvenile.02.008.c",
+          "text": "Yes. It only counts as a search when an officer is the one looking.",
+          "isCorrect": false,
+          "explanation": "School staff searching you is a school search. It has its own rules and it counts.",
+          "misconceptionCode": "only_police_really_search"
+        },
+        {
+          "id": "juvenile.02.008.d",
+          "text": "No. And because it is a search, she needs a warrant before she can look.",
+          "isCorrect": false,
+          "explanation": "Warrants are for police. School staff need a good reason, and that is a lower bar than a warrant.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        }
+      ],
+      "hint": "The word she uses does not change what her hands are doing.",
+      "principle": "What something is called does not change what it is. If a staff member goes through your bag, your pockets, or your phone, that is a search, and it needs the same good reason any school search needs. Calling it a look, a check, or a quick peek does not lower the bar. It matters later, because if it was a search, then whether there was a reason for it is a fair thing to ask. It matters now too, because you can say you do not agree to a look just as easily as to a search.",
+      "keyPhrase": {
+        "quote": "Call it what you want. I don't agree to it.",
+        "gloss": "A search by another name follows the same rules."
+      },
+      "scenario": {
+        "setup": "The hallway. She is already unzipping the front pocket.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Relax. This isn't a search, I'm just taking a look."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't agree to it, whatever it's called."
+          },
+          {
+            "label": "STAFF",
+            "text": "It isn't that serious."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm still not agreeing to it."
+          },
+          {
+            "label": "YES",
+            "text": "It is on the record as a search, which is what it was."
+          },
+          {
+            "label": "NO",
+            "text": "It goes down as a look you were fine with, and the reason never gets asked about."
+          }
+        ],
+        "note": "You can be calm and still disagree. Tone is not the same as agreeing."
+      }
+    },
+    {
+      "id": "juvenile.02.011",
+      "version": 2,
+      "q": "A staff member tells you to open your backpack and take everything out yourself. What is the best move?",
+      "options": [
+        {
+          "id": "juvenile.02.011.a",
+          "text": "Do what she says with your hands, and say out loud that you do not agree.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.011.b",
+          "text": "Do it, since doing it yourself keeps it from counting as a search.",
+          "isCorrect": false,
+          "explanation": "It counts either way, and doing it yourself can be treated as agreeing to it.",
+          "misconceptionCode": "opening_it_yourself_is_different"
+        },
+        {
+          "id": "juvenile.02.011.c",
+          "text": "Refuse to touch it, since making them do it stops the search.",
+          "isCorrect": false,
+          "explanation": "It rarely stops anything. It usually adds a discipline problem on top of the search.",
+          "misconceptionCode": "saying_no_stops_it_at_school"
+        },
+        {
+          "id": "juvenile.02.011.d",
+          "text": "Get it over with and say nothing, since arguing makes it worse.",
+          "isCorrect": false,
+          "explanation": "Saying you do not agree is not arguing. Saying nothing is the part that reads as agreeing.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        }
+      ],
+      "hint": "Your hands and your words can do two different things.",
+      "principle": "Doing it yourself is still a search, and it can be treated as agreeing to one. That is the part most people have backwards. It is also true that refusing to move rarely stops anything and can turn a search into a discipline problem. So split it. Let your hands cooperate and let your words object. Open the bag if you are told to, and say clearly that you do not agree to the search. You have then done everything you can safely do, and you have not handed anyone your consent.",
+      "keyPhrase": {
+        "quote": "I'll do what you're telling me. I don't agree to it.",
+        "gloss": "Hands cooperate. Words object. Both at the same time."
+      },
+      "scenario": {
+        "setup": "A classroom after the bell. She is waiting by the door with your bag.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Take everything out, please."
+          },
+          {
+            "label": "YOU",
+            "text": "I'll do it. I don't agree to the search."
+          },
+          {
+            "label": "STAFF",
+            "text": "Noted."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay."
+          },
+          {
+            "label": "YES",
+            "text": "The bag gets emptied and the objection stands. You gave up nothing you did not have to."
+          },
+          {
+            "label": "NO",
+            "text": "It looks like you offered, and later there is no difference between told and offered."
+          }
+        ],
+        "note": "This is the move for almost every school search: do the thing, say the words."
+      }
+    },
+    {
+      "id": "juvenile.02.019",
+      "version": 1,
+      "q": "After the search, staff write it up and ask you to say you agreed to it. What should you do?",
+      "options": [
+        {
+          "id": "juvenile.02.019.a",
+          "text": "Say what actually happened: you did not agree, and you did not fight.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.019.b",
+          "text": "Say you agreed, because a written refusal can come back on you.",
+          "isCorrect": false,
+          "explanation": "A refusal is not proof of anything, on paper or out loud. What gets written down is what survives.",
+          "misconceptionCode": "refusal_implies_guilt"
+        },
+        {
+          "id": "juvenile.02.019.c",
+          "text": "Stay quiet and let the paperwork say what it says.",
+          "isCorrect": false,
+          "explanation": "Staying quiet does not leave it open. It leaves their version as the only one.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        },
+        {
+          "id": "juvenile.02.019.d",
+          "text": "Agree with it, since you did open the bag when you were told to.",
+          "isCorrect": false,
+          "explanation": "Doing what you were told is not the same as agreeing. Both of those can be written down.",
+          "misconceptionCode": "opening_it_yourself_is_different"
+        }
+      ],
+      "hint": "The paper is going to outlive the memory.",
+      "principle": "What gets written down is what people have later. If staff write that you agreed, that is the version that survives, and nobody has to explain what reason they had. You do not have to sign anything or say anything. You can say plainly what happened instead: you did not agree, and you did not resist. Both of those are true at once. If you are not sure what a paper says, you can say you would rather a parent read it first.",
+      "keyPhrase": {
+        "quote": "I didn't agree, and I didn't stop you.",
+        "gloss": "Both halves are true. Say both."
+      },
+      "scenario": {
+        "setup": "A quiet corner of the cafeteria. A form is turned around toward you.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Sign here that you were okay with it."
+          },
+          {
+            "label": "YOU",
+            "text": "I didn't agree to it. I also didn't stop you."
+          },
+          {
+            "label": "STAFF",
+            "text": "It's just paperwork."
+          },
+          {
+            "label": "YOU",
+            "text": "I'd rather my mom read it first."
+          },
+          {
+            "label": "YES",
+            "text": "The paper says what happened, which is the only thing anyone will have in a month."
+          },
+          {
+            "label": "NO",
+            "text": "The paper says you agreed, and there is nothing next to it saying otherwise."
+          }
+        ],
+        "note": "You can decline to sign without arguing. Say it once and ask for a parent."
+      }
+    },
+    {
+      "id": "juvenile.02.023",
+      "version": 1,
+      "q": "A staff member tells another adult that you already agreed to the search. You did not. What can you do?",
+      "options": [
+        {
+          "id": "juvenile.02.023.a",
+          "text": "Say it again, out loud, in front of whoever is standing there.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.023.b",
+          "text": "Argue it out with her until she takes it back.",
+          "isCorrect": false,
+          "explanation": "Arguing rarely changes what an adult writes down, and it can turn one problem into two.",
+          "misconceptionCode": "being_right_helps_now"
+        },
+        {
+          "id": "juvenile.02.023.c",
+          "text": "Let it go, since saying nothing now keeps it simple.",
+          "isCorrect": false,
+          "explanation": "It keeps it simple by leaving their version as the only version anyone has.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        },
+        {
+          "id": "juvenile.02.023.d",
+          "text": "Wait, since a false report gets thrown out later anyway.",
+          "isCorrect": false,
+          "explanation": "Nothing gets thrown out on its own. Somebody has to raise it, and they need something to point at.",
+          "misconceptionCode": "a_violation_throws_it_out"
+        }
+      ],
+      "hint": "Who else is close enough to hear it?",
+      "principle": "The version people remember is the one that got said in front of others. If someone says you agreed and you did not, the fix is short and immediate. Say it again, plainly, while there is somebody there to hear it. Not an argument and not a demand for a correction, just the sentence. Then tell a parent the same day, because a second person who heard about it that night is worth more than a perfect memory a month later.",
+      "keyPhrase": {
+        "quote": "I want to be clear. I did not agree to this.",
+        "gloss": "Say it in front of whoever is there."
+      },
+      "scenario": {
+        "setup": "The gym hallway. Two adults are talking a few feet away.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "He said it was fine."
+          },
+          {
+            "label": "YOU",
+            "text": "I want to be clear. I did not agree to this."
+          },
+          {
+            "label": "STAFF",
+            "text": "You didn't stop me."
+          },
+          {
+            "label": "YOU",
+            "text": "That's true. I still didn't agree."
+          },
+          {
+            "label": "YES",
+            "text": "Two people heard the correction, which is what makes it exist at all."
+          },
+          {
+            "label": "NO",
+            "text": "The only version anybody heard is the one that is wrong."
+          }
+        ],
+        "note": "Correct the fact, not the person. One sentence, then stop."
+      }
+    },
+    {
+      "id": "juvenile.02.029",
+      "version": 1,
+      "q": "Staff are going through your friend's bag and she looks over at you. What can you actually do?",
+      "options": [
+        {
+          "id": "juvenile.02.029.a",
+          "text": "Stay where you are, pay attention, and write it down afterward.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.029.b",
+          "text": "Step in and tell them they are not allowed to do that.",
+          "isCorrect": false,
+          "explanation": "Stepping in rarely stops it and it usually turns one student's problem into two students' problems.",
+          "misconceptionCode": "being_right_helps_now"
+        },
+        {
+          "id": "juvenile.02.029.c",
+          "text": "Leave, since standing there makes it look like you are involved.",
+          "isCorrect": false,
+          "explanation": "Watching is not being involved. A witness is the most useful thing your friend has right now.",
+          "misconceptionCode": "nothing_to_hide"
+        },
+        {
+          "id": "juvenile.02.029.d",
+          "text": "Answer for her, since you already know what is in the bag.",
+          "isCorrect": false,
+          "explanation": "Speaking for someone adds your account to their situation. It does not take anything away from it.",
+          "misconceptionCode": "my_side_helps"
+        }
+      ],
+      "hint": "What will she need tomorrow that only you can give her?",
+      "principle": "A friend being searched is the one time you are useful without saying anything. Staying and paying attention makes you a witness, and a witness is something a student almost never has. Stepping in is the move that feels right and it rarely helps: it does not stop the search, and it can put you in it. Afterward, write down what you saw while it is exact, and tell her to tell a parent. If she is asked to explain something, the best thing you can say is nothing at all.",
+      "keyPhrase": {
+        "quote": "I saw the whole thing. I'll write it down.",
+        "gloss": "A witness is worth more than an argument."
+      },
+      "scenario": {
+        "setup": "The main hallway. Two staff and your friend's bag on a bench.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "Are you seeing this?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm right here. I'm not going anywhere."
+          },
+          {
+            "label": "STAFF",
+            "text": "Keep it moving, please."
+          },
+          {
+            "label": "YOU",
+            "text": "I'll wait over there."
+          },
+          {
+            "label": "YES",
+            "text": "She has somebody who saw it, which changes what can be said about it later."
+          },
+          {
+            "label": "NO",
+            "text": "It is her word on her own, and nobody else remembers the details."
+          }
+        ],
+        "note": "Do not film, argue, or crowd in. Stand where you can see and stay quiet."
+      }
+    }
+  ]
+}

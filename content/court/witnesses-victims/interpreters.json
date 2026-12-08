@@ -1,0 +1,259 @@
+{
+  "chapterId": "court.witnesses-victims.interpreters",
+  "districtId": "court",
+  "name": "Interpreters",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.009",
+      "version": 2,
+      "q": "Your aunt has to testify but does not speak enough English to follow the hearing. What does the court provide?",
+      "options": [
+        {
+          "id": "court.02.009.a",
+          "text": "An interpreter.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.009.b",
+          "text": "Nothing. Your aunt brings somebody.",
+          "isCorrect": false,
+          "explanation": "Courts get the interpreter. Nobody has to bring one.",
+          "misconceptionCode": "you_bring_your_own"
+        },
+        {
+          "id": "court.02.009.c",
+          "text": "A written translation afterward.",
+          "isCorrect": false,
+          "explanation": "A translation afterward does not help somebody follow a hearing as it happens.",
+          "misconceptionCode": "translation_instead_of_interpreter"
+        },
+        {
+          "id": "court.02.009.d",
+          "text": "A delay until your aunt learns more English.",
+          "isCorrect": false,
+          "explanation": "Cases do not wait for somebody to learn English. An interpreter is how a person takes part now.",
+          "misconceptionCode": "case_waits_for_english"
+        }
+      ],
+      "hint": "A witness has to be able to follow it to take part in it.",
+      "principle": "Courts get an interpreter when somebody asks, or when the court decides one is needed. It covers people in the case, witnesses, and others with a real reason to be there. Sign language has its own rules.",
+      "keyPhrase": {
+        "quote": "The court provides an interpreter.",
+        "gloss": "Asking for one is normal."
+      },
+      "scenario": {
+        "setup": "Your aunt has to give evidence. She does not follow much English.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "She doesn't understand any of this."
+          },
+          {
+            "label": "CLERK",
+            "text": "Tell the judge. We'll get an interpreter."
+          },
+          {
+            "label": "YES",
+            "text": "Somebody asks, and she can follow her own hearing."
+          },
+          {
+            "label": "NO",
+            "text": "She sits through a hearing about something she saw and follows none of it."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.010",
+      "version": 2,
+      "q": "In Michigan your grandmother has to testify, and your cousin speaks both languages. Can your cousin interpret for your grandmother?",
+      "options": [
+        {
+          "id": "court.02.010.a",
+          "text": "Only if the court appoints your cousin.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.010.b",
+          "text": "Yes. Family can always help.",
+          "isCorrect": false,
+          "explanation": "Helping at a doctor's office and doing it in court are not the same thing.",
+          "misconceptionCode": "family_can_just_interpret"
+        },
+        {
+          "id": "court.02.010.c",
+          "text": "Yes, if your grandmother asks for your cousin.",
+          "isCorrect": false,
+          "explanation": "The person testifying does not choose the interpreter. The court does.",
+          "misconceptionCode": "witness_picks_the_interpreter"
+        },
+        {
+          "id": "court.02.010.d",
+          "text": "No. Family members are never allowed.",
+          "isCorrect": false,
+          "explanation": "Family is not barred outright. In a rare language a court may appoint somebody it decides is capable.",
+          "misconceptionCode": "family_barred_outright"
+        }
+      ],
+      "hint": "Somebody has to pick. It is not the family.",
+      "principle": "The court picks the interpreter. Michigan courts use a trained one when they can. If none is free, they use a qualified one. Only if neither exists can the court pick somebody else. So family is not banned, and family is not the first choice. An interpreter has to be neutral, and family rarely is.",
+      "keyPhrase": {
+        "quote": "The court picks the interpreter.",
+        "gloss": "Neutral counts for more than handy."
+      },
+      "scenario": {
+        "setup": "Your grandmother is going to court as a witness and is worried about the language.",
+        "lines": [
+          {
+            "label": "COUSIN",
+            "text": "I can come and translate for her. I've done it at the doctor."
+          },
+          {
+            "label": "YOU",
+            "text": "I think the court picks who does that."
+          },
+          {
+            "label": "YES",
+            "text": "Somebody trained does it and nothing gets softened by accident."
+          },
+          {
+            "label": "NO",
+            "text": "Every answer runs through a family member who cares how it sounds."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.011",
+      "version": 2,
+      "q": "In a Michigan criminal case, who pays for a court interpreter?",
+      "options": [
+        {
+          "id": "court.02.011.a",
+          "text": "Nobody. It is free to the person who needs it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.011.b",
+          "text": "Whoever needs one.",
+          "isCorrect": false,
+          "explanation": "In a Michigan criminal case nobody pays, not even the person who needs one.",
+          "misconceptionCode": "you_pay_for_your_own"
+        },
+        {
+          "id": "court.02.011.c",
+          "text": "Whichever side called the witness.",
+          "isCorrect": false,
+          "explanation": "Neither side pays. In a criminal case the cost is not passed to anybody.",
+          "misconceptionCode": "calling_side_pays"
+        },
+        {
+          "id": "court.02.011.d",
+          "text": "The family, if the court says so.",
+          "isCorrect": false,
+          "explanation": "Since January 2026, a Michigan court cannot pass interpreter costs to a party in a criminal case.",
+          "misconceptionCode": "family_can_be_billed"
+        }
+      ],
+      "hint": "Being able to follow your own case is not a thing you buy.",
+      "principle": "In a Michigan criminal case the court pays. It cannot make you pay it back. That has been true since January 2026. In civil cases a court can still make a side pay some of the cost. It is one more place where criminal and civil differ.",
+      "keyPhrase": {
+        "quote": "In a criminal case it costs you nothing.",
+        "gloss": "Civil cases can work differently."
+      },
+      "scenario": {
+        "setup": "A community meeting about going to court. Somebody puts a hand up.",
+        "lines": [
+          {
+            "label": "NEIGHBOR",
+            "text": "I can't afford an interpreter, so I'll manage."
+          },
+          {
+            "label": "STAFF",
+            "text": "In a criminal case it costs you nothing. Ask for one."
+          },
+          {
+            "label": "YES",
+            "text": "She asks, and it costs her nothing."
+          },
+          {
+            "label": "NO",
+            "text": "She goes without because she was afraid of a bill that was never coming."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.012",
+      "version": 2,
+      "q": "An interpreter is working in a Michigan courtroom. What is that person's job?",
+      "options": [
+        {
+          "id": "court.02.012.a",
+          "text": "Saying exactly what each person said.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.012.b",
+          "text": "Explaining what the words mean.",
+          "isCorrect": false,
+          "explanation": "An interpreter repeats it. Explaining would add words nobody said.",
+          "misconceptionCode": "interpreter_explains"
+        },
+        {
+          "id": "court.02.012.c",
+          "text": "Helping the person answer well.",
+          "isCorrect": false,
+          "explanation": "An interpreter is an impartial officer of the court and is not on either side.",
+          "misconceptionCode": "interpreter_helps_one_side"
+        },
+        {
+          "id": "court.02.012.d",
+          "text": "Summarizing so it goes faster.",
+          "isCorrect": false,
+          "explanation": "Summarizing means leaving things out, and an interpreter is not allowed to leave anything out.",
+          "misconceptionCode": "interpreter_summarises"
+        }
+      ],
+      "hint": "What would go wrong if an interpreter made an answer better?",
+      "principle": "An interpreter has to say exactly what was said. Nothing added. Nothing left out. An interpreter works for the court, not for either side. The point is to put somebody in the same spot as an English speaker. That means the same words, not better ones.",
+      "keyPhrase": {
+        "quote": "An interpreter says it, and does not improve it.",
+        "gloss": "Nothing added, nothing left out."
+      },
+      "scenario": {
+        "setup": "Watching a hearing where a witness speaks through an interpreter.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "She said way more than that."
+          },
+          {
+            "label": "COUSIN",
+            "text": "They have to say it exactly. Nothing added, nothing cut."
+          }
+        ],
+        "note": "An interpreter renders it exactly. Nothing added, nothing left out, nothing improved."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

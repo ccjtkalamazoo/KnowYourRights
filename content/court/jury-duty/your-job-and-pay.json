@@ -1,0 +1,182 @@
+{
+  "chapterId": "court.jury-duty.your-job-and-pay",
+  "districtId": "court",
+  "name": "Your job and pay",
+  "safetyNote": "Only adults 18 and older serve on juries. Real jury letters come from a court in the mail. A call or text that demands money for missed jury duty is a scam.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.03.016",
+      "version": 1,
+      "q": "In Michigan, your dad's boss fires your dad for missing work during jury duty. What can happen to the boss?",
+      "options": [
+        {
+          "id": "court.03.016.a",
+          "text": "The boss can be charged with a crime.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.016.b",
+          "text": "Nothing, since a boss can fire workers for any reason.",
+          "isCorrect": false,
+          "explanation": "Michigan law makes firing someone over jury duty a crime, so that reason is not allowed.",
+          "misconceptionCode": "at_will_covers_jury_duty"
+        },
+        {
+          "id": "court.03.016.c",
+          "text": "No penalty, unless the business has over 50 workers.",
+          "isCorrect": false,
+          "explanation": "The law has no exception for small businesses.",
+          "misconceptionCode": "small_employers_exempt"
+        },
+        {
+          "id": "court.03.016.d",
+          "text": "The boss gets a warning letter, and nothing more.",
+          "isCorrect": false,
+          "explanation": "The law treats it as a misdemeanor, and the court can also hold the boss in contempt.",
+          "misconceptionCode": "boss_gets_warning_only"
+        }
+      ],
+      "hint": "Think about how seriously Michigan treats this.",
+      "principle": "In Michigan, an employer who threatens, fires, or punishes a person for being summoned or serving on a jury commits a misdemeanor and can be held in contempt of court. The law has no exception for small businesses or long trials.",
+      "keyPhrase": {
+        "quote": "Firing someone over jury duty is a crime in Michigan.",
+        "gloss": "It is a misdemeanor, and the court can also hold the boss in contempt."
+      },
+      "setting": "work",
+      "questionType": "afterward"
+    },
+    {
+      "id": "court.03.017",
+      "version": 1,
+      "q": "Your mom will miss a week of work for jury duty. What does Michigan law say about your mom's paycheck for that week?",
+      "options": [
+        {
+          "id": "court.03.017.a",
+          "text": "The employer does not have to pay wages for jury days.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.017.b",
+          "text": "The employer must pay full wages for every jury day.",
+          "isCorrect": false,
+          "explanation": "Michigan does not require private employers to pay wages during jury service.",
+          "misconceptionCode": "employer_must_pay_full"
+        },
+        {
+          "id": "court.03.017.c",
+          "text": "Half wages are required for every jury day.",
+          "isCorrect": false,
+          "explanation": "No part of the wages is required by law.",
+          "misconceptionCode": "employer_must_pay_half"
+        },
+        {
+          "id": "court.03.017.d",
+          "text": "The court pays the employer to keep wages going.",
+          "isCorrect": false,
+          "explanation": "The court pays the juror a small amount directly. It does not pay employers.",
+          "misconceptionCode": "court_reimburses_employer"
+        }
+      ],
+      "hint": "Protecting a job and paying for time off are two different rules.",
+      "principle": "Michigan protects a juror's job but does not require private employers to pay wages during jury service. Many employers choose to pay anyway, some because of a union contract, so it is worth asking. The court also pays jurors a small daily amount.",
+      "keyPhrase": {
+        "quote": "Your job is protected; your pay may not be.",
+        "gloss": "Many employers pay anyway, but Michigan law does not require it."
+      },
+      "setting": "work",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.03.018",
+      "version": 1,
+      "q": "You spend a full day at the courthouse for jury duty. Who pays you for that day?",
+      "options": [
+        {
+          "id": "court.03.018.a",
+          "text": "The court, a small daily amount plus mileage.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.018.b",
+          "text": "Nobody, since jury service is unpaid.",
+          "isCorrect": false,
+          "explanation": "Michigan law requires courts to pay jurors for each day or half day.",
+          "misconceptionCode": "jury_service_unpaid"
+        },
+        {
+          "id": "court.03.018.c",
+          "text": "The police department that made the arrest.",
+          "isCorrect": false,
+          "explanation": "Police have no role in paying jurors, and many jury cases are not about an arrest.",
+          "misconceptionCode": "police_pay_jurors"
+        },
+        {
+          "id": "court.03.018.d",
+          "text": "The lawyers on both sides of the case.",
+          "isCorrect": false,
+          "explanation": "Jurors must stay neutral, so lawyers never pay jurors.",
+          "misconceptionCode": "lawyers_pay_jurors"
+        }
+      ],
+      "hint": "Jurors do get something back for a day in court.",
+      "principle": "Michigan law sets a minimum daily pay for jurors, plus mileage for the drive to court and back. Each county sets its own rate at or above that minimum, and the first day pays less than later days. The amount is small and is not meant to replace a paycheck.",
+      "keyPhrase": {
+        "quote": "The court pays jurors a small amount plus mileage.",
+        "gloss": "Each county sets the rate, and it is not meant to replace a paycheck."
+      },
+      "setting": "facility",
+      "questionType": "who_is_doing_it"
+    },
+    {
+      "id": "court.03.019",
+      "version": 1,
+      "q": "Your aunt just got a jury summons. When does Michigan law start protecting your aunt's job?",
+      "options": [
+        {
+          "id": "court.03.019.a",
+          "text": "As soon as the summons arrives.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.03.019.b",
+          "text": "Once your aunt is picked for a trial.",
+          "isCorrect": false,
+          "explanation": "The protection starts with the summons, whether or not a person is picked.",
+          "misconceptionCode": "protection_only_if_seated"
+        },
+        {
+          "id": "court.03.019.c",
+          "text": "After a full week of jury service.",
+          "isCorrect": false,
+          "explanation": "No amount of time is required. The protection starts with the summons.",
+          "misconceptionCode": "protection_needs_long_service"
+        },
+        {
+          "id": "court.03.019.d",
+          "text": "Once a judge signs a note for your aunt's boss.",
+          "isCorrect": false,
+          "explanation": "No note is needed. The protection comes from the law itself.",
+          "misconceptionCode": "protection_needs_judge_note"
+        }
+      ],
+      "hint": "The law protects more people than just the ones who sit on a trial.",
+      "principle": "Michigan's protection covers three moments: being summoned, serving, and having served. A boss cannot threaten or punish a person at any of those points. Courts suggest telling your employer as soon as a summons arrives.",
+      "keyPhrase": {
+        "quote": "Being summoned is enough to be protected.",
+        "gloss": "The law covers being summoned, serving, and having served."
+      },
+      "setting": "work",
+      "questionType": "standard"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "chapterId": "court.types-of-charges.who-decides-the-charge",
+  "districtId": "court",
+  "name": "Who decides the charge",
+  "safetyNote": "Nothing here is legal advice, and nothing here tells you what to do. It tells you who does what in a courtroom. Six of these questions say \"in Michigan\" because those rules are Michigan's own choice and other states do it differently. The rest are the same everywhere in the country.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.01.008",
+      "version": 2,
+      "q": "You are waiting outside the courtroom for your own hearing when the prosecutor offers to explain what happens next. Who does the prosecutor work for?",
+      "options": [
+        {
+          "id": "court.01.008.a",
+          "text": "The state.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.008.b",
+          "text": "Nobody in particular.",
+          "isCorrect": false,
+          "explanation": "A prosecutor is one of the two sides. The neutral person in the room is the judge.",
+          "misconceptionCode": "prosecutor_is_neutral"
+        },
+        {
+          "id": "court.01.008.c",
+          "text": "The victim.",
+          "isCorrect": false,
+          "explanation": "A prosecutor talks to victims and takes a victim's views seriously. The victim is still not the client.",
+          "misconceptionCode": "prosecutor_is_the_victims_lawyer"
+        },
+        {
+          "id": "court.01.008.d",
+          "text": "The court.",
+          "isCorrect": false,
+          "explanation": "The prosecutor's office is separate from the court, with its own boss and its own budget.",
+          "misconceptionCode": "prosecutor_is_court_staff"
+        }
+      ],
+      "hint": "Somebody brought this case. Who was it?",
+      "principle": "A prosecutor works for the state. That is why cases are called The People against somebody. In Michigan the job title is prosecuting attorney. Most states say district attorney. TV says DA. Same job.",
+      "keyPhrase": {
+        "quote": "The prosecutor works for the state.",
+        "gloss": "Being friendly is not the same as being on your side."
+      },
+      "scenario": {
+        "setup": "The hallway before your neighbor's hearing. The prosecutor comes over.",
+        "lines": [
+          {
+            "label": "PROSECUTOR",
+            "text": "Want to tell me your side before we go in?"
+          },
+          {
+            "label": "NEIGHBOR",
+            "text": "I'll wait for my lawyer."
+          },
+          {
+            "label": "YES",
+            "text": "Nothing goes to the other side before his own lawyer hears it."
+          },
+          {
+            "label": "NO",
+            "text": "He explains everything to the person arguing against him."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.009",
+      "version": 2,
+      "q": "Somebody stole your bike and the case is going to court. What are you in that case?",
+      "options": [
+        {
+          "id": "court.01.009.a",
+          "text": "A witness.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.009.b",
+          "text": "The one bringing the case.",
+          "isCorrect": false,
+          "explanation": "Being the person it happened to is not the same as bringing the case. The state brings it.",
+          "misconceptionCode": "victim_brings_the_case"
+        },
+        {
+          "id": "court.01.009.c",
+          "text": "The prosecutor's client.",
+          "isCorrect": false,
+          "explanation": "A prosecutor has a client, and the client is the government.",
+          "misconceptionCode": "prosecutor_is_the_victims_lawyer"
+        },
+        {
+          "id": "court.01.009.d",
+          "text": "A party, the same as the defendant.",
+          "isCorrect": false,
+          "explanation": "The two parties are the state and the person charged. The victim is not a party.",
+          "misconceptionCode": "victim_is_a_party"
+        }
+      ],
+      "hint": "Ask whose name the case is brought in.",
+      "principle": "A crime counts as harm to the whole community. So the state brings the case, not the victim. Victims in Michigan still have real rights, like being told what is happening and speaking at sentencing. Those come from a state law, not from being the client.",
+      "keyPhrase": {
+        "quote": "The victim is a witness, not the client.",
+        "gloss": "The case belongs to the state."
+      },
+      "scenario": {
+        "setup": "Somebody took your bike. A meeting at the prosecutor's office.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "So you're my lawyer for this?"
+          },
+          {
+            "label": "PROSECUTOR",
+            "text": "No. I represent the state. You're a witness."
+          },
+          {
+            "label": "YES",
+            "text": "You ask about being told the dates and speaking at sentencing."
+          },
+          {
+            "label": "NO",
+            "text": "You sit back and wait for a lawyer who was never yours."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.011",
+      "version": 2,
+      "q": "You are watching your uncle's trial when the prosecutor tells the judge something that helps your uncle. Why would the other side do that?",
+      "options": [
+        {
+          "id": "court.01.011.a",
+          "text": "Because the job is to be fair, not to win.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.011.b",
+          "text": "Because the prosecutor has switched sides.",
+          "isCorrect": false,
+          "explanation": "A prosecutor can be fair to the person on trial and still be the other side. Both are true at once.",
+          "misconceptionCode": "friendly_means_on_your_side"
+        },
+        {
+          "id": "court.01.011.c",
+          "text": "Because the case is about to be dropped.",
+          "isCorrect": false,
+          "explanation": "Saying something fair about the other side does not mean the case is about to end.",
+          "misconceptionCode": "kind_words_mean_dismissal"
+        },
+        {
+          "id": "court.01.011.d",
+          "text": "Because the judge made the prosecutor say it.",
+          "isCorrect": false,
+          "explanation": "Saying something to the judge is just how court works. It does not change who a prosecutor represents.",
+          "misconceptionCode": "judge_orders_fair_statements"
+        }
+      ],
+      "hint": "Winning is not the job.",
+      "principle": "A prosecutor is meant to be fair, not to win at all costs. That means telling the court things that help the other side. Doing the job well can look like being nice. The side has not changed.",
+      "keyPhrase": {
+        "quote": "Fair is not the same as friendly.",
+        "gloss": "And friendly is not the same as yours."
+      },
+      "scenario": {
+        "setup": "Your neighbor's hearing goes better than expected.",
+        "lines": [
+          {
+            "label": "PROSECUTOR",
+            "text": "For the record, he's been at every hearing."
+          },
+          {
+            "label": "NEIGHBOR",
+            "text": "Wait, is she on my side now?"
+          },
+          {
+            "label": "YES",
+            "text": "He keeps running everything past his own lawyer."
+          },
+          {
+            "label": "NO",
+            "text": "He starts treating the other side as an ally."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "judging_a_claim"
+    },
+    {
+      "id": "court.01.028",
+      "version": 2,
+      "q": "Someone broke into your car. You reported it, and police charged a person for it. Now you want the case dropped. Who decides whether that happens?",
+      "options": [
+        {
+          "id": "court.01.028.a",
+          "text": "The prosecutor.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.028.b",
+          "text": "You do.",
+          "isCorrect": false,
+          "explanation": "The case belongs to the state. Your view is taken seriously and it does not decide.",
+          "misconceptionCode": "victim_owns_the_case"
+        },
+        {
+          "id": "court.01.028.c",
+          "text": "The officer who took the report.",
+          "isCorrect": false,
+          "explanation": "An officer investigates. Whether a case continues is not the officer's call.",
+          "misconceptionCode": "officer_can_drop_it"
+        },
+        {
+          "id": "court.01.028.d",
+          "text": "The judge, if you ask.",
+          "isCorrect": false,
+          "explanation": "A judge rules on what is in front of the court. Dropping a case is the prosecutor's move.",
+          "misconceptionCode": "judge_drops_on_request"
+        }
+      ],
+      "hint": "Whose case is it, once it has been filed?",
+      "principle": "Once charges are filed the case belongs to the state. Not to the person it happened to. A prosecutor will usually ask what a victim wants, and often takes it seriously. It is still the prosecutor's choice. A case can go ahead even when the victim asks it to stop.",
+      "keyPhrase": {
+        "quote": "The case belongs to the state.",
+        "gloss": "Your view counts. It does not decide."
+      },
+      "scenario": {
+        "setup": "The kitchen, a week after reporting the stolen bike.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "I don't want to press charges anymore. Can I stop it?"
+          },
+          {
+            "label": "MOM",
+            "text": "They said that's the prosecutor's call now."
+          },
+          {
+            "label": "YES",
+            "text": "You tell the prosecutor what you want, knowing it may go ahead anyway."
+          },
+          {
+            "label": "NO",
+            "text": "You stop answering the phone and a subpoena turns up instead."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.029",
+      "version": 1,
+      "q": "In Michigan an officer arrests you and names a charge at the scene. When does that charge become official?",
+      "options": [
+        {
+          "id": "court.01.029.a",
+          "text": "When the prosecutor files it.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.029.b",
+          "text": "As soon as the officer says it.",
+          "isCorrect": false,
+          "explanation": "Police ask for a charge. A prosecutor decides what to bring, or whether to bring anything at all.",
+          "misconceptionCode": "arrest_sets_the_charge"
+        },
+        {
+          "id": "court.01.029.c",
+          "text": "When you are booked at the jail.",
+          "isCorrect": false,
+          "explanation": "Booking is paperwork about who is in the building. It does not create a charge.",
+          "misconceptionCode": "booking_files_the_charge"
+        },
+        {
+          "id": "court.01.029.d",
+          "text": "When the judge reads it at your first hearing.",
+          "isCorrect": false,
+          "explanation": "The judge reads the charge out. It arrived already decided by somebody else.",
+          "misconceptionCode": "judge_picks_the_charge"
+        }
+      ],
+      "hint": "Getting arrested and getting charged are two steps.",
+      "principle": "In Michigan the police ask a prosecutor for a charge. The prosecutor decides what to file, or whether to file at all. So people get arrested and never charged. Others get charged with something else. Police can write tickets for small things. For anything big, the prosecutor decides.",
+      "keyPhrase": {
+        "quote": "Arrested and charged are two steps.",
+        "gloss": "The charge is real when it gets filed."
+      },
+      "scenario": {
+        "setup": "Kitchen table. Your uncle was arrested last night and let go this morning.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "So that's what you're charged with?"
+          },
+          {
+            "label": "UNCLE",
+            "text": "Not yet. A prosecutor still has to decide."
+          },
+          {
+            "label": "YES",
+            "text": "He waits for the arraignment before deciding anything."
+          },
+          {
+            "label": "NO",
+            "text": "He tells everyone the wrong charge for three days."
+          }
+        ]
+      },
+      "setting": "vehicle",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.01.030",
+      "version": 2,
+      "q": "In Michigan, how is a county prosecutor chosen?",
+      "options": [
+        {
+          "id": "court.01.030.a",
+          "text": "By the voters.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.01.030.b",
+          "text": "By the governor.",
+          "isCorrect": false,
+          "explanation": "Michigan votes for county prosecutors. The state does not pick county prosecutors.",
+          "misconceptionCode": "governor_appoints_prosecutors"
+        },
+        {
+          "id": "court.01.030.c",
+          "text": "By the county's judges.",
+          "isCorrect": false,
+          "explanation": "Judges decide cases. Judges do not pick who brings them.",
+          "misconceptionCode": "judges_pick_prosecutors"
+        },
+        {
+          "id": "court.01.030.d",
+          "text": "By the police department.",
+          "isCorrect": false,
+          "explanation": "Police look into things. Prosecutors charge. The office is separate, and elected.",
+          "misconceptionCode": "prosecutor_works_for_police"
+        }
+      ],
+      "hint": "The person deciding who gets charged is on a ballot.",
+      "principle": "Every Michigan county votes for its prosecutor, like it votes for a sheriff. The person who decides who gets charged is on a ballot, and can be voted out. Most states elect prosecutors. A few states appoint prosecutors instead. The assistants in that office are hired, not elected.",
+      "keyPhrase": {
+        "quote": "Your county votes for its prosecutor.",
+        "gloss": "That power sits with somebody on a ballot."
+      },
+      "scenario": {
+        "setup": "A sample ballot on the kitchen table before an election.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Why is there an election for prosecutor?"
+          },
+          {
+            "label": "MOM",
+            "text": "Because that's the person who decides what gets charged around here."
+          }
+        ],
+        "note": "Every Michigan county elects its prosecutor, the same way it elects a sheriff."
+      },
+      "setting": "street",
+      "questionType": "standard"
+    }
+  ]
+}

@@ -1,38 +1,396 @@
 {
   "districtId": "court",
-  "name": "THE COURTHOUSE",
-  "blurb": "Who everybody in a courthouse is, who they work for, and what you can do in that building.",
-  "covers": [
-    "Who is on your side, who is on the state's side, and who is on nobody's side",
-    "What a judge decides, what a jury decides, and what neither one does",
-    "Free lawyers: who gets one, what they are, and what your lawyer keeps private",
-    "Which decisions in your case are yours and not your lawyer's",
-    "Court staff, probation officers, interpreters, and bail bondsmen",
-    "Court dates, missed dates, warrants, and which records the public can see",
-    "Jury duty: who gets called, getting excused, your job, and how a verdict works"
-  ],
+  "name": "ARREST AND COURT",
+  "blurb": "From arrest to trial: bond, lawyers, charges, plea deals, trials and jury duty.",
+  "color": "#d9b27c",
+  "order": "in-order",
   "live": true,
+  "covers": [
+    "Arrest and Booking",
+    "Bond and Bail",
+    "Arraignment",
+    "Public Defenders",
+    "Types of Charges",
+    "How a Case Moves",
+    "Plea Deals",
+    "Trials",
+    "Missed Court",
+    "Jury Duty",
+    "Witnesses, Victims",
+    "Forensics and Evidence"
+  ],
   "chapters": [
     {
-      "id": "court.01",
-      "name": "THE JUDGE, THE JURY, AND THE LAWYERS",
-      "summary": "Who decides what, whose side each person is on, and how a free lawyer works.",
-      "file": "01-the-judge-the-jury-and-the-lawyers.json",
-      "live": true
+      "id": "court.arrest-and-booking",
+      "name": "ARREST AND BOOKING",
+      "micro": [
+        {
+          "id": "court.arrest-and-booking.what-an-arrest-is",
+          "name": "What an arrest is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.arrest-and-booking.booking-prints-and-photos",
+          "name": "Booking: prints and photos",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.arrest-and-booking.your-phone-call-and-property",
+          "name": "Your phone call and property",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.arrest-and-booking.how-long-they-can-hold-you",
+          "name": "How long they can hold you",
+          "file": null,
+          "live": false
+        }
+      ]
     },
     {
-      "id": "court.02",
-      "name": "COURT STAFF, COURT RECORDS, COURT DATES",
-      "summary": "Clerks, bailiffs, probation officers and interpreters, plus court dates and what happens if you miss one.",
-      "file": "02-court-staff-court-records-court-dates.json",
-      "live": true
+      "id": "court.bond-and-bail",
+      "name": "BOND AND BAIL",
+      "micro": [
+        {
+          "id": "court.bond-and-bail.who-sets-bond",
+          "name": "Who sets bond",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.bond-and-bail.kinds-of-bond",
+          "name": "Kinds of bond",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.bond-and-bail.bond-rules-you-must-follow",
+          "name": "Bond rules you must follow",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.bond-and-bail.bail-bondsmen",
+          "name": "Bail bondsmen",
+          "file": "bond-and-bail/bail-bondsmen.json",
+          "live": true,
+          "questions": 5
+        }
+      ]
     },
     {
-      "id": "court.03",
+      "id": "court.arraignment",
+      "name": "ARRAIGNMENT",
+      "micro": [
+        {
+          "id": "court.arraignment.what-happens-at-arraignment",
+          "name": "What happens at arraignment",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.arraignment.the-pleas-you-can-enter",
+          "name": "The pleas you can enter",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.arraignment.asking-for-a-lawyer-there",
+          "name": "Asking for a lawyer there",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "court.public-defenders",
+      "name": "PUBLIC DEFENDERS",
+      "micro": [
+        {
+          "id": "court.public-defenders.getting-a-free-lawyer",
+          "name": "Getting a free lawyer",
+          "file": "public-defenders/getting-a-free-lawyer.json",
+          "live": true,
+          "questions": 8
+        },
+        {
+          "id": "court.public-defenders.you-and-your-lawyer",
+          "name": "You and your lawyer",
+          "file": "public-defenders/you-and-your-lawyer.json",
+          "live": true,
+          "questions": 8
+        },
+        {
+          "id": "court.public-defenders.what-your-lawyer-keeps-private",
+          "name": "What your lawyer keeps private",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "court.types-of-charges",
+      "name": "TYPES OF CHARGES",
+      "micro": [
+        {
+          "id": "court.types-of-charges.civil-infractions",
+          "name": "Civil infractions",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.types-of-charges.misdemeanors",
+          "name": "Misdemeanors",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.types-of-charges.felonies",
+          "name": "Felonies",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.types-of-charges.who-decides-the-charge",
+          "name": "Who decides the charge",
+          "file": "types-of-charges/who-decides-the-charge.json",
+          "live": true,
+          "questions": 6
+        }
+      ]
+    },
+    {
+      "id": "court.how-a-case-moves",
+      "name": "HOW A CASE MOVES",
+      "micro": [
+        {
+          "id": "court.how-a-case-moves.misdemeanor-or-felony-path",
+          "name": "Misdemeanor or felony path",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.how-a-case-moves.the-preliminary-exam",
+          "name": "The preliminary exam",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.how-a-case-moves.motions-before-trial",
+          "name": "Motions before trial",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.how-a-case-moves.your-right-to-a-speedy-trial",
+          "name": "Your right to a speedy trial",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "court.plea-deals",
+      "name": "PLEA DEALS",
+      "micro": [
+        {
+          "id": "court.plea-deals.what-a-plea-deal-is",
+          "name": "What a plea deal is",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.plea-deals.your-choice-to-plead",
+          "name": "Your choice to plead",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.plea-deals.what-you-give-up",
+          "name": "What you give up",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.plea-deals.no-contest-pleas",
+          "name": "No contest pleas",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "court.trials",
+      "name": "TRIALS",
+      "micro": [
+        {
+          "id": "court.trials.the-judge",
+          "name": "The Judge",
+          "file": "trials/the-judge.json",
+          "live": true,
+          "questions": 6
+        },
+        {
+          "id": "court.trials.court-staff",
+          "name": "Court staff",
+          "file": "trials/court-staff.json",
+          "live": true,
+          "questions": 5
+        },
+        {
+          "id": "court.trials.judge-or-jury-trial",
+          "name": "Judge or jury trial",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.trials.your-right-not-to-testify",
+          "name": "Your right not to testify",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.trials.watching-court",
+          "name": "Watching court",
+          "file": "trials/watching-court.json",
+          "live": false,
+          "questions": 4
+        }
+      ]
+    },
+    {
+      "id": "court.missed-court",
+      "name": "MISSED COURT",
+      "micro": [
+        {
+          "id": "court.missed-court.missing-a-court-date",
+          "name": "Missing a court date",
+          "file": "missed-court/missing-a-court-date.json",
+          "live": true,
+          "questions": 5
+        },
+        {
+          "id": "court.missed-court.bench-warrants",
+          "name": "Bench warrants",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.missed-court.moving-a-court-date-the-right-way",
+          "name": "Moving a court date the right way",
+          "file": null,
+          "live": false
+        }
+      ]
+    },
+    {
+      "id": "court.jury-duty",
       "name": "JURY DUTY",
-      "summary": "Who gets called, who can be excused, your job and pay, jury scams, and how a jury reaches a verdict.",
-      "file": "03-jury-duty.json",
-      "live": true
+      "micro": [
+        {
+          "id": "court.jury-duty.who-gets-called",
+          "name": "Who gets called",
+          "file": "jury-duty/who-gets-called.json",
+          "live": true,
+          "questions": 8
+        },
+        {
+          "id": "court.jury-duty.your-summons",
+          "name": "Your summons",
+          "file": "jury-duty/your-summons.json",
+          "live": true,
+          "questions": 7
+        },
+        {
+          "id": "court.jury-duty.your-job-and-pay",
+          "name": "Your job and pay",
+          "file": "jury-duty/your-job-and-pay.json",
+          "live": false,
+          "questions": 4
+        },
+        {
+          "id": "court.jury-duty.jury-duty-scams",
+          "name": "Jury duty scams",
+          "file": "jury-duty/jury-duty-scams.json",
+          "live": false,
+          "questions": 3
+        },
+        {
+          "id": "court.jury-duty.picking-the-jury",
+          "name": "Picking the jury",
+          "file": "jury-duty/picking-the-jury.json",
+          "live": false,
+          "questions": 4
+        },
+        {
+          "id": "court.jury-duty.reaching-a-verdict",
+          "name": "Reaching a verdict",
+          "file": "jury-duty/reaching-a-verdict.json",
+          "live": true,
+          "questions": 5
+        }
+      ],
+      "anytime": true
+    },
+    {
+      "id": "court.witnesses-victims",
+      "name": "WITNESSES, VICTIMS",
+      "micro": [
+        {
+          "id": "court.witnesses-victims.being-a-witness",
+          "name": "Being a witness",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.witnesses-victims.subpoenas",
+          "name": "Subpoenas",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.witnesses-victims.interpreters",
+          "name": "Interpreters",
+          "file": "witnesses-victims/interpreters.json",
+          "live": false,
+          "questions": 4
+        }
+      ],
+      "anytime": true
+    },
+    {
+      "id": "court.forensics-and-evidence",
+      "name": "FORENSICS AND EVIDENCE",
+      "micro": [
+        {
+          "id": "court.forensics-and-evidence.dna",
+          "name": "DNA",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.forensics-and-evidence.fingerprints",
+          "name": "Fingerprints",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.forensics-and-evidence.eyewitness-memory",
+          "name": "Eyewitness memory",
+          "file": null,
+          "live": false
+        },
+        {
+          "id": "court.forensics-and-evidence.keeping-evidence-safe",
+          "name": "Keeping evidence safe",
+          "file": null,
+          "live": false
+        }
+      ],
+      "anytime": true
     }
   ]
 }

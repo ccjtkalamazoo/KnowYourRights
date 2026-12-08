@@ -6,15 +6,24 @@
 // hold it in React state and nothing else has to know how it is shaped.
 //
 // ---------------------------------------------------------------------------
-// SAVING PROGRESS (December 2026)
+// MICRO TOPICS (December 2026)
+// ---------------------------------------------------------------------------
+// A topic holds groups (shown as folders; the code still calls them
+// "chapters"), and a group holds micro topics: one 5-question quiz each, dealt
+// from that micro topic's own 8-question bank. Progress is kept per micro
+// topic. Wherever the screens say "round", read "micro topic number N inside
+// its group", counted from 1 in the order meta.json lists them.
+//
+// ---------------------------------------------------------------------------
+// SAVING PROGRESS
 // ---------------------------------------------------------------------------
 // Progress is saved in the player's own browser (localStorage) so they can pick
 // up where they left off, the way Wordle does. What is saved is deliberately
 // small and harmless:
 //
-//   * which rounds of each chapter are cleared, and the stars for each
-//   * whether the 1 to 10 rating was already given for a chapter, so nobody is
-//     asked twice (the number itself is NOT saved)
+//   * which micro topics are cleared, and the stars for each
+//   * whether the 1 to 10 rating was already given or skipped for a micro
+//     topic, so nobody is asked twice (the number itself is NOT saved)
 //   * whether the tutorial was finished, and the last topic played
 //   * whether music and sound effects are on (loadSoundPrefs below)
 //
@@ -24,33 +33,33 @@
 // left behind for the next student. None of the saved data is ever sent to
 // CCJT. The privacy page says so, and the "Start over" button wipes it.
 //
-// load() runs once on boot, save() after every change. The saved copy carries a
-// version number; if it does not match, it is ignored rather than trusted.
+// The saved copy carries a version number. Version 1 (chapters and rounds) is
+// ignored rather than converted: the groups changed underneath it.
 //
 // ---------------------------------------------------------------------------
 // ORDER
 // ---------------------------------------------------------------------------
-// Any topic can be opened at any time. Inside a chapter, rounds always go in
-// order. Whether CHAPTERS go in order is set per topic in its meta.json:
+// Any topic can be opened at any time. Inside a group, micro topics can be
+// played in any order. Whether GROUPS go in order is set per topic:
 //
-//   "order": "in-order"   chapter 2 opens once chapter 1 is done (the default)
-//   "order": "any"        every live chapter is open from the start
+//   "order": "in-order"   the next group opens once one micro topic in the
+//                         group before it is cleared (groups marked
+//                         "anytime" are always open, and skipped in the chain)
+//   "order": "any"        every group is open from the start
 //
-// A cleared round can always be replayed for more stars.
+// A cleared micro topic can always be replayed for more stars.
 
-import { ROUNDS_PER_CHAPTER, MAX_STARS_PER_ROUND } from "./rules.js";
+import { MAX_STARS_PER_ROUND } from "./rules.js";
 
 const STORE_KEY = "kyr-progress";
-const STORE_VERSION = 1;
+const STORE_VERSION = 2;
 
 // A fresh session. Nothing cleared, tutorial pending.
 export function newSession() {
   return {
     tutorialCleared: false,
-    // chapterId -> { roundsCleared, stars: [n, n, n], attempts, seen: Set<qid>, ratedBefore, ratedAfter }
-    chapters: {},
-    // chapterIds whose three rounds are all cleared
-    badges: new Set(),
+    // microId -> { cleared, stars, attempts, seen: Set<qid>, ratedBefore, ratedAfter }
+    micro: {},
     bestStreak: 0,
     // The topic last played, for the Continue bar on the topics screen.
     lastTopic: null
@@ -78,19 +87,15 @@ export function loadSession() {
     if (!raw) return s;
     const data = JSON.parse(raw);
     if (!data || data.v !== STORE_VERSION) return s;
-    const chapters = {};
-    const badges = new Set();
-    Object.entries(data.chapters || {}).forEach(([id, row]) => {
+    const micro = {};
+    Object.entries(data.m || {}).forEach(([id, row]) => {
       if (!row || typeof row !== "object") return;
-      const roundsCleared = clampInt(row.r, 0, ROUNDS_PER_CHAPTER);
-      const stars = Array.from({ length: ROUNDS_PER_CHAPTER }, (_, i) => clampInt((row.s || [])[i], 0, MAX_STARS_PER_ROUND));
-      chapters[id] = { roundsCleared, stars, attempts: 0, seen: new Set(), ratedBefore: !!row.b, ratedAfter: !!row.a };
-      if (roundsCleared >= ROUNDS_PER_CHAPTER) badges.add(id);
+      micro[id] = { cleared: !!row.c, stars: clampInt(row.s, 0, MAX_STARS_PER_ROUND), attempts: 0, seen: new Set(), ratedBefore: !!row.b, ratedAfter: !!row.a };
     });
     return {
       ...s,
       tutorialCleared: !!data.t,
-      chapters, badges,
+      micro,
       bestStreak: clampInt(data.k, 0, 999),
       lastTopic: typeof data.l === "string" ? data.l : null
     };
@@ -101,19 +106,19 @@ export function saveSession(session) {
   const ls = store();
   if (!ls) return;
   try {
-    const chapters = {};
-    Object.entries(session.chapters || {}).forEach(([id, row]) => {
+    const m = {};
+    Object.entries(session.micro || {}).forEach(([id, row]) => {
       // Only rows with something worth keeping. "Seen" questions and attempt
       // counts stay in memory and are never written down.
-      if (!row.roundsCleared && !(row.stars || []).some(Boolean) && !row.ratedBefore) return;
-      chapters[id] = { r: row.roundsCleared || 0, s: row.stars || [], b: row.ratedBefore ? 1 : 0, a: row.ratedAfter ? 1 : 0 };
+      if (!row.cleared && !row.stars && !row.ratedBefore) return;
+      m[id] = { c: row.cleared ? 1 : 0, s: row.stars || 0, b: row.ratedBefore ? 1 : 0, a: row.ratedAfter ? 1 : 0 };
     });
     ls.setItem(STORE_KEY, JSON.stringify({
       v: STORE_VERSION,
       t: session.tutorialCleared ? 1 : 0,
       k: session.bestStreak || 0,
       l: session.lastTopic || null,
-      chapters
+      m
     }));
   } catch {}
 }
@@ -151,18 +156,18 @@ function clampInt(n, lo, hi) {
 // True once anything has been played, so "Start over" only shows when it would
 // do something.
 export function hasProgress(session) {
-  return Object.values(session.chapters || {}).some((row) => row.roundsCleared > 0 || (row.stars || []).some(Boolean) || row.ratedBefore);
+  return Object.values(session.micro || {}).some((row) => row.cleared || row.stars || row.ratedBefore);
 }
 
 // ---------------------------------------------------------------------------
 // Reading progress
 // ---------------------------------------------------------------------------
-// Always returns a row, so callers never branch on undefined.
-export function chapterProgress(session, chapterId) {
-  const row = session.chapters?.[chapterId];
+// One micro topic. Always returns a row, so callers never branch on undefined.
+export function microProgress(session, microId) {
+  const row = session.micro?.[microId];
   return {
-    roundsCleared: row?.roundsCleared ?? 0,
-    stars: row?.stars ?? Array.from({ length: ROUNDS_PER_CHAPTER }, () => 0),
+    cleared: !!row?.cleared,
+    stars: row?.stars ?? 0,
     attempts: row?.attempts ?? 0,
     seen: row?.seen ?? new Set(),
     ratedBefore: !!row?.ratedBefore,
@@ -170,65 +175,83 @@ export function chapterProgress(session, chapterId) {
   };
 }
 
-export const chapterCleared = (session, chapterId) =>
-  chapterProgress(session, chapterId).roundsCleared >= ROUNDS_PER_CHAPTER;
-
-export const chapterStars = (session, chapterId) =>
-  chapterProgress(session, chapterId).stars.reduce((a, b) => a + b, 0);
-
-// Live chapters only. Coming-soon chapters are not playable yet.
-export const liveChapters = (district) => district.chapters.filter((ch) => ch.live);
+// Live micro topics of a group, and live groups of a topic.
+export const liveMicro = (group) => (group.micro || []).filter((m) => m.live);
+export const liveChapters = (district) => district.chapters.filter((g) => g.live);
 
 export const anyOrder = (district) => district && district.order === "any";
 
-// A chapter is open if the topic allows any order, or once every live chapter
-// before it is cleared.
-export function chapterUnlocked(session, district, chapterId) {
-  const live = liveChapters(district);
-  const idx = live.findIndex((ch) => ch.id === chapterId);
-  if (idx < 0) return false;
-  if (anyOrder(district) || idx === 0) return true;
-  return live.slice(0, idx).every((ch) => chapterCleared(session, ch.id));
-}
-
-// Round status inside a chapter: "cleared", "next" (playable, not yet cleared)
-// or "locked".
-export function roundStatus(session, district, chapterId, round) {
-  if (!chapterUnlocked(session, district, chapterId)) return "locked";
-  const done = chapterProgress(session, chapterId).roundsCleared;
-  if (round <= done) return "cleared";
-  if (round === done + 1) return "next";
-  return "locked";
-}
-
-// The round a Continue or Play button should start. A chapter already in
-// progress comes first, then the first chapter not yet done. Null once the
-// whole topic is done.
-export function nextRound(session, district) {
-  const live = liveChapters(district).filter((ch) => chapterUnlocked(session, district, ch.id));
-  const started = live.find((ch) => {
-    const d = chapterProgress(session, ch.id).roundsCleared;
-    return d > 0 && d < ROUNDS_PER_CHAPTER;
+// One group: how many of its live micro topics are cleared, and its stars.
+export function chapterProgress(session, group) {
+  const live = liveMicro(group);
+  let done = 0, stars = 0;
+  live.forEach((m) => {
+    const p = microProgress(session, m.id);
+    if (p.cleared) done += 1;
+    stars += p.stars;
   });
-  if (started) return { chapter: started, round: chapterProgress(session, started.id).roundsCleared + 1 };
-  for (const ch of live) {
-    const done = chapterProgress(session, ch.id).roundsCleared;
-    if (done < ROUNDS_PER_CHAPTER) return { chapter: ch, round: done + 1 };
+  return {
+    done, total: live.length, stars,
+    starsMax: live.length * MAX_STARS_PER_ROUND,
+    started: done > 0 || live.some((m) => microProgress(session, m.id).stars > 0),
+    complete: live.length > 0 && done >= live.length
+  };
+}
+
+// A group is open if the topic allows any order, if it is marked "anytime",
+// or once every earlier group in the chain has at least one micro topic
+// cleared. Groups with nothing live yet are skipped over, not waited on.
+export function chapterUnlocked(session, district, groupId) {
+  const g = district.chapters.find((x) => x.id === groupId);
+  if (!g || !g.live) return false;
+  if (anyOrder(district) || g.anytime) return true;
+  const chain = district.chapters.filter((x) => x.live && !x.anytime);
+  const idx = chain.findIndex((x) => x.id === groupId);
+  return chain.slice(0, idx).every((x) => chapterProgress(session, x).done > 0);
+}
+
+// The group a locked group is waiting on, for the "Clear one in ..." hint.
+export function waitingOn(session, district, groupId) {
+  const chain = district.chapters.filter((x) => x.live && !x.anytime);
+  const idx = chain.findIndex((x) => x.id === groupId);
+  return chain.slice(0, idx).find((x) => chapterProgress(session, x).done === 0) || null;
+}
+
+// Micro topic N (from 1) of a group: "cleared", "open", "locked" (its group is
+// not open yet) or "soon" (not written yet).
+export function roundStatus(session, district, groupId, round) {
+  const g = district.chapters.find((x) => x.id === groupId);
+  const m = g && g.micro[round - 1];
+  if (!m || !m.live) return "soon";
+  if (!chapterUnlocked(session, district, groupId)) return "locked";
+  return microProgress(session, m.id).cleared ? "cleared" : "open";
+}
+
+// The micro topic a Continue or Play button should start: the first one not
+// yet cleared in a group already under way, then in the first open group that
+// still has one. Null once every live micro topic in the topic is cleared.
+export function nextRound(session, district) {
+  const open = liveChapters(district).filter((g) => chapterUnlocked(session, district, g.id));
+  const firstUncleared = (g) => g.micro.findIndex((m) => m.live && !microProgress(session, m.id).cleared);
+  const started = open.find((g) => { const p = chapterProgress(session, g); return p.done > 0 && !p.complete; });
+  if (started) return { chapter: started, round: firstUncleared(started) + 1 };
+  for (const g of open) {
+    const i = firstUncleared(g);
+    if (i >= 0) return { chapter: g, round: i + 1 };
   }
   return null;
 }
 
-// Topic-level numbers for headers and topic folders.
+// Topic-level numbers for headers and topic folders. "rounds" are micro
+// topics; "chapters" are groups.
 export function topicProgress(session, district) {
   const live = liveChapters(district);
-  let roundsCleared = 0, stars = 0, chaptersDone = 0;
-  live.forEach((ch) => {
-    const p = chapterProgress(session, ch.id);
-    roundsCleared += Math.min(p.roundsCleared, ROUNDS_PER_CHAPTER);
-    stars += p.stars.reduce((a, b) => a + b, 0);
-    if (p.roundsCleared >= ROUNDS_PER_CHAPTER) chaptersDone += 1;
+  let roundsCleared = 0, roundsTotal = 0, stars = 0, chaptersDone = 0;
+  live.forEach((g) => {
+    const p = chapterProgress(session, g);
+    roundsCleared += p.done; roundsTotal += p.total; stars += p.stars;
+    if (p.complete) chaptersDone += 1;
   });
-  const roundsTotal = live.length * ROUNDS_PER_CHAPTER;
   return {
     chapters: live.length,
     chaptersAll: district.chapters.length,
@@ -242,49 +265,34 @@ export function topicProgress(session, district) {
   };
 }
 
-// Stars across every topic.
-export function totalStars(session) {
-  return Object.values(session.chapters || {}).reduce(
-    (n, row) => n + (row.stars || []).reduce((a, b) => a + b, 0), 0);
-}
-
 // ---------------------------------------------------------------------------
 // Changing progress (each returns a NEW session)
 // ---------------------------------------------------------------------------
-function withChapter(session, chapterId, patch) {
-  const prev = session.chapters?.[chapterId] || {};
-  const base = chapterProgress(session, chapterId);
-  return {
-    ...session,
-    chapters: { ...session.chapters, [chapterId]: { ...base, ...prev, ...patch } }
-  };
+function withMicro(session, microId, patch) {
+  const base = microProgress(session, microId);
+  return { ...session, micro: { ...session.micro, [microId]: { ...base, ...patch } } };
 }
 
-// Record a finished round, cleared or not.
+// Record a finished micro topic quiz, cleared or not.
 //
-// `dealtIds` are the questions the round dealt. They are marked seen whether or
-// not they were answered, so the next round deals fresh ones. Seen ids stay in
-// memory only.
-export function recordRound(session, chapterId, { round, passed, stars, dealtIds = [], bestStreak = 0 }) {
-  const prev = chapterProgress(session, chapterId);
+// `dealtIds` are the questions the quiz dealt. They are marked seen so a replay
+// deals the other ones first. Seen ids stay in memory only.
+export function recordRound(session, microId, { passed, stars, dealtIds = [], bestStreak = 0 }) {
+  const prev = microProgress(session, microId);
   const seen = new Set(prev.seen);
   dealtIds.forEach((id) => seen.add(id));
-  const starsNext = prev.stars.slice();
-  if (round >= 1 && round <= ROUNDS_PER_CHAPTER) {
-    starsNext[round - 1] = Math.max(starsNext[round - 1] || 0, stars || 0);
-  }
-  const roundsCleared = passed && round === prev.roundsCleared + 1
-    ? prev.roundsCleared + 1
-    : prev.roundsCleared;
-  const badges = new Set(session.badges);
-  if (roundsCleared >= ROUNDS_PER_CHAPTER) badges.add(chapterId);
-  const next = withChapter(session, chapterId, { roundsCleared, stars: starsNext, attempts: prev.attempts + 1, seen });
-  return { ...next, badges, bestStreak: Math.max(session.bestStreak || 0, bestStreak) };
+  const next = withMicro(session, microId, {
+    cleared: prev.cleared || !!passed,
+    stars: Math.max(prev.stars, stars || 0),
+    attempts: prev.attempts + 1,
+    seen
+  });
+  return { ...next, bestStreak: Math.max(session.bestStreak || 0, bestStreak) };
 }
 
-// The 1 to 10 rating was given. Only the fact is kept, never the number.
-export function markRated(session, chapterId, when) {
-  return withChapter(session, chapterId, when === "after" ? { ratedAfter: true } : { ratedBefore: true });
+// The 1 to 10 rating was given or skipped. Only the fact is kept, never the number.
+export function markRated(session, microId, when) {
+  return withMicro(session, microId, when === "after" ? { ratedAfter: true } : { ratedBefore: true });
 }
 
 export function setLastTopic(session, districtId) {

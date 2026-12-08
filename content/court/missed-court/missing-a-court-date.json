@@ -1,0 +1,316 @@
+{
+  "chapterId": "court.missed-court.missing-a-court-date",
+  "districtId": "court",
+  "name": "Missing a court date",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.026",
+      "version": 1,
+      "q": "You get a subpoena in the mail as a witness. What does it require you to do?",
+      "options": [
+        {
+          "id": "court.02.026.a",
+          "text": "Show up.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.026.b",
+          "text": "Call and confirm you can make it.",
+          "isCorrect": false,
+          "explanation": "A subpoena is a court order. It is not a scheduling request you can decline.",
+          "misconceptionCode": "subpoena_is_a_request"
+        },
+        {
+          "id": "court.02.026.c",
+          "text": "Talk to whoever sent it first.",
+          "isCorrect": false,
+          "explanation": "You can talk to whoever sent it, and the order to appear stands either way.",
+          "misconceptionCode": "must_talk_to_sender_first"
+        },
+        {
+          "id": "court.02.026.d",
+          "text": "Nothing, unless you saw something important.",
+          "isCorrect": false,
+          "explanation": "Whether your evidence matters is not yours to decide. Showing up is.",
+          "misconceptionCode": "witness_decides_relevance"
+        }
+      ],
+      "hint": "An order, not an invite.",
+      "principle": "A subpoena is a court order to show up. Ignore one and you can get a warrant or a contempt finding. A witness can be arrested for not coming. If the date will not work, that gets sorted with the court or the lawyer who sent it. Before the date, not after.",
+      "keyPhrase": {
+        "quote": "A subpoena is an order.",
+        "gloss": "Not an invitation, not a request."
+      },
+      "scenario": {
+        "setup": "An envelope with a court seal. You saw something at a shop.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "I wasn't even that involved. Do I have to go?"
+          },
+          {
+            "label": "MOM",
+            "text": "It says court on it. You go."
+          },
+          {
+            "label": "IF YOU GO",
+            "text": "You turn up and it takes an hour."
+          },
+          {
+            "label": "IF YOU DON'T",
+            "text": "You skip it and the court comes looking for you."
+          }
+        ]
+      },
+      "setting": "home",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.027",
+      "version": 1,
+      "q": "Your lawyer tells you not to bother coming to a scheduling hearing. When does that have to be cleared with the court?",
+      "options": [
+        {
+          "id": "court.02.027.a",
+          "text": "Before the hearing.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.027.b",
+          "text": "It does not. Your lawyer can excuse you.",
+          "isCorrect": false,
+          "explanation": "Your lawyer can advise you about it and cannot excuse you from a court's order.",
+          "misconceptionCode": "lawyer_can_excuse_you"
+        },
+        {
+          "id": "court.02.027.c",
+          "text": "Afterward, if anybody asks.",
+          "isCorrect": false,
+          "explanation": "Attendance is set by the court, not by preference.",
+          "misconceptionCode": "explain_it_afterward"
+        },
+        {
+          "id": "court.02.027.d",
+          "text": "Never. Scheduling hearings do not count.",
+          "isCorrect": false,
+          "explanation": "Every hearing on your case counts, including short ones.",
+          "misconceptionCode": "small_hearings_dont_count"
+        }
+      ],
+      "hint": "A missed hearing is recorded the moment it is missed.",
+      "principle": "The court sets who has to be there. A lawyer can go alone for some routine things, and a lawyer's advice is worth having. The court still decides. Anything sorted afterward is an excuse for something already on the record.",
+      "keyPhrase": {
+        "quote": "It has to be cleared before, not after.",
+        "gloss": "A missed hearing is recorded the moment it is missed."
+      },
+      "scenario": {
+        "setup": "A phone call two days before your friend's hearing.",
+        "lines": [
+          {
+            "label": "LAWYER",
+            "text": "It's just scheduling, you don't need to come."
+          },
+          {
+            "label": "FRIEND",
+            "text": "Can you clear that with the court before Thursday?"
+          },
+          {
+            "label": "IF IT IS CLEARED",
+            "text": "It is handled in advance and nothing goes on the record."
+          },
+          {
+            "label": "IF IT IS NOT",
+            "text": "She skips it and it is logged as a failure to appear."
+          }
+        ]
+      },
+      "setting": "phone",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.028",
+      "version": 2,
+      "q": "You are out of jail while your case goes on, and you forget your court date. What is the judge likely to issue?",
+      "options": [
+        {
+          "id": "court.02.028.a",
+          "text": "A bench warrant.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.028.b",
+          "text": "A new court date in the mail.",
+          "isCorrect": false,
+          "explanation": "Missing a hearing does not get you rescheduled. It usually gets you a warrant.",
+          "misconceptionCode": "missing_gets_you_rescheduled"
+        },
+        {
+          "id": "court.02.028.c",
+          "text": "A fine.",
+          "isCorrect": false,
+          "explanation": "A fine is not the usual response. An order to arrest you is.",
+          "misconceptionCode": "missing_costs_a_fine"
+        },
+        {
+          "id": "court.02.028.d",
+          "text": "Nothing, unless you miss twice.",
+          "isCorrect": false,
+          "explanation": "There is no free first miss. The first one can produce a warrant.",
+          "misconceptionCode": "first_miss_is_free"
+        }
+      ],
+      "hint": "The court has one tool for making somebody appear.",
+      "principle": "Missing court usually means a bench warrant. That is an order for police to arrest you and bring you in. It is called a bench warrant because it comes from the bench, not from a police case. It does not run out on its own. It does not go away because time passed.",
+      "keyPhrase": {
+        "quote": "Missing court gets a warrant.",
+        "gloss": "Not a reminder, not a new date."
+      },
+      "scenario": {
+        "setup": "Your neighbor rings at eleven in the morning.",
+        "lines": [
+          {
+            "label": "NEIGHBOR",
+            "text": "Court was at nine. I slept through it. Do I just go tomorrow?"
+          },
+          {
+            "label": "YOU",
+            "text": "Call your lawyer now. There's probably a warrant already."
+          },
+          {
+            "label": "IF HE CALLS TODAY",
+            "text": "He deals with it the same day."
+          },
+          {
+            "label": "IF HE DOESN'T",
+            "text": "A warrant sits there for years and turns up at the worst moment."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.029",
+      "version": 1,
+      "q": "There is a bench warrant out for you for missing court. When can that turn up?",
+      "options": [
+        {
+          "id": "court.02.029.a",
+          "text": "Any time an officer runs your name.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.029.b",
+          "text": "Only at the courthouse.",
+          "isCorrect": false,
+          "explanation": "A bench warrant sits in a system every officer can search, not in one building.",
+          "misconceptionCode": "warrant_lives_at_the_courthouse"
+        },
+        {
+          "id": "court.02.029.c",
+          "text": "Only if you get arrested for something else.",
+          "isCorrect": false,
+          "explanation": "It does not need a new charge to surface. Running your name is enough.",
+          "misconceptionCode": "warrant_needs_a_new_charge"
+        },
+        {
+          "id": "court.02.029.d",
+          "text": "It expires after a year.",
+          "isCorrect": false,
+          "explanation": "Warrants do not expire on their own. People get picked up on ones years old.",
+          "misconceptionCode": "warrants_expire"
+        }
+      ],
+      "hint": "Think about the last time somebody ran a name.",
+      "principle": "A bench warrant sits in a system every officer can search. A traffic stop can find it. So can a routine check, or a background search. Warrants do not run out. People get picked up on ones from years back all the time, usually at the worst moment.",
+      "keyPhrase": {
+        "quote": "A warrant does not expire.",
+        "gloss": "It waits for somebody to run your name."
+      },
+      "scenario": {
+        "setup": "Your uncle explaining why he sorted his out straight away.",
+        "lines": [
+          {
+            "label": "UNCLE",
+            "text": "It doesn't expire. It sits there till somebody runs your name."
+          },
+          {
+            "label": "YOU",
+            "text": "Even years later?"
+          }
+        ],
+        "note": "A bench warrant does not expire. It waits for somebody to run your name."
+      },
+      "setting": "street",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.030",
+      "version": 1,
+      "q": "In Michigan you are out on bond and you miss a hearing. What can happen besides a warrant?",
+      "options": [
+        {
+          "id": "court.02.030.a",
+          "text": "Your bond can be taken away.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.030.b",
+          "text": "Nothing else. A warrant is the whole thing.",
+          "isCorrect": false,
+          "explanation": "A warrant is one consequence. The bond money is another.",
+          "misconceptionCode": "warrant_is_the_only_consequence"
+        },
+        {
+          "id": "court.02.030.c",
+          "text": "Your charge automatically gets worse.",
+          "isCorrect": false,
+          "explanation": "Missing a hearing does not change what you are charged with.",
+          "misconceptionCode": "charge_upgrades_on_missing"
+        },
+        {
+          "id": "court.02.030.d",
+          "text": "Your lawyer gets removed from the case.",
+          "isCorrect": false,
+          "explanation": "Your lawyer stays on the case. The money is what is at risk.",
+          "misconceptionCode": "lawyer_removed_on_missing"
+        }
+      ],
+      "hint": "Somebody put money down on you being there.",
+      "principle": "A Michigan court can take back release and keep the bond money when somebody misses a hearing. That money is gone, and it is often a family member's. Only a judge can sign that order. A magistrate cannot. If the person turns up soon after, there is a way to argue for it back. That is one reason dealing with a missed date fast matters.",
+      "keyPhrase": {
+        "quote": "Missing a hearing can cost the bond money.",
+        "gloss": "Often somebody else's money."
+      },
+      "scenario": {
+        "setup": "A friend's older brother missed a court date last year.",
+        "lines": [
+          {
+            "label": "FRIEND",
+            "text": "They kept the bond money. My mom had put that up."
+          },
+          {
+            "label": "YOU",
+            "text": "That's why they wanted him there."
+          }
+        ],
+        "note": "Missing a hearing can cost the bond money, and it is often somebody else's."
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

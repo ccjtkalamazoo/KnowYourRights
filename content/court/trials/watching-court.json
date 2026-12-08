@@ -1,0 +1,266 @@
+{
+  "chapterId": "court.trials.watching-court",
+  "districtId": "court",
+  "name": "Watching court",
+  "safetyNote": "Nothing here is legal advice. It tells you who does what in a courthouse and what you can do there. Nine of these questions say \"in Michigan\" because those rules are Michigan's own and other states do it differently. That difference is worth noticing: how a courtroom is run varies far more between states than who the people in it are.",
+  "reviewedBy": "CCJT legal review",
+  "reviewedAt": "2026-09-02",
+  "questions": [
+    {
+      "id": "court.02.017",
+      "version": 1,
+      "q": "Your cousin has a hearing next week and you want to sit in. What do you usually need to get in?",
+      "options": [
+        {
+          "id": "court.02.017.a",
+          "text": "Nothing. Most hearings are open to anybody.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.017.b",
+          "text": "Permission from the judge.",
+          "isCorrect": false,
+          "explanation": "Court is held in public. Nobody has to let you in.",
+          "misconceptionCode": "need_permission_to_watch"
+        },
+        {
+          "id": "court.02.017.c",
+          "text": "A reason to be there.",
+          "isCorrect": false,
+          "explanation": "You do not have to be connected to a case to watch it.",
+          "misconceptionCode": "need_a_reason_to_watch"
+        },
+        {
+          "id": "court.02.017.d",
+          "text": "Your cousin's lawyer to sign you in.",
+          "isCorrect": false,
+          "explanation": "Access does not run through the lawyers. You walk in.",
+          "misconceptionCode": "lawyer_signs_you_in"
+        }
+      ],
+      "hint": "Ask who court is being held in front of.",
+      "principle": "Court is held in public. You can walk into a courthouse, go through security, and watch a hearing you have nothing to do with. A few things are closed, and those are the exception. That is not a favor. It is how everybody gets to see if the system does what it says.",
+      "keyPhrase": {
+        "quote": "Court happens in public.",
+        "gloss": "You can walk in and watch."
+      },
+      "scenario": {
+        "setup": "Your cousin has a hearing next week.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Can I come watch, or do I need permission?"
+          },
+          {
+            "label": "COUSIN",
+            "text": "Just turn up. Court's open."
+          },
+          {
+            "label": "IF YOU GO",
+            "text": "You are in the room when it happens."
+          },
+          {
+            "label": "IF YOU DON'T",
+            "text": "Nobody comes, because everybody assumed they were not allowed."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.018",
+      "version": 1,
+      "q": "In Michigan, are juvenile court hearings open to the public?",
+      "options": [
+        {
+          "id": "court.02.018.a",
+          "text": "Yes, most of them are.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.018.b",
+          "text": "No, juvenile hearings are always closed.",
+          "isCorrect": false,
+          "explanation": "Michigan juvenile hearings on the formal calendar are open. It is the records that are closed here.",
+          "misconceptionCode": "juvenile_hearings_always_closed"
+        },
+        {
+          "id": "court.02.018.c",
+          "text": "Only if the family agrees.",
+          "isCorrect": false,
+          "explanation": "The family does not control who can attend a hearing.",
+          "misconceptionCode": "family_controls_access"
+        },
+        {
+          "id": "court.02.018.d",
+          "text": "Only the ones for older teenagers.",
+          "isCorrect": false,
+          "explanation": "Age does not decide whether a hearing is open.",
+          "misconceptionCode": "age_decides_openness"
+        }
+      ],
+      "hint": "This one surprises most grown ups too.",
+      "principle": "In Michigan most juvenile hearings are open to the public. Anybody can sit in the back. Most people think the opposite, because juvenile records are closed here. Those are two different things. The hearing is open. The file is not.",
+      "keyPhrase": {
+        "quote": "The hearing is open. The file is not.",
+        "gloss": "Two different questions with two different answers."
+      },
+      "scenario": {
+        "setup": "The family arguing in the car outside the courthouse.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Can we even go in? It's a juvenile hearing."
+          },
+          {
+            "label": "AUNT",
+            "text": "The hearing's open. It's the records that aren't."
+          },
+          {
+            "label": "IF THEY GO IN",
+            "text": "The family is in the room for the hearing."
+          },
+          {
+            "label": "IF THEY DON'T",
+            "text": "The family waits outside and misses the hearing."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.019",
+      "version": 2,
+      "q": "When can a Michigan judge close part of a juvenile hearing to the public?",
+      "options": [
+        {
+          "id": "court.02.019.a",
+          "text": "While a child or a victim is testifying.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.019.b",
+          "text": "Whenever the judge wants to.",
+          "isCorrect": false,
+          "explanation": "Closing a courtroom is narrow and has to be justified. It is not a matter of preference.",
+          "misconceptionCode": "judge_closes_at_will"
+        },
+        {
+          "id": "court.02.019.c",
+          "text": "Whenever a parent asks.",
+          "isCorrect": false,
+          "explanation": "A parent's wishes are weighed, but a parent cannot close it alone, and it only covers testimony.",
+          "misconceptionCode": "parent_can_close_it"
+        },
+        {
+          "id": "court.02.019.d",
+          "text": "For the whole hearing, if the case is serious.",
+          "isCorrect": false,
+          "explanation": "How serious a case is does not close a courtroom. The exception is about protecting a witness while the witness speaks.",
+          "misconceptionCode": "seriousness_closes_it"
+        }
+      ],
+      "hint": "The reason is about one witness, while that witness is speaking.",
+      "principle": "A Michigan court can close part of a juvenile hearing while a child or a victim speaks. A side or the victim has to ask. The judge weighs what the hearing is, and what that witness wants. It covers a stretch of testimony, not the whole hearing.",
+      "keyPhrase": {
+        "quote": "Closing is narrow and it is about testimony.",
+        "gloss": "The rest of the hearing stays open."
+      },
+      "scenario": {
+        "setup": "Mid-hearing, the judge speaks to the gallery.",
+        "lines": [
+          {
+            "label": "JUDGE",
+            "text": "I'm clearing the room for this witness. We'll bring everybody back after."
+          },
+          {
+            "label": "MOM",
+            "text": "Well, that's us done then."
+          },
+          {
+            "label": "YES",
+            "text": "The family waits in the hall and comes back in."
+          },
+          {
+            "label": "NO",
+            "text": "Everybody goes home halfway through their own relative's hearing."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    },
+    {
+      "id": "court.02.020",
+      "version": 1,
+      "q": "You are sitting in the gallery watching a case. What are you allowed to do in there?",
+      "options": [
+        {
+          "id": "court.02.020.a",
+          "text": "Watch and listen quietly.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.02.020.b",
+          "text": "Speak up if something is wrong.",
+          "isCorrect": false,
+          "explanation": "Speaking from the gallery can get you removed and can be treated as contempt.",
+          "misconceptionCode": "gallery_can_speak"
+        },
+        {
+          "id": "court.02.020.c",
+          "text": "Record it on your phone.",
+          "isCorrect": false,
+          "explanation": "Open to the public does not mean open to recording. Assume you cannot unless somebody says you can.",
+          "misconceptionCode": "public_means_recordable"
+        },
+        {
+          "id": "court.02.020.d",
+          "text": "Ask the judge a question afterward.",
+          "isCorrect": false,
+          "explanation": "A judge does not take questions from the gallery.",
+          "misconceptionCode": "gallery_can_question_the_judge"
+        }
+      ],
+      "hint": "Open means you can be there. It does not mean you are taking part.",
+      "principle": "Watching is not taking part. From the back you sit, listen, and leave. Speaking out can get you removed, and can count as contempt. Rules about phones and bags change from courthouse to courthouse. Assume you cannot record unless somebody says you can.",
+      "keyPhrase": {
+        "quote": "You can be there. You are not taking part.",
+        "gloss": "The gallery watches and listens."
+      },
+      "scenario": {
+        "setup": "Back row, and something just got said that was not right.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "That's not what happened."
+          },
+          {
+            "label": "BAILIFF",
+            "text": "Outside, please."
+          },
+          {
+            "label": "YES",
+            "text": "You save it for the lawyer in the hallway."
+          },
+          {
+            "label": "NO",
+            "text": "You get removed and miss the rest of it."
+          }
+        ]
+      },
+      "setting": "facility",
+      "questionType": "standard"
+    }
+  ]
+}

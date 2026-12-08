@@ -1,0 +1,649 @@
+{
+  "chapterId": "young.school-rights.when-staff-can-search",
+  "districtId": "young",
+  "name": "When staff can search",
+  "safetyNote": "Never try to stop a search yourself. Do not grab your bag back, block a door, or run. That turns a school problem into a much bigger one, and it can add a charge that had nothing to do with what they were looking for. Say you do not agree, let it happen, and tell a parent right after.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "juvenile.02.001",
+      "version": 1,
+      "q": "A teacher tells you she is going to look in your backpack. How much reason does she need?",
+      "options": [
+        {
+          "id": "juvenile.02.001.a",
+          "text": "A good reason to think you broke a rule or the law.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.001.b",
+          "text": "Proof that you broke a rule or the law.",
+          "isCorrect": false,
+          "explanation": "Proof is a much higher bar than school staff need. They can search on a good reason, even if they turn out to be wrong.",
+          "misconceptionCode": "school_matches_street"
+        },
+        {
+          "id": "juvenile.02.001.c",
+          "text": "A warrant signed by a judge.",
+          "isCorrect": false,
+          "explanation": "Warrants are for police searches. School staff do not need one to look in a bag at school.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        },
+        {
+          "id": "juvenile.02.001.d",
+          "text": "None at all, because you are at school.",
+          "isCorrect": false,
+          "explanation": "Being at school does not mean anything goes. Staff still need a real reason, and a search has to fit what they are looking for.",
+          "misconceptionCode": "school_needs_no_reason"
+        }
+      ],
+      "hint": "The bar is lower than a court needs but higher than nothing. Which one is in between?",
+      "principle": "At school, the rules for searches are different. Police on the street usually need a strong reason and often a warrant. School staff need less than that. They need a good reason to think you broke a rule or the law. The Supreme Court decided this in 1985 in a case called New Jersey v. T.L.O. A student was caught smoking, and an assistant principal searched her purse. The Court said schools have to keep order, so staff can search with less reason than police. There are still limits. The search has to make sense for what they are looking for.",
+      "keyPhrase": {
+        "quote": "At school, they need less reason than police do.",
+        "gloss": "Less reason is not no reason. There are still limits."
+      },
+      "scenario": {
+        "setup": "Third hour. Your teacher asks you to bring your backpack up to her desk.",
+        "lines": [
+          {
+            "label": "TEACHER",
+            "text": "Someone said you had something you shouldn't. I need to look in your bag."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't agree to a search."
+          },
+          {
+            "label": "TEACHER",
+            "text": "I still have to look."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm just saying I don't agree to it."
+          },
+          {
+            "label": "YES",
+            "text": "The search still happens. But nobody can say later that you were fine with it."
+          },
+          {
+            "label": "NO",
+            "text": "You have agreed. That takes away anything a lawyer could raise about it later."
+          }
+        ],
+        "note": "Saying you do not agree is not the same as refusing. Do not block, grab, or pull away."
+      }
+    },
+    {
+      "id": "juvenile.02.002",
+      "version": 1,
+      "q": "A vice principal looking for a stolen laptop has checked your backpack and now wants your wallet. What does the law say?",
+      "options": [
+        {
+          "id": "juvenile.02.002.a",
+          "text": "A wallet is too small to hold a laptop, so that part goes too far.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.002.b",
+          "text": "A good reason to check the bag lets him look anywhere he wants.",
+          "isCorrect": false,
+          "explanation": "A good reason gets a search started. It does not make the search endless. Staff can only look in places where the missing thing could actually be.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.02.002.c",
+          "text": "A wallet is fair game because school owns everything you bring in.",
+          "isCorrect": false,
+          "explanation": "Lockers and school laptops are a different question, and that one turns on your district's own rules. Your own things stay yours, and a search of them still has to fit what staff are looking for.",
+          "misconceptionCode": "school_owns_what_you_bring"
+        },
+        {
+          "id": "juvenile.02.002.d",
+          "text": "A wallet cannot be opened at school without a warrant from a judge.",
+          "isCorrect": false,
+          "explanation": "School staff never needed a warrant here. The limit is not a warrant. The limit is that a search has to match the thing they are trying to find.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        }
+      ],
+      "hint": "The thing they are trying to find decides where they get to search. Could it even be in there?",
+      "principle": "A school search has to fit the thing staff are trying to find. A good reason gets them started. It does not let them look everywhere. A laptop cannot fit in a wallet, so the wallet is off limits. The case that gave schools the lower bar, New Jersey v. T.L.O. in 1985, set this limit at the same time. Staff can search on less reason than police, and the search still has to match what they are after. A search can start out fine and still go too far.",
+      "keyPhrase": {
+        "quote": "That's too small to hold what you're looking for.",
+        "gloss": "A search can only go where the missing thing could be."
+      },
+      "scenario": {
+        "setup": "The front office. A school laptop went missing during lunch.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Your bag is clear. Open your wallet for me."
+          },
+          {
+            "label": "YOU",
+            "text": "That's too small to hold a laptop. I don't agree to it."
+          },
+          {
+            "label": "STAFF",
+            "text": "I would still like to see it."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. Can you write down that you looked in it?"
+          },
+          {
+            "label": "YES",
+            "text": "The wallet may get opened anyway. But you said out loud where the line was, and someone at home knows."
+          },
+          {
+            "label": "NO",
+            "text": "The wallet gets opened, and later there is nothing to show that anyone thought it went too far."
+          }
+        ],
+        "note": "Say it, do not do it. Never grab your bag or your wallet back."
+      }
+    },
+    {
+      "id": "juvenile.02.003",
+      "version": 1,
+      "q": "You tell a staff member you do not agree to a search. She searches your bag anyway. What did saying no actually do?",
+      "options": [
+        {
+          "id": "juvenile.02.003.a",
+          "text": "It did not stop the search, but it keeps you from being counted as agreeing.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.003.b",
+          "text": "It stops the search, because staff cannot search a student who says no.",
+          "isCorrect": false,
+          "explanation": "Saying no rarely stops a school search. Staff with a good reason can search without your say so. What it changes is what can be said about it afterward.",
+          "misconceptionCode": "saying_no_stops_it_at_school"
+        },
+        {
+          "id": "juvenile.02.003.c",
+          "text": "It counts against you, because a refusal can be used as proof later.",
+          "isCorrect": false,
+          "explanation": "Saying no is not proof of anything. Staff still have to be able to point to the reason they had before the search started.",
+          "misconceptionCode": "refusal_implies_guilt"
+        },
+        {
+          "id": "juvenile.02.003.d",
+          "text": "It changed nothing, because letting them do it means you agreed anyway.",
+          "isCorrect": false,
+          "explanation": "Standing there while it happens is not the same as agreeing. You said no once and did not fight, and both of those things are true at the same time.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        }
+      ],
+      "hint": "The search happens. So what is left to gain by saying it?",
+      "principle": "Saying no does not usually stop a school search. Staff with a good reason are allowed to search without your say so. What saying no does is keep the record straight. If you never say anything, staff can say later that you were fine with it and handed the bag over. If you say no out loud and then let it happen, no one can say that, and a lawyer can still ask whether the search was allowed. Saying no is words, not hands.",
+      "keyPhrase": {
+        "quote": "I don't agree to this search.",
+        "gloss": "It may not stop the search. It stops anyone saying you agreed."
+      },
+      "scenario": {
+        "setup": "The hallway between classes. Staff ask you to hand over your bag.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "I need to go through your bag."
+          },
+          {
+            "label": "YOU",
+            "text": "I don't agree to this search."
+          },
+          {
+            "label": "STAFF",
+            "text": "I'm doing it either way."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm not going to stop you. I just don't agree to it."
+          },
+          {
+            "label": "YES",
+            "text": "The bag gets searched. But no one can say you were fine with it, and that can matter later."
+          },
+          {
+            "label": "NO",
+            "text": "The bag gets searched, and the only story left is that you handed it over without a word."
+          }
+        ],
+        "note": "Say it once and let it happen. Never hold onto the bag or step in the way."
+      }
+    },
+    {
+      "id": "juvenile.02.010",
+      "version": 1,
+      "q": "Money goes missing at practice and the coach tells the whole team to empty their bags. What is different about a search like that?",
+      "options": [
+        {
+          "id": "juvenile.02.010.a",
+          "text": "It is aimed at everyone at once, which is the weakest kind of reason.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.010.b",
+          "text": "It is stronger, because covering everyone means nobody got singled out.",
+          "isCorrect": false,
+          "explanation": "Searching everybody is not fairer, it is thinner. A school search normally has to point at a person.",
+          "misconceptionCode": "group_suspicion_covers_everyone"
+        },
+        {
+          "id": "juvenile.02.010.c",
+          "text": "It is fine, because somebody on the team obviously took it.",
+          "isCorrect": false,
+          "explanation": "That somebody did it is not a reason to think you did. A reason has to be about you.",
+          "misconceptionCode": "rumor_is_enough"
+        },
+        {
+          "id": "juvenile.02.010.d",
+          "text": "It works out fine once the money turns up in somebody's bag.",
+          "isCorrect": false,
+          "explanation": "Whether a search was allowed is decided by what staff knew before it started, not by what it turned up.",
+          "misconceptionCode": "finding_something_makes_it_legal"
+        }
+      ],
+      "hint": "Ask who it is actually pointed at.",
+      "principle": "A school search normally has to point at a person. Staff need a good reason to think you broke a rule, not that the room did. A search of everyone at once is the weakest version of that, and courts look at it hardest. It is not the same as a metal detector at the door. That one is quick, treats everyone alike, and is not about catching one person. If a whole group gets searched over one missing thing, saying you do not agree is worth more than usual. There may have been no reason aimed at you at all.",
+      "keyPhrase": {
+        "quote": "I don't agree. Nobody said anything about me.",
+        "gloss": "A reason aimed at the room is not a reason aimed at you."
+      },
+      "scenario": {
+        "setup": "The locker room after practice. Bags in a line on the bench.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Everybody. Bags out on the bench."
+          },
+          {
+            "label": "YOU",
+            "text": "Did somebody say it was me?"
+          },
+          {
+            "label": "STAFF",
+            "text": "I'm not doing this one at a time."
+          },
+          {
+            "label": "YOU",
+            "text": "Then I'd like that written down somewhere."
+          },
+          {
+            "label": "YES",
+            "text": "Your bag gets looked through with everyone else's, and the missing reason is on the record."
+          },
+          {
+            "label": "NO",
+            "text": "It looks like the whole team agreed, so nobody has to explain why anyone was searched."
+          }
+        ],
+        "note": "Do not make it a standoff in front of the team. Say it once and let it go."
+      }
+    },
+    {
+      "id": "juvenile.02.016",
+      "version": 1,
+      "q": "Staff search your car over a vape and find something else in the glove box. What decides whether they can use it?",
+      "options": [
+        {
+          "id": "juvenile.02.016.a",
+          "text": "Whether the glove box was somewhere a vape could be.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.016.b",
+          "text": "Nothing. They were only allowed to look for a vape.",
+          "isCorrect": false,
+          "explanation": "If they were allowed to look there, what is sitting there counts. The limit is the place, not the label on it.",
+          "misconceptionCode": "everything_needs_a_warrant"
+        },
+        {
+          "id": "juvenile.02.016.c",
+          "text": "The fact they found it, which now lets them look anywhere.",
+          "isCorrect": false,
+          "explanation": "Finding one thing does not widen the search. Each new place still has to fit a reason.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.02.016.d",
+          "text": "Whether the car counts as school property, and it does not.",
+          "isCorrect": false,
+          "explanation": "The lot is school property. Parking there does not put your car out of reach.",
+          "misconceptionCode": "the_lot_is_off_campus"
+        }
+      ],
+      "hint": "Were they allowed to be looking there?",
+      "principle": "If staff are allowed to look somewhere, what they find there counts. A search for a vape lets them open the glove box, so whatever is in the glove box is in front of them. That is the same rule running forward, not a loophole. The limit is still the place. If a vape could not fit somewhere, they should not have been looking there, and what turns up there is a different argument. The lot is school property, which is what lets the school bar apply at all.",
+      "keyPhrase": {
+        "quote": "Was that somewhere they were allowed to look?",
+        "gloss": "What counts depends on where they were allowed to be."
+      },
+      "scenario": {
+        "setup": "The student lot after sixth hour. The passenger door is open.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "What is this?"
+          },
+          {
+            "label": "YOU",
+            "text": "I'm not going to explain it."
+          },
+          {
+            "label": "STAFF",
+            "text": "It was sitting right there."
+          },
+          {
+            "label": "YOU",
+            "text": "I understand. I'd like to call my mom."
+          },
+          {
+            "label": "YES",
+            "text": "The thing is on the table and your account of it is not."
+          },
+          {
+            "label": "NO",
+            "text": "You explain it once here, and then again to whoever gets called."
+          }
+        ],
+        "note": "Where they were allowed to look is an argument for later. Do not have it in the parking lot."
+      }
+    },
+    {
+      "id": "juvenile.02.017",
+      "version": 1,
+      "q": "Staff are looking for a missing calculator. They find it in your bag, then keep going through the rest. What is true now?",
+      "options": [
+        {
+          "id": "juvenile.02.017.a",
+          "text": "The reason ended when they found it, so the rest is a new search.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.017.b",
+          "text": "The reason holds until they finish the whole bag.",
+          "isCorrect": false,
+          "explanation": "A search runs on its reason. When the thing turns up, there is nothing left to look for.",
+          "misconceptionCode": "search_has_no_limits"
+        },
+        {
+          "id": "juvenile.02.017.c",
+          "text": "The reason grows, since finding one thing shows they were right.",
+          "isCorrect": false,
+          "explanation": "How it turned out does not change what they were allowed to do. That was set before they started.",
+          "misconceptionCode": "finding_something_makes_it_legal"
+        },
+        {
+          "id": "juvenile.02.017.d",
+          "text": "The reason never mattered, since school bags can be checked anytime.",
+          "isCorrect": false,
+          "explanation": "Bags are not open season at school. Staff need a reason to start and the reason has a size.",
+          "misconceptionCode": "school_needs_no_reason"
+        }
+      ],
+      "hint": "What were they looking for, and do they still need to look?",
+      "principle": "A search runs on its reason. When the reason is gone, the search should be too. If staff are looking for a calculator and the calculator turns up, there is nothing left to look for. Going through the rest of the bag after that is a new search, and it needs a reason of its own. This is one of the easiest limits to notice while it is happening, and one of the easiest to lose by saying nothing. Naming it out loud is what puts it on the record.",
+      "keyPhrase": {
+        "quote": "You found it. What are you looking for now?",
+        "gloss": "When the reason ends, the search should end."
+      },
+      "scenario": {
+        "setup": "A classroom after the bell. The calculator is already on the desk.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Good, here it is."
+          },
+          {
+            "label": "YOU",
+            "text": "So we're done?"
+          },
+          {
+            "label": "STAFF",
+            "text": "Let me just check the rest."
+          },
+          {
+            "label": "YOU",
+            "text": "Can you write down that you found it?"
+          },
+          {
+            "label": "YES",
+            "text": "The second search is a second search, and everyone in the room heard that."
+          },
+          {
+            "label": "NO",
+            "text": "It all reads as one search that nobody had a reason to stop."
+          }
+        ],
+        "note": "Ask the question first. It is easier to say than a speech about limits."
+      }
+    },
+    {
+      "id": "juvenile.02.021",
+      "version": 1,
+      "q": "Your mom is on the phone and tells staff they can go ahead and search your bag. What does that change?",
+      "options": [
+        {
+          "id": "juvenile.02.021.a",
+          "text": "Not much. Staff did not need her word, and you can still say you do not agree.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.021.b",
+          "text": "Everything, since a parent can agree to it for you.",
+          "isCorrect": false,
+          "explanation": "At school staff did not need her permission in the first place, so giving it does not unlock anything.",
+          "misconceptionCode": "parent_decides_for_me"
+        },
+        {
+          "id": "juvenile.02.021.c",
+          "text": "Staying quiet now is the same as going along with it.",
+          "isCorrect": false,
+          "explanation": "Your part is still yours. You can say you do not agree whatever anyone else said.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        },
+        {
+          "id": "juvenile.02.021.d",
+          "text": "It keeps the whole thing inside the school building.",
+          "isCorrect": false,
+          "explanation": "What staff find can go to police either way. A parent agreeing does not keep it inside the building.",
+          "misconceptionCode": "school_findings_stay_at_school"
+        }
+      ],
+      "hint": "Whose agreement were they missing in the first place?",
+      "principle": "At school, staff do not need a parent's permission to search, so a parent saying yes does not unlock anything that was locked. It also does not take away what you can say. You can still say you do not agree, and it still means what it meant before. What the phone call is good for is different. Somebody now knows what is happening, and somebody can ask questions afterward that a student cannot ask. Ask for the call even when you expect the answer to be yes.",
+      "keyPhrase": {
+        "quote": "I still don't agree, and I'm glad she knows.",
+        "gloss": "A parent's yes does not replace your no."
+      },
+      "scenario": {
+        "setup": "The coach's room by the gym. The phone is on speaker.",
+        "lines": [
+          {
+            "label": "STAFF",
+            "text": "Your mom says go ahead."
+          },
+          {
+            "label": "MOM",
+            "text": "Just let them look, it's fine."
+          },
+          {
+            "label": "YOU",
+            "text": "Okay. I'm not stopping them. I still don't agree to it."
+          },
+          {
+            "label": "STAFF",
+            "text": "Noted."
+          },
+          {
+            "label": "YES",
+            "text": "She knows what happened, and your part of it is still on the record."
+          },
+          {
+            "label": "NO",
+            "text": "It goes down as a search two people agreed to, and you were one of them."
+          }
+        ],
+        "note": "Do not argue with a parent in front of staff. Say your part and let the call end."
+      }
+    },
+    {
+      "id": "juvenile.02.022",
+      "version": 1,
+      "q": "A staff member says that if you had nothing to hide you would let her look. What is wrong with that?",
+      "options": [
+        {
+          "id": "juvenile.02.022.a",
+          "text": "Whether you agree is not evidence. The reason has to come first.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.022.b",
+          "text": "She is right. Refusing looks guilty and that is the end of it.",
+          "isCorrect": false,
+          "explanation": "How something looks is not proof. Plenty of people say no for reasons that have nothing to do with guilt.",
+          "misconceptionCode": "nothing_to_hide"
+        },
+        {
+          "id": "juvenile.02.022.c",
+          "text": "A refusal can be used later as proof that you did something.",
+          "isCorrect": false,
+          "explanation": "Saying no is not evidence, then or later. What matters is what staff knew before they asked.",
+          "misconceptionCode": "refusal_implies_guilt"
+        },
+        {
+          "id": "juvenile.02.022.d",
+          "text": "Saying nothing is the safer move, since it avoids the whole question.",
+          "isCorrect": false,
+          "explanation": "Saying nothing does not avoid it. It settles it, in the direction you did not pick.",
+          "misconceptionCode": "saying_nothing_is_agreeing"
+        }
+      ],
+      "hint": "Which comes first, the answer or the thing that lets her ask?",
+      "principle": "Agreeing is not evidence, and refusing is not evidence either. Staff need a reason before a search, and whether you say yes has nothing to do with whether that reason existed. This matters because the line is persuasive. It can make saying no feel like an admission, and it lands hardest on people who have done nothing. Saying no politely admits nothing. You can say that in one sentence and leave it alone.",
+      "keyPhrase": {
+        "quote": "Saying no isn't evidence of anything.",
+        "gloss": "The reason has to exist before the question."
+      },
+      "scenario": {
+        "setup": "The classroom doorway. Other students are walking past.",
+        "lines": [
+          {
+            "label": "TEACHER",
+            "text": "If there's nothing in there, you won't mind."
+          },
+          {
+            "label": "YOU",
+            "text": "Saying no isn't evidence of anything."
+          },
+          {
+            "label": "TEACHER",
+            "text": "So what's the problem?"
+          },
+          {
+            "label": "YOU",
+            "text": "No problem. My answer is still no."
+          },
+          {
+            "label": "YES",
+            "text": "You said the thing that is actually true, in front of people, in one line."
+          },
+          {
+            "label": "NO",
+            "text": "You agreed because it felt like the only polite answer, and now nobody has to explain why."
+          }
+        ],
+        "note": "This one is said calmly or not at all. It is a sentence, not an argument."
+      }
+    },
+    {
+      "id": "juvenile.02.027",
+      "version": 1,
+      "q": "You want to know what staff can search before anything happens. Where does the answer come from?",
+      "options": [
+        {
+          "id": "juvenile.02.027.a",
+          "text": "The handbook for what they will do, and the law for what they can do.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "juvenile.02.027.b",
+          "text": "The handbook, since whatever it says is what the school can do.",
+          "isCorrect": false,
+          "explanation": "A handbook says what a district plans to do. It cannot hand the school more than the law already allows.",
+          "misconceptionCode": "the_handbook_is_the_law"
+        },
+        {
+          "id": "juvenile.02.027.c",
+          "text": "Nowhere. Nobody has to tell you any of it ahead of time.",
+          "isCorrect": false,
+          "explanation": "Districts publish this. It is usually in the student handbook, and you can ask the office for a copy.",
+          "misconceptionCode": "school_needs_no_reason"
+        },
+        {
+          "id": "juvenile.02.027.d",
+          "text": "The law only. A district cannot write rules about searches.",
+          "isCorrect": false,
+          "explanation": "Districts write their own rules all the time, about lockers, parking, and phones. Those rules matter.",
+          "misconceptionCode": "school_matches_street"
+        }
+      ],
+      "hint": "Two different questions here, and they do not have the same answer.",
+      "principle": "There are two answers and you want both. The law sets what a school is allowed to do, and it is the same for every district. The handbook sets what your district says it will do, and that part is local. A handbook cannot give staff more than the law allows, but it can tell you things the law does not, like whether lockers are treated as school property or what happens to a phone that gets taken. Reading it once, before anything happens, is worth more than any argument later.",
+      "keyPhrase": {
+        "quote": "Can I get a copy of the search policy?",
+        "gloss": "The law sets the ceiling. The handbook says what they will do."
+      },
+      "scenario": {
+        "setup": "Your kitchen table. The school website is open on a laptop.",
+        "lines": [
+          {
+            "label": "YOU",
+            "text": "Where does it say what they can go through?"
+          },
+          {
+            "label": "MOM",
+            "text": "Try the handbook. There's a section on it."
+          },
+          {
+            "label": "YOU",
+            "text": "It says lockers are school property."
+          },
+          {
+            "label": "MOM",
+            "text": "Then that's the part to ask the office about."
+          },
+          {
+            "label": "YES",
+            "text": "You know the local rule before it matters, which is the only time it is easy to find out."
+          },
+          {
+            "label": "NO",
+            "text": "You find out what your district's rule is on the day it is being used on you."
+          }
+        ],
+        "note": "Ask for the policy in writing when nothing is happening. Nobody minds the question then."
+      }
+    }
+  ]
+}
