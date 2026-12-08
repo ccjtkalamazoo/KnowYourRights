@@ -66,7 +66,10 @@ R&O special topic stays as it is for now.
   and questions from the old. The Cloudflare Worker also accepts `share` events
   now (they were being dropped).
 - **Schema:** answer IDs in the new format (`<micro>.01.a`) now pass the checker.
-- **First done:** Bail bondsmen (`content/court/bond-and-bail/bail-bondsmen.draft.json`).
+- **Drafts done:** Bail bondsmen, The Judge (`*.draft.json` next to each old file).
+- **Answers vary:** a micro topic's right answers should not all be the same
+  thing (for example, "The judge" three times in The Judge). Ask what a person
+  does, not just who does it.
 
 ---
 
