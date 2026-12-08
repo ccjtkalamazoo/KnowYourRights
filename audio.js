@@ -9,8 +9,8 @@
 // ---------------------------------------------------------------------------
 // Music: a quiet background version of a neo-soul groove. Soft, dark
 // electric piano chords and a round bass, with a faint heartbeat kick. It plays
-// on the title, topics and chapter screens, results and review cards, and fades
-// almost to silence while a question is on screen, so players can read and
+// on the title, topics and chapter screens, results and review cards, and drops
+// to 20% of its volume while a question is on screen, so players can read and
 // think and the sound effects have the room (setFocus). This is how many
 // mobile trivia and puzzle games handle it. It fades out completely during
 // quiet chapters and comes back after.
@@ -195,7 +195,7 @@ const BPM = 82;
 const CHORDS = [[55, 58, 62, 65, 69], [53, 57, 60, 64, 67], [51, 55, 58, 62, 65], [50, 54, 57, 60, 64]];
 const ROOTS = [31, 29, 27, 26];
 const LEVEL = 0.38; // how loud the music sits under everything else
-const FOCUS = 0.12; // how much of that is left while a question is on screen
+const FOCUS = 0.2; // 20% of that is left while a question is on screen
 // Which background version plays: "pulse" (keys, bass and a faint heartbeat
 // kick), "keys" (keys and bass only) or "slow" (one long chord a bar). All three
 // were on the sound samples page.
@@ -268,7 +268,7 @@ export class MusicEngine {
   }
   // Quiet chapters: fade the music out, then back in when they end.
   setQuiet(q) { if (this.quiet === q) return; this.quiet = q; this.fadeTo(this.level(), q ? 1.5 : 2); }
-  // While a question is on screen the music drops almost to silence, and
+  // While a question is on screen the music drops to 20% of its volume, and
   // rises again for the results and the review cards.
   setFocus(f) { if (this.focus === f) return; this.focus = f; this.fadeTo(this.level(), f ? 0.8 : 1.5); }
 
