@@ -53,8 +53,8 @@
     },
     "questions": {
       "type": "array",
-      "minItems": 30,
-      "description": "At least 30. A larger pool is fine and dealing only part of it is acceptable. The game deals 15 at random.",
+      "minItems": 8,
+      "description": "At least 8. A micro topic's bank is 8 questions and the game deals 5 at random. Older 30-question chapters still pass.",
       "items": {
         "$ref": "#/$defs/question"
       }
@@ -68,7 +68,6 @@
         "version",
         "q",
         "options",
-        "hint",
         "principle",
         "keyPhrase"
       ],
@@ -109,7 +108,7 @@
           "not": {
             "pattern": "\\u2014"
           },
-          "description": "What COUNSEL shows. Points at the reasoning, not the answer."
+          "description": "Retired: the game no longer shows hints (lifelines were removed in December 2026). Optional; older questions keep theirs."
         },
         "principle": {
           "type": "string",
