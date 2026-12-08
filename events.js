@@ -18,7 +18,9 @@
 // batch instead of sending. Set ENDPOINT to the Worker URL and collection is
 // live with no other change.
 
-export const SCHEMA_VERSION = 1;
+// 2 = the micro topic rules (December 2026): quizzes of 5, 2 hearts, no hints
+// or shop, new question ids. 1 = everything before. Analysis splits on this.
+export const SCHEMA_VERSION = 2;
 
 // The ingest Worker URL. Set to null to turn collection off: events still flow
 // through every code path (so the instrumentation stays exercised) but flush()
@@ -287,7 +289,7 @@ export function trackQuestionShown(q, level) {
 // displayIndex is the on-screen position the player tapped. Everything that
 // needs the authored identity resolves it through optionId/optionMisconception,
 // which own that conversion so no caller has to think about it.
-export function trackAnswer(q, { displayIndex, correct, exposure, msToFirstSelect, msToLock, selectionChanges, lifelinesUsed, removedDisplayIndices }) {
+export function trackAnswer(q, { displayIndex, correct, exposure, msToFirstSelect, msToLock, selectionChanges }) {
   track("answer", {
     qid: questionId(q),
     oid: optionId(q, displayIndex),
@@ -300,19 +302,7 @@ export function trackAnswer(q, { displayIndex, correct, exposure, msToFirstSelec
     msToFirstSelect: msToFirstSelect ?? null,
     msToLock: msToLock ?? null,
     selectionChanges: selectionChanges || 0,
-    // Category axis (DESIGN.md 5): unaided / hint-assisted / reduced-field is
-    // derived downstream from this ordered list, not stored as a judgment here.
-    lifelinesUsed: lifelinesUsed || [],
-    removed: (removedDisplayIndices || []).map((i) => optionId(q, i)),
   });
-}
-
-export function trackLifeline(q, name, detail = {}) {
-  track("lifeline", { qid: questionId(q), lifeline: name, ...detail });
-}
-
-export function trackShop(action, detail = {}) {
-  track("shop", { action, ...detail });
 }
 
 // Fired once per card VIEWED, on the way out of that card, whether the answer
