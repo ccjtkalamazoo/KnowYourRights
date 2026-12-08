@@ -1,0 +1,330 @@
+{
+  "chapterId": "court.trials.the-judge",
+  "districtId": "court",
+  "name": "The Judge",
+  "safetyNote": "Nothing here is legal advice. It explains what a judge does in a Michigan court case and how to act in front of one. Some answers are Michigan rules, and other states do it differently.",
+  "reviewedBy": null,
+  "reviewedAt": null,
+  "questions": [
+    {
+      "id": "court.trials.the-judge.01",
+      "version": 1,
+      "q": "What does the judge decide if a jury finds you guilty?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.01.a",
+          "text": "Your sentence.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.01.b",
+          "text": "Your charges.",
+          "isCorrect": false,
+          "explanation": "The prosecutor picks the charges, long before trial. The judge decides the sentence.",
+          "misconceptionCode": "judge_picks_charges"
+        },
+        {
+          "id": "court.trials.the-judge.01.c",
+          "text": "Who the witnesses are.",
+          "isCorrect": false,
+          "explanation": "Each side picks its own witnesses. The judge decides the sentence.",
+          "misconceptionCode": "judge_picks_witnesses"
+        },
+        {
+          "id": "court.trials.the-judge.01.d",
+          "text": "Nothing. The jury decides everything.",
+          "isCorrect": false,
+          "explanation": "The jury decides guilty or not guilty. In Michigan the judge decides the sentence.",
+          "misconceptionCode": "jury_sets_the_sentence"
+        }
+      ],
+      "principle": "In Michigan, the judge decides the sentence. The jury's job ends when it decides guilty or not guilty. The prosecutor, your lawyer and the victim can each speak first, but the judge decides.",
+      "keyPhrase": {
+        "quote": "The jury decides guilt. The judge decides the sentence.",
+        "gloss": "Two jobs, two people."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.02",
+      "version": 1,
+      "q": "What does the judge tell the jury before it decides?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.02.a",
+          "text": "What the law means.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.02.b",
+          "text": "Whether you are guilty.",
+          "isCorrect": false,
+          "explanation": "Deciding guilty or not guilty is the jury's job. The judge only explains the law.",
+          "misconceptionCode": "judge_tells_jury_verdict"
+        },
+        {
+          "id": "court.trials.the-judge.02.c",
+          "text": "What sentence to give.",
+          "isCorrect": false,
+          "explanation": "In Michigan the jury does not pick a sentence. The judge does that later.",
+          "misconceptionCode": "jury_sets_the_sentence"
+        },
+        {
+          "id": "court.trials.the-judge.02.d",
+          "text": "Which side to believe.",
+          "isCorrect": false,
+          "explanation": "The judge stays out of that. Jurors decide who to believe.",
+          "misconceptionCode": "judge_tells_jury_who_to_believe"
+        }
+      ],
+      "principle": "Before the jury decides, the judge explains the law that applies to the case. These are called jury instructions. The jury must use those rules when it decides the facts.",
+      "keyPhrase": {
+        "quote": "The judge gives the rules. The jury decides the facts.",
+        "gloss": "Each has its own job."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.03",
+      "version": 1,
+      "q": "What can a judge do if evidence breaks the court's rules?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.03.a",
+          "text": "Keep it out of the trial.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.03.b",
+          "text": "Nothing. All evidence must be shown.",
+          "isCorrect": false,
+          "explanation": "Not all evidence gets in. The judge decides what follows the rules.",
+          "misconceptionCode": "all_evidence_comes_in"
+        },
+        {
+          "id": "court.trials.the-judge.03.c",
+          "text": "Let the jury vote on it.",
+          "isCorrect": false,
+          "explanation": "The jury does not vote on evidence. The judge decides what it gets to hear.",
+          "misconceptionCode": "jury_picks_evidence"
+        },
+        {
+          "id": "court.trials.the-judge.03.d",
+          "text": "Ask the police whether to use it.",
+          "isCorrect": false,
+          "explanation": "Police gather evidence. The judge decides what is allowed at trial.",
+          "misconceptionCode": "police_control_evidence"
+        }
+      ],
+      "principle": "The judge decides what evidence is allowed in a trial. Lawyers can object, and the judge rules on it. The jury then decides how much the allowed evidence is worth.",
+      "keyPhrase": {
+        "quote": "The judge lets it in. The jury weighs it.",
+        "gloss": "Not every piece of evidence reaches the jury."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.04",
+      "version": 1,
+      "q": "Which side does the judge take in a trial?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.04.a",
+          "text": "Neither. The judge must be fair.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.04.b",
+          "text": "The prosecutor's side.",
+          "isCorrect": false,
+          "explanation": "The judge does not work for the prosecutor. The judge must be fair to both sides.",
+          "misconceptionCode": "judge_sides_with_prosecutor"
+        },
+        {
+          "id": "court.trials.the-judge.04.c",
+          "text": "The police officer's side.",
+          "isCorrect": false,
+          "explanation": "Police are often witnesses. The judge must be fair to both sides.",
+          "misconceptionCode": "judge_sides_with_police"
+        },
+        {
+          "id": "court.trials.the-judge.04.d",
+          "text": "The victim's side.",
+          "isCorrect": false,
+          "explanation": "The judge listens to victims but must be fair to both sides.",
+          "misconceptionCode": "judge_sides_with_victim"
+        }
+      ],
+      "principle": "A judge must be fair to both sides. Michigan's rules for judges say they must do the job without taking sides. If a judge cannot be fair in a case, the judge should step aside, and either side can ask for that.",
+      "keyPhrase": {
+        "quote": "The judge is not on a side.",
+        "gloss": "Fair to both sides, every time."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.05",
+      "version": 1,
+      "q": "Who picks most judges in Michigan?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.05.a",
+          "text": "Voters, in elections.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.05.b",
+          "text": "The governor.",
+          "isCorrect": false,
+          "explanation": "The governor only fills a seat that opens early. That judge must then win an election.",
+          "misconceptionCode": "governor_picks_judges"
+        },
+        {
+          "id": "court.trials.the-judge.05.c",
+          "text": "The president.",
+          "isCorrect": false,
+          "explanation": "The president picks federal judges. Michigan's own judges are elected.",
+          "misconceptionCode": "president_picks_state_judges"
+        },
+        {
+          "id": "court.trials.the-judge.05.d",
+          "text": "Other judges.",
+          "isCorrect": false,
+          "explanation": "Judges do not pick other judges in Michigan. Voters do.",
+          "misconceptionCode": "judges_pick_judges"
+        }
+      ],
+      "principle": "Voters pick Michigan's judges in elections. Not every state does this. In some states, the governor picks judges. In Michigan, the governor only picks a judge if a seat opens early, and that judge must then win the next election.",
+      "keyPhrase": {
+        "quote": "Voters pick Michigan's judges.",
+        "gloss": "Judges are on your ballot."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.06",
+      "version": 1,
+      "q": "What do you call the judge in court?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.06.a",
+          "text": "\"Your Honor.\"",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.06.b",
+          "text": "By their first name.",
+          "isCorrect": false,
+          "explanation": "Use a title, not a first name. Say \"Your Honor\" or \"Judge.\"",
+          "misconceptionCode": "first_name_is_fine"
+        },
+        {
+          "id": "court.trials.the-judge.06.c",
+          "text": "\"Officer.\"",
+          "isCorrect": false,
+          "explanation": "Officers are police or court guards. Call the judge \"Your Honor\" or \"Judge.\"",
+          "misconceptionCode": "judge_is_an_officer"
+        },
+        {
+          "id": "court.trials.the-judge.06.d",
+          "text": "\"Counselor.\"",
+          "isCorrect": false,
+          "explanation": "Counselor is a word for a lawyer. Call the judge \"Your Honor\" or \"Judge.\"",
+          "misconceptionCode": "judge_is_a_lawyer_title"
+        }
+      ],
+      "principle": "Call the judge \"Your Honor\" or \"Judge.\" Stand when you speak to the judge if you can. Wait for your turn, and stay polite even if you disagree.",
+      "keyPhrase": {
+        "quote": "\"Your Honor, may I speak?\"",
+        "gloss": "Ask before you talk."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.07",
+      "version": 1,
+      "q": "What should you do if you want to tell the judge about your case?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.07.a",
+          "text": "Say it in court or through your lawyer.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.07.b",
+          "text": "Call or email the judge directly.",
+          "isCorrect": false,
+          "explanation": "A judge may not talk about a case with only one side. Say it in court instead.",
+          "misconceptionCode": "contact_judge_privately"
+        },
+        {
+          "id": "court.trials.the-judge.07.c",
+          "text": "Write the judge a private letter.",
+          "isCorrect": false,
+          "explanation": "A private note to the judge is not allowed. File it so both sides can see it.",
+          "misconceptionCode": "private_letter_to_judge"
+        },
+        {
+          "id": "court.trials.the-judge.07.d",
+          "text": "Wait for the judge outside court.",
+          "isCorrect": false,
+          "explanation": "A judge may not talk about your case outside court. Say it in court.",
+          "misconceptionCode": "catch_judge_outside_court"
+        }
+      ],
+      "principle": "A judge may not talk about a case with one side when the other side is not there. So do not call, email or visit the judge on your own. Say it in court, or have your lawyer file it, so both sides can hear.",
+      "keyPhrase": {
+        "quote": "I will say it in court.",
+        "gloss": "Both sides get to hear."
+      }
+    },
+    {
+      "id": "court.trials.the-judge.08",
+      "version": 1,
+      "q": "What can a judge do if someone disrupts court?",
+      "options": [
+        {
+          "id": "court.trials.the-judge.08.a",
+          "text": "Fine them or put them in jail.",
+          "isCorrect": true,
+          "explanation": null,
+          "misconceptionCode": null
+        },
+        {
+          "id": "court.trials.the-judge.08.b",
+          "text": "Nothing. Court is a public place.",
+          "isCorrect": false,
+          "explanation": "Court is open to the public, but everyone must follow the judge's rules.",
+          "misconceptionCode": "court_is_open_so_no_rules"
+        },
+        {
+          "id": "court.trials.the-judge.08.c",
+          "text": "Only ask them nicely to stop.",
+          "isCorrect": false,
+          "explanation": "A judge can do much more than ask. Disrupting court can be punished.",
+          "misconceptionCode": "judge_can_only_ask"
+        },
+        {
+          "id": "court.trials.the-judge.08.d",
+          "text": "Only call the police.",
+          "isCorrect": false,
+          "explanation": "The judge has power to punish disruptions without calling the police.",
+          "misconceptionCode": "judge_needs_police"
+        }
+      ],
+      "principle": "A judge can punish anyone who disrupts court or disobeys a court order, with a fine or time in jail. This is called contempt of court. It applies to everyone in the courtroom, not just the people in the case.",
+      "keyPhrase": {
+        "quote": "Court has rules for everyone.",
+        "gloss": "Disrupting court can cost you."
+      }
+    }
+  ]
+}
